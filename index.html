@@ -176,8 +176,8 @@
     }
     </script>
 
-    <link rel="shortcut icon" href="./assect/logo/auro_moon_logo.svg" type="image/svg+xml">
-    <link rel="preload" as="image" href="./assect/images/herobg3.jpg" fetchpriority="high">
+    <link rel="shortcut icon" href="./assect/logo/auro_moon_logo_sm.png" type="image/png">
+    <link rel="preload" as="image" href="./assect/images/herobg3.jpg" imagesrcset="./assect/images/herobg3-sm.jpg 768w, ./assect/images/herobg3.jpg 1440w" imagesizes="100vw" fetchpriority="high">
     
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -753,10 +753,11 @@
         <!-- Background Image Container -->
         <div id="heroBgContainer" class="absolute inset-0 overflow-hidden pointer-events-none">
             <div id="heroSlide0" class="hero-bg-slide" style="transform: translateX(0%) translateZ(0);">
-                <img src="./assect/images/herobg3.jpg" alt="Auro Moon Residency Homestay in Pondicherry" width="1440" height="775" fetchpriority="high" decoding="sync" class="w-full h-full object-cover object-center" />
+                <img src="./assect/images/herobg3.jpg" srcset="./assect/images/herobg3-sm.jpg 768w, ./assect/images/herobg3.jpg 1440w" sizes="100vw" alt="Auro Moon Residency Homestay in Pondicherry" width="1440" height="775" fetchpriority="high" decoding="sync" class="w-full h-full object-cover object-center" />
             </div>
             <div id="heroSlide1" class="hero-bg-slide" style="background-image: url('./assect/images/auro_moon_hero_opt.jpg'); transform: translateX(100%) translateZ(0);"></div>
             <div id="heroSlide2" class="hero-bg-slide" style="background-image: url('./assect/images/herobg2.jpg'); transform: translateX(100%) translateZ(0);"></div>
+            <div class="absolute inset-0 bg-gradient-to-r from-black/60 via-black/35 to-black/15 pointer-events-none"></div>
         </div>
 
 
@@ -764,7 +765,7 @@
         <div class="relative z-10 w-full px-4 min-[400px]:px-6 sm:pl-16 md:pl-24 lg:pl-36 xl:pl-48 pr-4 sm:pr-8 md:pr-14 lg:pr-24 py-6 sm:py-10">
             <div class="max-w-2xl text-left">
                 <!-- Eyebrow Subtitle -->
-                <p class="text-[#E8C782] text-xs sm:text-sm font-semibold tracking-[0.24em] uppercase mb-2.5 sm:mb-3.5 select-none font-brand-sans">
+                <p class="text-[#F6D78F] text-xs sm:text-sm font-semibold tracking-[0.24em] uppercase mb-2.5 sm:mb-3.5 select-none font-brand-sans">
                     A PEACEFUL HOMESTAY IN
                 </p>
 
@@ -827,10 +828,16 @@
         </div>
 
         <!-- Bottom Carousel Indicators -->
-        <div class="absolute bottom-6 left-0 right-0 flex justify-center items-center gap-3 z-20">
-            <button type="button" aria-label="Slide 1" onclick="switchHeroSlide(0)" id="heroDot0" class="hero-dot w-2.5 h-2.5 rounded-full bg-white ring-2 ring-white/50 transition-all duration-300"></button>
-            <button type="button" aria-label="Slide 2" onclick="switchHeroSlide(1)" id="heroDot1" class="hero-dot w-2.5 h-2.5 rounded-full bg-white/40 hover:bg-white/70 transition-all duration-300"></button>
-            <button type="button" aria-label="Slide 3" onclick="switchHeroSlide(2)" id="heroDot2" class="hero-dot w-2.5 h-2.5 rounded-full bg-white/40 hover:bg-white/70 transition-all duration-300"></button>
+        <div class="absolute bottom-4 left-0 right-0 flex justify-center items-center gap-2 z-20">
+            <button type="button" aria-label="Slide 1" onclick="switchHeroSlide(0)" id="heroDot0" class="w-8 h-8 flex items-center justify-center rounded-full focus:outline-none">
+                <span class="hero-dot-inner w-2.5 h-2.5 rounded-full bg-white ring-2 ring-white/50 transition-all duration-300"></span>
+            </button>
+            <button type="button" aria-label="Slide 2" onclick="switchHeroSlide(1)" id="heroDot1" class="w-8 h-8 flex items-center justify-center rounded-full focus:outline-none">
+                <span class="hero-dot-inner w-2.5 h-2.5 rounded-full bg-white/40 hover:bg-white/70 transition-all duration-300"></span>
+            </button>
+            <button type="button" aria-label="Slide 3" onclick="switchHeroSlide(2)" id="heroDot2" class="w-8 h-8 flex items-center justify-center rounded-full focus:outline-none">
+                <span class="hero-dot-inner w-2.5 h-2.5 rounded-full bg-white/40 hover:bg-white/70 transition-all duration-300"></span>
+            </button>
         </div>
     </section>
 
@@ -982,8 +989,9 @@
                 <!-- Photo 1: Cozy Bedroom -->
                 <a href="./Photos.html" class="group block relative rounded-2xl overflow-hidden shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 bg-white aspect-[4/3] focus:outline-none" title="Bedroom - Auro Moon Residency">
                     <img 
-                        src="./assect/images/auro_about_bedroom.jpg" 
+                        src="./assect/images/auro_about_bedroom_opt.jpg" 
                         alt="Bedroom at Auro Moon Residency" 
+                        width="700" height="525"
                         class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-500 ease-out"
                         loading="lazy"
                     />
@@ -995,6 +1003,7 @@
                     <img 
                         src="./assect/images/auro_gallery_living.jpg" 
                         alt="Living Room at Auro Moon Residency" 
+                        width="700" height="525"
                         class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-500 ease-out"
                         loading="lazy"
                     />
@@ -1006,6 +1015,7 @@
                     <img 
                         src="./assect/images/auro_gallery_dining.jpg" 
                         alt="Dining Area at Auro Moon Residency" 
+                        width="700" height="525"
                         class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-500 ease-out"
                         loading="lazy"
                     />
@@ -1017,6 +1027,7 @@
                     <img 
                         src="./assect/images/auro_gallery_kitchen.jpg" 
                         alt="Kitchen at Auro Moon Residency" 
+                        width="700" height="525"
                         class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-500 ease-out"
                         loading="lazy"
                     />
@@ -1028,6 +1039,7 @@
                     <img 
                         src="./assect/images/auro_gallery_hallway.jpg" 
                         alt="Veranda and Hallway at Auro Moon Residency" 
+                        width="700" height="525"
                         class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-500 ease-out"
                         loading="lazy"
                     />
@@ -1255,7 +1267,7 @@
                                 Top Places to Visit in Auroville
                             </h4>
                         </div>
-                        <a href="./Photos.html" class="text-xs font-semibold text-[#F5B438] hover:text-[#d9941b] flex items-center gap-1 no-underline transition-colors">
+                        <a href="./Photos.html" class="text-xs font-semibold text-[#9A6518] hover:text-[#784c0e] py-1.5 px-1 inline-flex items-center gap-1 no-underline transition-colors">
                             <span>View All</span>
                             <i class="fa-solid fa-arrow-right text-[10px]"></i>
                         </a>
@@ -1328,7 +1340,7 @@
                                 Recommended Cafes & Dining in Auroville
                             </h4>
                         </div>
-                        <a href="./Photos.html" class="text-xs font-semibold text-[#F5B438] hover:text-[#d9941b] flex items-center gap-1 no-underline transition-colors">
+                        <a href="./Photos.html" class="text-xs font-semibold text-[#9A6518] hover:text-[#784c0e] py-1.5 px-1 inline-flex items-center gap-1 no-underline transition-colors">
                             <span>View All</span>
                             <i class="fa-solid fa-arrow-right text-[10px]"></i>
                         </a>
@@ -1441,7 +1453,7 @@
                                 Top Places to Visit in Pondicherry
                             </h4>
                         </div>
-                        <a href="./Photos.html" class="text-xs font-semibold text-[#F5B438] hover:text-[#d9941b] flex items-center gap-1 no-underline transition-colors">
+                        <a href="./Photos.html" class="text-xs font-semibold text-[#9A6518] hover:text-[#784c0e] py-1.5 px-1 inline-flex items-center gap-1 no-underline transition-colors">
                             <span>View All</span>
                             <i class="fa-solid fa-arrow-right text-[10px]"></i>
                         </a>
@@ -1514,7 +1526,7 @@
                                 Recommended Cafes & Dining in Pondicherry
                             </h4>
                         </div>
-                        <a href="./Photos.html" class="text-xs font-semibold text-[#F5B438] hover:text-[#d9941b] flex items-center gap-1 no-underline transition-colors">
+                        <a href="./Photos.html" class="text-xs font-semibold text-[#9A6518] hover:text-[#784c0e] py-1.5 px-1 inline-flex items-center gap-1 no-underline transition-colors">
                             <span>View All</span>
                             <i class="fa-solid fa-arrow-right text-[10px]"></i>
                         </a>
@@ -1686,7 +1698,7 @@
 </main>
 
 <!-- Back to Top Button -->
-<button id="backToTop" class="fixed bottom-6 right-6 bg-[#E5A93C] hover:bg-[#d69829] text-[#1a140c] p-3 rounded-full shadow-lg opacity-0 invisible transition-all duration-300 z-50">
+<button id="backToTop" aria-label="Back to top" class="fixed bottom-6 right-6 w-11 h-11 flex items-center justify-center bg-[#E5A93C] hover:bg-[#d69829] text-[#1a140c] rounded-full shadow-lg opacity-0 invisible transition-all duration-300 z-50">
     <i class="fas fa-arrow-up"></i>
 </button>
 
@@ -1785,12 +1797,13 @@
             // Update dots
             currentHeroIndex = nextIndex;
             for (let i = 0; i < totalHeroSlides; i++) {
-                const dot = document.getElementById('heroDot' + i);
-                if (dot) {
+                const dotBtn = document.getElementById('heroDot' + i);
+                const dotInner = dotBtn ? dotBtn.querySelector('.hero-dot-inner') : null;
+                if (dotInner) {
                     if (i === currentHeroIndex) {
-                        dot.className = 'hero-dot w-2.5 h-2.5 rounded-full bg-white ring-2 ring-white/50 transition-all duration-300';
+                        dotInner.className = 'hero-dot-inner w-2.5 h-2.5 rounded-full bg-white ring-2 ring-white/50 transition-all duration-300';
                     } else {
-                        dot.className = 'hero-dot w-2.5 h-2.5 rounded-full bg-white/40 hover:bg-white/70 transition-all duration-300';
+                        dotInner.className = 'hero-dot-inner w-2.5 h-2.5 rounded-full bg-white/40 hover:bg-white/70 transition-all duration-300';
                     }
                 }
             }

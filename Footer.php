@@ -90,13 +90,13 @@
                 </h4>
                 <div class="w-8 h-[2.5px] bg-[#C59239] rounded-full mt-2 mb-6"></div>
                 
-                <ul class="space-y-3.5 list-none p-0 m-0">
-                    <li><a href="./" class="text-sm text-[#4B5768] hover:text-[#C59239] transition-colors no-underline">Home</a></li>
-                    <li><a href="./#about" class="text-sm text-[#4B5768] hover:text-[#C59239] transition-colors no-underline">About Us</a></li>
-                    <li><a href="./#amenities" class="text-sm text-[#4B5768] hover:text-[#C59239] transition-colors no-underline">Amenities</a></li>
-                    <li><a href="./Photos.php" class="text-sm text-[#4B5768] hover:text-[#C59239] transition-colors no-underline">Gallery</a></li>
-                    <li><a href="./#explore" class="text-sm text-[#4B5768] hover:text-[#C59239] transition-colors no-underline">Location</a></li>
-                    <li><a href="./contact-us.php" class="text-sm text-[#4B5768] hover:text-[#C59239] transition-colors no-underline">Contact</a></li>
+                <ul class="space-y-2 list-none p-0 m-0">
+                    <li><a href="./" class="inline-block py-1 text-sm text-[#4B5768] hover:text-[#9A6518] transition-colors no-underline">Home</a></li>
+                    <li><a href="./#about" class="inline-block py-1 text-sm text-[#4B5768] hover:text-[#9A6518] transition-colors no-underline">About Us</a></li>
+                    <li><a href="./#amenities" class="inline-block py-1 text-sm text-[#4B5768] hover:text-[#9A6518] transition-colors no-underline">Amenities</a></li>
+                    <li><a href="./Photos.php" class="inline-block py-1 text-sm text-[#4B5768] hover:text-[#9A6518] transition-colors no-underline">Gallery</a></li>
+                    <li><a href="./#explore" class="inline-block py-1 text-sm text-[#4B5768] hover:text-[#9A6518] transition-colors no-underline">Location</a></li>
+                    <li><a href="./contact-us.php" class="inline-block py-1 text-sm text-[#4B5768] hover:text-[#9A6518] transition-colors no-underline">Contact</a></li>
                 </ul>
             </div>
 

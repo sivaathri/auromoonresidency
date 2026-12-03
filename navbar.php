@@ -61,7 +61,7 @@ $isCalendar = ($currentPage === 'Calendar.php');
             <!-- Brand Logo -->
             <a href="./" class="flex items-center gap-2.5 sm:gap-3 group no-underline">
                 <div class="w-10 h-10 sm:w-12 sm:h-12 flex-shrink-0 transition-transform duration-300 group-hover:scale-105">
-                    <img src="./assect/logo/auro_moon_logo.png" alt="Auro Moon Logo" class="w-full h-full object-contain" />
+                    <img src="./assect/logo/auro_moon_logo_sm.png" alt="Auro Moon Logo" width="48" height="48" class="w-full h-full object-contain" />
                 </div>
                 <div class="flex flex-col">
                     <span class="font-brand-serif text-xl sm:text-2xl md:text-[26px] font-bold italic text-[#1A2839] tracking-tight leading-none">
@@ -146,7 +146,7 @@ $isCalendar = ($currentPage === 'Calendar.php');
             <!-- Header -->
             <div class="flex items-center justify-between pb-5 border-b border-gray-100">
                 <div class="flex items-center gap-2.5">
-                    <img src="./assect/logo/auro_moon_logo.png" alt="Auro Moon" class="w-9 h-9 object-contain" />
+                    <img src="./assect/logo/auro_moon_logo_sm.png" alt="Auro Moon" width="36" height="36" class="w-9 h-9 object-contain" />
                     <div>
                         <div class="font-brand-serif text-lg font-bold italic text-[#1A2839] leading-tight">Auro Moon</div>
                         <div class="text-[8px] uppercase font-semibold text-[#1A2839] tracking-[0.25em]">RESIDENCY</div>
