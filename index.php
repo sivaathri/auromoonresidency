@@ -184,6 +184,7 @@
     </script>
 
     <link rel="shortcut icon" href="./assect/logo/auro_moon_logo.svg" type="image/svg+xml">
+    <link rel="preload" as="image" href="./assect/images/herobg3.png" fetchpriority="high">
     
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -191,7 +192,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600;1,700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-1BmE4kWBq78iYhFldvKuhfTAU6auU8tT94WrHftjDbrCEXSU1oBoqyl2QvZ6jIW3" crossorigin="anonymous">
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-ka7Sk0Gln4gmtz2MlQnikT1wXgYsOg+OMhuP+IlRH9sENBO0LRn5q+8nbTov4+1p" crossorigin="anonymous"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-ka7Sk0Gln4gmtz2MlQnikT1wXgYsOg+OMhuP+IlRH9sENBO0LRn5q+8nbTov4+1p" crossorigin="anonymous"></script>
     <!-- css link    -->
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
@@ -539,12 +540,14 @@
 </head>
 
 <body style="background-color:#fff;">
-    <?php include('navbar.php') ?>
+    <?php $skipNavbarAssets = true; include('navbar.php') ?>
     <!-- Exact Auro Moon Residency Hero Section -->
     <section id="home" class="relative w-full flex items-center overflow-hidden font-brand-sans min-h-[580px] sm:min-h-[640px] lg:h-[calc(100vh-80px)] lg:min-h-[720px] py-12 lg:py-0">
         <!-- Background Image Container -->
         <div id="heroBgContainer" class="absolute inset-0 overflow-hidden pointer-events-none">
-            <div id="heroSlide0" class="hero-bg-slide" style="background-image: url('./assect/images/herobg3.png'); transform: translateX(0%) translateZ(0);"></div>
+            <div id="heroSlide0" class="hero-bg-slide" style="transform: translateX(0%) translateZ(0);">
+                <img src="./assect/images/herobg3.png" alt="Auro Moon Residency Homestay in Pondicherry" fetchpriority="high" decoding="sync" class="w-full h-full object-cover object-center" />
+            </div>
             <div id="heroSlide1" class="hero-bg-slide" style="background-image: url('./assect/images/auro_moon_hero.jpg'); transform: translateX(100%) translateZ(0);"></div>
             <div id="heroSlide2" class="hero-bg-slide" style="background-image: url('./assect/images/herobg2.png'); transform: translateX(100%) translateZ(0);"></div>
         </div>
@@ -1609,25 +1612,19 @@ document.addEventListener('DOMContentLoaded', function() {
             }, 500);
         }
     });
-        // Preload images
+        // Preload only secondary hero slides after initial paint
         const images = [
-            "./assect/images/herobg3.png",
             "./assect/images/auro_moon_hero.jpg",
-            "./assect/images/herobg2.png",
-            "./assect/images/Gallery/2BHK Bedroom 2.JPG",
-            "./assect/images/Gallery/2BHK Bedroom 1.JPG",
-            "./assect/images/Gallery/2BHK Kitchen.JPG",
-            "./assect/images/Gallery/3BHK Bedroom 1.JPG",
-            "./assect/images/Gallery/3BHK Bedroom 2.JPG",
-            "./assect/images/Gallery/3BHK Bedroom 3.JPG"
+            "./assect/images/herobg2.png"
         ];
 
-        // Function to preload images
         function preloadImages() {
-            images.forEach(src => {
-                const img = new Image();
-                img.src = src;
-            });
+            setTimeout(() => {
+                images.forEach(src => {
+                    const img = new Image();
+                    img.src = src;
+                });
+            }, 2000);
         }
 
         // Call preload when page loads

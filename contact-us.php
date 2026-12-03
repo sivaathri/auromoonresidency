@@ -68,7 +68,7 @@
 <body class="bg-[#FAF7F2] font-brand-sans text-[#142132] m-0 p-0 antialiased flex flex-col min-h-screen">
 
     <!-- Header Navigation -->
-    <?php include('navbar.php'); ?>
+    <?php $skipNavbarAssets = true; include('navbar.php'); ?>
 
     <!-- ======================================================== -->
     <!-- MASTER PANORAMIC CONTACT SECTION MATCHING MOCKUP EXACTLY -->

@@ -296,7 +296,7 @@ if (isset($_POST['submit'])) {
 </head>
 
 <body class="bg-[#FAF6F1] font-brand-sans text-[#142132] antialiased min-h-screen flex flex-col">
-    <?php include('navbar.php') ?>
+    <?php $skipNavbarAssets = true; include('navbar.php') ?>
 
     <!-- Master Panoramic Booking Section (Exact Reference Mockup Layout) -->
     <main class="relative flex-1 w-full overflow-hidden bg-[#FAF6F1] flex flex-col justify-between">

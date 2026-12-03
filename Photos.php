@@ -73,7 +73,7 @@
 </head>
 
 <body class="bg-[#FAF7F2] font-brand-sans text-[#142132] antialiased min-h-screen flex flex-col">
-    <?php include('navbar.php') ?>
+    <?php $skipNavbarAssets = true; include('navbar.php') ?>
 
     <!-- Fullscreen Lightbox Modal -->
     <div class="fullScreenImg" id="lightboxModal">

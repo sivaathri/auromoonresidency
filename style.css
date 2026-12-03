@@ -1,11 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=DynaPuff&display=swap');
-/* font-family: 'DynaPuff', cursive; */
-
-@import url('https://fonts.googleapis.com/css2?family=Chelsea+Market&display=swap');
-/* font-family: 'Chelsea Market', cursive; */
-
-@import url('https://fonts.googleapis.com/css2?family=Permanent+Marker&display=swap');
-/* font-family: 'Permanent Marker', cursive; */
+/* Legacy font imports removed for performance; fonts loaded via HTML head */
 
 html, body {
     overflow-x: hidden;
