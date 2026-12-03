@@ -27,7 +27,7 @@
     <meta name="twitter:description" content="Peaceful entire-property homestay in Pondicherry near Auroville for 6 to 12 guests with AC bedrooms, kitchen, and Wi-Fi." />
     <meta name="twitter:image" content="https://www.auromoonresidency.com/assect/images/auro_moon_hero.jpg" />
 
-    <!-- Structured Data: LodgingBusiness, WebSite & FAQPage -->
+    <!-- Structured Data: LodgingBusiness, WebSite, WebPage, ImageObject & FAQPage -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -36,14 +36,24 @@
           "@type": "LodgingBusiness",
           "@id": "https://www.auromoonresidency.com/#lodging",
           "name": "Auro Moon Residency",
-          "description": "Private entire-property homestay in Pondicherry near Auroville for families, couples, and groups of 6 to 12 guests.",
+          "description": "Private entire-property homestay in Anna Nagar, Pondicherry near Auroville for families, couples, and groups of 6 to 12 guests, featuring 2BHK and 3BHK suites.",
           "url": "https://www.auromoonresidency.com/",
           "telephone": "+91-8098299921",
           "email": "info@auromoonresidency.com",
           "priceRange": "₹8,000 - ₹12,000",
+          "hasMap": "https://www.google.com/maps/dir/?api=1&destination=92,+12th+Cross+St,+Anna+Nagar,+Pondicherry,+605013",
           "image": [
-            "https://www.auromoonresidency.com/assect/images/auro_moon_hero.jpg",
-            "https://www.auromoonresidency.com/assect/images/auro_about_bedroom.jpg"
+            {
+              "@type": "ImageObject",
+              "@id": "https://www.auromoonresidency.com/#primaryimage",
+              "url": "https://www.auromoonresidency.com/assect/images/auro_moon_hero.jpg",
+              "caption": "Auro Moon Residency homestay in Pondicherry"
+            },
+            {
+              "@type": "ImageObject",
+              "url": "https://www.auromoonresidency.com/assect/images/auro_about_bedroom.jpg",
+              "caption": "Air-conditioned bedroom at Auro Moon Residency"
+            }
           ],
           "address": {
             "@type": "PostalAddress",
@@ -69,38 +79,95 @@
           "name": "Auro Moon Residency"
         },
         {
+          "@type": "WebPage",
+          "@id": "https://www.auromoonresidency.com/#webpage",
+          "url": "https://www.auromoonresidency.com/",
+          "name": "Auro Moon Residency | Homestay in Pondicherry & Stay Near Auroville",
+          "isPartOf": { "@id": "https://www.auromoonresidency.com/#website" },
+          "about": { "@id": "https://www.auromoonresidency.com/#lodging" },
+          "primaryImageOfPage": { "@id": "https://www.auromoonresidency.com/#primaryimage" }
+        },
+        {
           "@type": "FAQPage",
           "mainEntity": [
             {
               "@type": "Question",
-              "name": "Can we book the entire property at Auro Moon Residency?",
+              "name": "What is Auro Moon Residency?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Yes. Auro Moon Residency offers exclusive entire-property homestay booking rather than individual rooms, accommodating 6 to 12 guests."
+                "text": "Auro Moon Residency is a single-property private homestay in Pondicherry offering peaceful, furnished accommodation for families, couples, and groups of 6 to 12 guests."
               }
             },
             {
               "@type": "Question",
-              "name": "What are the tariffs for Off-Peak and Peak seasons?",
+              "name": "Where is Auro Moon Residency located?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "The entire property tariff is ₹8,000 per night during Off-Peak season and ₹12,000 per night during Peak season (May 01 – June 05 and December 15 – January 05)."
+                "text": "Auro Moon Residency is located at 92, 12th Cross St, Anna Nagar, Pondicherry, 605013, India, close to Pondicherry attractions and within driving distance of Auroville."
               }
             },
             {
               "@type": "Question",
-              "name": "What amenities are included in the stay?",
+              "name": "How can I book a room at Auro Moon Residency?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Included amenities are free high-speed Wi-Fi, air-conditioned bedrooms, an equipped kitchen with refrigerator and gas stove, smart TV, laundry facilities, car parking, and first-aid support."
+                "text": "You can reserve the entire property online through our Booking Page by entering your guest details, selecting check-in and check-out dates, and uploading a valid government ID PDF."
               }
             },
             {
               "@type": "Question",
-              "name": "What ID proof is required for booking?",
+              "name": "What types of accommodation are available?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "A valid government ID PDF (Aadhaar, Driving Licence, Passport, PAN, or Voter ID) is required when submitting your booking request."
+                "text": "The property includes Ground Floor and First Floor 2BHK suites and a Second Floor 3BHK suite, booked exclusively as an entire private homestay for 6 to 12 guests rather than individual rooms."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What are the room prices?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Auro Moon Residency charges for the entire property: ₹8,000 per night during Off-Peak season and ₹12,000 per night during Peak season (May 01 – June 05 and December 15 – January 05)."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What facilities are available?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Facilities include free high-speed Wi-Fi, air-conditioned bedrooms, an equipped kitchen with refrigerator and gas stove, smart TV, laundry facilities, car parking, cab support, and a first-aid kit."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How can I contact Auro Moon Residency?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "You can contact us by phone or WhatsApp at +91 80982 99921, email info@auromoonresidency.com, or submit a message on our Contact Us page."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How can I check room availability?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "You can view booked and available dates on our live Availability Calendar page or directly in the check-in and check-out date picker on the Booking Page."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Is Auro Moon Residency suitable for visitors to Pondicherry?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Its private entire-property layout, equipped kitchen, and Anna Nagar location make it well suited for families, couples, and group travelers visiting Pondicherry and nearby Auroville."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How can I reach Auro Moon Residency?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Navigate to 92, 12th Cross St, Anna Nagar, Pondicherry, 605013 using the Google Maps directions link on our Contact page or footer, or contact us for cab and travel support."
               }
             }
           ]
@@ -1527,37 +1594,91 @@
         <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
             <div class="p-6 rounded-2xl bg-[#FAF7F2] border border-[#ECE5D8]">
                 <h3 class="font-brand-serif text-lg font-bold text-[#1A2839] mb-2">
-                    Can we book the entire property at Auro Moon Residency?
+                    What is Auro Moon Residency?
                 </h3>
                 <p class="text-sm text-[#556270] leading-relaxed m-0">
-                    Yes. We offer exclusive entire-property homestay booking rather than individual rooms, accommodating 6 to 12 guests for families and groups.
+                    Auro Moon Residency is a single-property private homestay in Pondicherry offering peaceful, furnished accommodation for families, couples, and groups of 6 to 12 guests.
                 </p>
             </div>
 
             <div class="p-6 rounded-2xl bg-[#FAF7F2] border border-[#ECE5D8]">
                 <h3 class="font-brand-serif text-lg font-bold text-[#1A2839] mb-2">
-                    What are the tariffs for Off-Peak and Peak seasons?
+                    Where is Auro Moon Residency located?
                 </h3>
                 <p class="text-sm text-[#556270] leading-relaxed m-0">
-                    The entire property tariff is ₹8,000 per night during Off-Peak months and ₹12,000 per night during Peak season (May 01 – June 05 and Dec 15 – Jan 05). See <a href="./OurPrices.html" class="text-[#B88028] font-semibold underline">Tariff &amp; Plans</a>.
+                    We are located at 92, 12th Cross St, Anna Nagar, Pondicherry, 605013, India—close to Pondicherry attractions and within driving distance of Auroville.
                 </p>
             </div>
 
             <div class="p-6 rounded-2xl bg-[#FAF7F2] border border-[#ECE5D8]">
                 <h3 class="font-brand-serif text-lg font-bold text-[#1A2839] mb-2">
-                    What amenities are included in the stay?
+                    How can I book a room at Auro Moon Residency?
                 </h3>
                 <p class="text-sm text-[#556270] leading-relaxed m-0">
-                    Every stay includes free high-speed Wi-Fi, air-conditioned bedrooms, an equipped kitchen with refrigerator and gas stove, smart TV, laundry facilities, and car parking.
+                    You can reserve the entire property on our <a href="./BookingPage.html" class="text-[#B88028] font-semibold underline">Booking Page</a> by selecting check-in and check-out dates, entering guest details, and uploading a valid government ID PDF.
                 </p>
             </div>
 
             <div class="p-6 rounded-2xl bg-[#FAF7F2] border border-[#ECE5D8]">
                 <h3 class="font-brand-serif text-lg font-bold text-[#1A2839] mb-2">
-                    What ID proof is required for booking?
+                    What types of accommodation are available?
                 </h3>
                 <p class="text-sm text-[#556270] leading-relaxed m-0">
-                    A valid government ID PDF (Aadhaar, Driving Licence, Passport, PAN, or Voter ID) is required when submitting your request on the <a href="./BookingPage.html" class="text-[#B88028] font-semibold underline">Booking Page</a>.
+                    The property features Ground Floor and First Floor 2BHK suites and a Second Floor 3BHK suite, booked exclusively as an entire private homestay for 6 to 12 guests. View spaces in our <a href="./Photos.html" class="text-[#B88028] font-semibold underline">Photo Gallery</a>.
+                </p>
+            </div>
+
+            <div class="p-6 rounded-2xl bg-[#FAF7F2] border border-[#ECE5D8]">
+                <h3 class="font-brand-serif text-lg font-bold text-[#1A2839] mb-2">
+                    What are the room prices?
+                </h3>
+                <p class="text-sm text-[#556270] leading-relaxed m-0">
+                    We charge for the entire property: ₹8,000 per night during Off-Peak months and ₹12,000 per night during Peak season (May 01 – June 05 and Dec 15 – Jan 05). See <a href="./OurPrices.html" class="text-[#B88028] font-semibold underline">Tariff &amp; Plans</a>.
+                </p>
+            </div>
+
+            <div class="p-6 rounded-2xl bg-[#FAF7F2] border border-[#ECE5D8]">
+                <h3 class="font-brand-serif text-lg font-bold text-[#1A2839] mb-2">
+                    What facilities are available?
+                </h3>
+                <p class="text-sm text-[#556270] leading-relaxed m-0">
+                    Facilities include free high-speed Wi-Fi, air-conditioned bedrooms, an equipped kitchen with refrigerator and gas stove, smart TV, laundry facilities, car parking, cab support, and a first-aid kit.
+                </p>
+            </div>
+
+            <div class="p-6 rounded-2xl bg-[#FAF7F2] border border-[#ECE5D8]">
+                <h3 class="font-brand-serif text-lg font-bold text-[#1A2839] mb-2">
+                    How can I contact Auro Moon Residency?
+                </h3>
+                <p class="text-sm text-[#556270] leading-relaxed m-0">
+                    Call or WhatsApp us at <a href="tel:8098299921" class="text-[#B88028] font-semibold underline">+91 80982 99921</a>, email <a href="mailto:info@auromoonresidency.com" class="text-[#B88028] font-semibold underline">info@auromoonresidency.com</a>, or message us via <a href="./contact-us.html" class="text-[#B88028] font-semibold underline">Contact Us</a>.
+                </p>
+            </div>
+
+            <div class="p-6 rounded-2xl bg-[#FAF7F2] border border-[#ECE5D8]">
+                <h3 class="font-brand-serif text-lg font-bold text-[#1A2839] mb-2">
+                    How can I check room availability?
+                </h3>
+                <p class="text-sm text-[#556270] leading-relaxed m-0">
+                    You can check live booked and open dates on our <a href="./Calendar.html" class="text-[#B88028] font-semibold underline">Availability Calendar</a> or directly inside the date picker on the <a href="./BookingPage.html" class="text-[#B88028] font-semibold underline">Booking Page</a>.
+                </p>
+            </div>
+
+            <div class="p-6 rounded-2xl bg-[#FAF7F2] border border-[#ECE5D8]">
+                <h3 class="font-brand-serif text-lg font-bold text-[#1A2839] mb-2">
+                    Is Auro Moon Residency suitable for visitors to Pondicherry?
+                </h3>
+                <p class="text-sm text-[#556270] leading-relaxed m-0">
+                    Yes. Its private entire-property layout, equipped kitchen, and Anna Nagar location make it well suited for families, couples, and groups exploring Pondicherry and nearby Auroville.
+                </p>
+            </div>
+
+            <div class="p-6 rounded-2xl bg-[#FAF7F2] border border-[#ECE5D8]">
+                <h3 class="font-brand-serif text-lg font-bold text-[#1A2839] mb-2">
+                    How can I reach Auro Moon Residency?
+                </h3>
+                <p class="text-sm text-[#556270] leading-relaxed m-0">
+                    Navigate to 92, 12th Cross St, Anna Nagar, Pondicherry, 605013 using the <a href="https://www.google.com/maps/dir/?api=1&destination=92,+12th+Cross+St,+Anna+Nagar,+Pondicherry,+605013" target="_blank" rel="noopener noreferrer" class="text-[#B88028] font-semibold underline">Google Maps directions link</a>, or reach out for cab and travel support.
                 </p>
             </div>
         </div>
@@ -1843,14 +1964,14 @@
                     <div class="flex items-center gap-3.5">
                         <i class="fa-solid fa-phone text-[#232F3E] text-sm w-4 text-center"></i>
                         <a href="tel:8098299921" class="text-sm font-medium text-[#232F3E] hover:text-[#C59239] transition-colors no-underline">
-                            +91 98765 43210
+                            +91 80982 99921
                         </a>
                     </div>
 
                     <div class="flex items-center gap-3.5">
                         <i class="fa-regular fa-envelope text-[#232F3E] text-base w-4 text-center"></i>
-                        <a href="mailto:info@auromonresidency.com" class="text-sm font-medium text-[#232F3E] hover:text-[#C59239] transition-colors no-underline break-all">
-                            info@auromonresidency.com
+                        <a href="mailto:info@auromoonresidency.com" class="text-sm font-medium text-[#232F3E] hover:text-[#C59239] transition-colors no-underline break-all">
+                            info@auromoonresidency.com
                         </a>
                     </div>
 

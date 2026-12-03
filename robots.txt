@@ -1,7 +1,82 @@
+# Traditional Search Engine Crawlers
+User-agent: Googlebot
+Allow: /
+Disallow: /Admin.php
+Disallow: /Booked.php
+Disallow: /ContactSubmissions.php
+Disallow: /login.php
+Disallow: /forgot-password.php
+Disallow: /fetch.php
+Disallow: /contactBackend.php
+Disallow: /calender-dates.php
+Disallow: /dbconfig.php
+Disallow: /uploads/
+Disallow: /mailsent/
+
+User-agent: Bingbot
+Allow: /
+Disallow: /Admin.php
+Disallow: /Booked.php
+Disallow: /ContactSubmissions.php
+Disallow: /login.php
+Disallow: /forgot-password.php
+Disallow: /fetch.php
+Disallow: /contactBackend.php
+Disallow: /calender-dates.php
+Disallow: /dbconfig.php
+Disallow: /uploads/
+Disallow: /mailsent/
+
+# AI Search & Answer Engine Crawlers (Discovery & Live Answers)
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /Admin.php
+Disallow: /Booked.php
+Disallow: /ContactSubmissions.php
+Disallow: /login.php
+Disallow: /forgot-password.php
+Disallow: /fetch.php
+Disallow: /contactBackend.php
+Disallow: /calender-dates.php
+Disallow: /dbconfig.php
+Disallow: /uploads/
+Disallow: /mailsent/
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /Admin.php
+Disallow: /Booked.php
+Disallow: /ContactSubmissions.php
+Disallow: /login.php
+Disallow: /forgot-password.php
+Disallow: /fetch.php
+Disallow: /contactBackend.php
+Disallow: /calender-dates.php
+Disallow: /dbconfig.php
+Disallow: /uploads/
+Disallow: /mailsent/
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /Admin.php
+Disallow: /Booked.php
+Disallow: /ContactSubmissions.php
+Disallow: /login.php
+Disallow: /forgot-password.php
+Disallow: /fetch.php
+Disallow: /contactBackend.php
+Disallow: /calender-dates.php
+Disallow: /dbconfig.php
+Disallow: /uploads/
+Disallow: /mailsent/
+
+# AI Model Training Crawler (Disallow training ingestion while keeping search bots open)
+User-agent: GPTBot
+Disallow: /
+
+# Default Policy for Other Crawlers
 User-agent: *
 Allow: /
-
-# Block admin, authentication, and backend endpoints from indexing
 Disallow: /Admin.php
 Disallow: /Booked.php
 Disallow: /ContactSubmissions.php

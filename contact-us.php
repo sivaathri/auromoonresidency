@@ -160,8 +160,8 @@
                         </div>
                         <div class="min-w-0 flex-1">
                             <span class="text-[11px] font-bold text-gray-500 block uppercase tracking-wide leading-tight">Call Us</span>
-                            <a href="tel:9876543210" class="text-sm sm:text-[15px] font-bold text-[#142132] hover:text-[#C59239] transition-colors leading-snug block mt-0.5 no-underline">
-                                +91 98765 43210
+                            <a href="tel:8098299921" class="text-sm sm:text-[15px] font-bold text-[#142132] hover:text-[#C59239] transition-colors leading-snug block mt-0.5 no-underline">
+                                +91 80982 99921
                             </a>
                             <span class="text-[11px] text-gray-400 block mt-0.5 leading-tight">Mon - Sun, 9:00 AM - 9:00 PM</span>
                         </div>
@@ -189,8 +189,8 @@
                         <div class="min-w-0 flex-1">
                             <span class="text-[11px] font-bold text-gray-500 block uppercase tracking-wide leading-tight">Our Location</span>
                             <span class="text-sm sm:text-[15px] font-bold text-[#142132] block leading-snug mt-0.5">Auro Moon Residency</span>
-                            <span class="text-xs text-[#525D6C] block mt-0.5 leading-tight">Pondicherry, India</span>
-                            <span class="text-[11px] text-gray-400 block mt-0.5 leading-tight">Close to beach &amp; major attractions</span>
+                            <span class="text-xs text-[#525D6C] block mt-0.5 leading-tight">92, 12th Cross St, Anna Nagar</span>
+                            <span class="text-[11px] text-gray-400 block mt-0.5 leading-tight">Pondicherry, 605013, India</span>
                         </div>
                     </div>
 
@@ -202,7 +202,7 @@
                         <div class="min-w-0 flex-1">
                             <span class="text-[11px] font-bold text-gray-500 block uppercase tracking-wide leading-tight">Chat on WhatsApp</span>
                             <a href="https://wa.me/918098299921?text=Hello%20Auro%20Moon%20Residency%2C%20I%20would%20like%20to%20enquire%20about%20room%20availability%20and%20rates." target="_blank" rel="noopener noreferrer" class="text-sm sm:text-[15px] font-bold text-[#142132] hover:text-[#C59239] transition-colors leading-snug block mt-0.5 no-underline">
-                                +91 98765 43210
+                                +91 80982 99921
                             </a>
                             <span class="text-[11px] text-gray-400 block mt-0.5 leading-tight">Quick response</span>
                         </div>
