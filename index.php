@@ -189,7 +189,8 @@
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600;1,700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600;1,700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+    <noscript><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600;1,700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet"></noscript>
 
     <!-- css link -->
     <link rel="stylesheet" href="style.css">
@@ -704,9 +705,10 @@
                 <div class="lg:col-span-6">
                     <div class="relative w-full rounded-2xl md:rounded-3xl overflow-hidden shadow-2xl bg-white border border-[#E8DFC8]">
                         <img 
-                            src="./assect/images/auro_about_bedroom.jpg" 
+                            src="./assect/images/auro_about_bedroom_opt.jpg" 
                             alt="A Comfortable Home at Auro Moon Residency" 
                             class="w-full h-auto object-cover transform hover:scale-105 transition-transform duration-700 ease-out"
+                            loading="lazy"
                         />
                     </div>
                 </div>
@@ -1613,8 +1615,8 @@ document.addEventListener('DOMContentLoaded', function() {
     });
         // Preload only secondary hero slides after initial paint
         const images = [
-            "./assect/images/auro_moon_hero.jpg",
-            "./assect/images/herobg2.png"
+            "./assect/images/auro_moon_hero_opt.jpg",
+            "./assect/images/herobg2.jpg"
         ];
 
         function preloadImages() {
