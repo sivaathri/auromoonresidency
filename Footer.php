@@ -302,20 +302,11 @@
                 <div class="w-full h-[1px] bg-stone-700/60"></div>
             </div>
 
-            <!-- Legal Links & Copyright Row -->
-            <div class="relative z-20 w-full max-w-[1650px] 2xl:max-w-[1740px] mx-auto px-4 sm:px-6 lg:px-8 xl:px-10 flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-[#9CA3AF]">
+            <!-- Copyright Row -->
+            <div class="relative z-20 w-full max-w-[1650px] 2xl:max-w-[1740px] mx-auto px-4 sm:px-6 lg:px-8 xl:px-10 flex items-center justify-center text-xs text-[#9CA3AF]">
                 
-                <!-- Left: Policies -->
-                <div class="flex flex-wrap items-center justify-center md:justify-start gap-2 sm:gap-3 text-stone-400">
-                    <a href="#" class="hover:text-[#DEAA52] transition-colors no-underline text-stone-400">Privacy Policy</a>
-                    <span class="text-stone-600">|</span>
-                    <a href="#" class="hover:text-[#DEAA52] transition-colors no-underline text-stone-400">Terms &amp; Conditions</a>
-                    <span class="text-stone-600">|</span>
-                    <a href="#" class="hover:text-[#DEAA52] transition-colors no-underline text-stone-400">Cancellation Policy</a>
-                </div>
-
-                <!-- Right: Copyright & Made with Love -->
-                <div class="flex flex-wrap items-center justify-center md:justify-end gap-2 text-stone-400 text-center md:text-right">
+                <!-- Copyright & Made with Love -->
+                <div class="flex flex-wrap items-center justify-center gap-2 text-stone-400 text-center">
                     <span>&copy; <?php echo date("Y"); ?> Auro Moon Residency. All rights reserved.</span>
                     <span class="text-stone-600 hidden sm:inline">|</span>
                     <span class="hidden sm:inline">Designed with <i class="fa-solid fa-heart text-red-500 text-[11px] mx-0.5"></i> in Pondicherry</span>
