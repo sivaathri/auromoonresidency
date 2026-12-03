@@ -464,7 +464,7 @@
     <!-- Top Feature Highlights Bar -->
     <section class="bg-[#FAF7F2] border-b border-[#ECE5D8] py-8 font-brand-sans">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid grid-cols-2 md:grid-cols-4 divide-y md:divide-y-0 md:divide-x divide-[#ECE5D8]">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-y-2 md:gap-y-0 md:divide-x divide-[#ECE5D8]">
                 <!-- Feature 1: Entire Property -->
                 <div class="flex flex-col items-center text-center px-4 py-4 md:py-2">
                     <div class="w-12 h-12 flex items-center justify-center mb-2.5">

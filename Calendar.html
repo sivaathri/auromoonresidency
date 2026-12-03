@@ -13,25 +13,22 @@
     <link rel="stylesheet" href="style.css">
     <!-- calender -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/fullcalendar/3.4.0/fullcalendar.css" />
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/4.0.0-alpha.6/css/bootstrap.css" />
     <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/jqueryui/1.12.1/jquery-ui.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/moment.js/2.18.1/moment.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/fullcalendar/3.4.0/fullcalendar.min.js"></script>
     <style>
-        .nav_list li #contact {
-            color: #fff;
+        .font-brand-serif {
+            font-family: 'Playfair Display', 'Cormorant Garamond', Georgia, serif;
         }
-
-        .nav_list li #contact:hover {
-            color: #68bb47;
-            transition-duration: 0.5s;
+        .font-brand-sans {
+            font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
         }
     </style>
 
 </head>
 
-<body>
+<body class="bg-[#FAF7F2] font-brand-sans text-[#142132] antialiased min-h-screen flex flex-col">
     <!-- Font and Tailwind CDN (in case not already in parent) -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -267,7 +264,7 @@
 
         <div class="flex justify-center my-8">
             <a href="./BookingPage.html" 
-                class="w-full max-w-[320px] py-4 px-8 bg-[#E5A93C] hover:bg-[#d69829] text-[#1a140c] font-semibold text-base sm:text-lg rounded-xl shadow-[0_4px_20px_rgba(229,169,60,0.4)] hover:shadow-[0_6px_25px_rgba(229,169,60,0.55)] hover:-translate-y-0.5 transition-all duration-200 no-underline inline-flex items-center justify-center gap-3">
+                class="gold-btn w-full max-w-[320px] py-4 px-8 bg-[#E5A93C] hover:bg-[#d69829] text-[#1a140c] font-semibold text-base sm:text-lg rounded-xl shadow-[0_4px_20px_rgba(229,169,60,0.4)] hover:shadow-[0_6px_25px_rgba(229,169,60,0.55)] hover:-translate-y-0.5 transition-all duration-200 no-underline inline-flex items-center justify-center gap-3">
                 <i class="fa-regular fa-calendar-days text-lg"></i>
                 <span>Book Your Stay</span>
                 <i class="fa-solid fa-arrow-right-long text-base"></i>

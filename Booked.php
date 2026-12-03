@@ -58,7 +58,7 @@ $statement->execute();
             } else { ?>
                 <div class="row align-items-center mt-3 shadow-lg p-2 mx-2" style="background-color: white; border-radius:10px">
                     <div class="" style="align-self: center;">
-                        <div class=" fs-4 fw-bold text-center">No Data found</span></div>
+                        <div class=" fs-4 fw-bold text-center">No Data found</div>
                     </div>
                 </div>
             <?php  }

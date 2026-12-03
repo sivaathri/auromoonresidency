@@ -32,8 +32,8 @@ $statement->execute();
 
     <div class="pb-3" style="min-height:100vh ;">
         <?php include('navbar.php') ?>
-        <div class="text-end p-3">
-            <a href="./ContactSubmissions.php" class="text-decoration-none me-3">
+        <div class="d-flex flex-wrap justify-content-end gap-3 p-3">
+            <a href="./ContactSubmissions.php" class="text-decoration-none">
                 <i class="fa fa-envelope"></i> Contact Submissions
             </a>
             <a href="./Booked.php" class="text-decoration-none">
@@ -79,7 +79,7 @@ $statement->execute();
             } else { ?>
                 <div class="row align-items-center mt-3 shadow-lg p-2 mx-2" style="background-color: white; border-radius:10px">
                     <div class="" style="align-self: center;">
-                        <div class=" fs-4 fw-bold text-center">No Data found</span></div>
+                        <div class=" fs-4 fw-bold text-center">No Data found</div>
                     </div>
                 </div>
             <?php }

@@ -69,7 +69,13 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         .btn-forgot:hover { background-color: #0a4d4a; transform: translateY(-2px); box-shadow: 0 4px 12px rgba(18, 120, 115, 0.3); }
         .support { text-align: center; margin-top: 24px; font-size: 14px; color: #6b7280; }
         .support a { color: #127873; font-weight: 500; text-decoration: none; }
-        .wave { position: fixed; top: 0; left: 0; width: 100%; z-index: -1; }
+        .wave { position: fixed; top: 0; left: 0; width: 100%; z-index: -1; pointer-events: none; }
+        @media (max-width: 480px) {
+            .container { padding: 12px; }
+            .card-left { padding: 28px 16px; }
+            .card-right { padding: 24px 18px; }
+            .logo-box h1 { font-size: 22px; }
+        }
     </style>
 </head>
 <body>

@@ -323,6 +323,8 @@ if (isset($_POST['submit'])) {
             display: flex;
             align-items: center;
             justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 8px;
             margin-top: 2px;
             margin-bottom: 8px;
             font-size: 13.5px;
