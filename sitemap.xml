@@ -4,39 +4,40 @@
       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
       xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
             http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
-<!-- created with Free Online Sitemap Generator www.xml-sitemaps.com -->
-
-
-<url>
-  <loc>https://www.auromoonresidency.com/</loc>
-  <lastmod>2022-10-14T05:27:41+00:00</lastmod>
-  <priority>1.00</priority>
-</url>
-<url>
-  <loc>https://www.auromoonresidency.com/Photos.php</loc>
-  <lastmod>2022-10-14T05:27:41+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://www.auromoonresidency.com/Calendar.php</loc>
-  <lastmod>2022-10-14T05:27:41+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://www.auromoonresidency.com/OurPrices.php</loc>
-  <lastmod>2022-10-14T05:27:41+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://www.auromoonresidency.com/login.php</loc>
-  <lastmod>2022-10-14T05:27:41+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-<url>
-  <loc>https://www.auromoonresidency.com/BookingPage.php</loc>
-  <lastmod>2022-10-14T05:27:41+00:00</lastmod>
-  <priority>0.80</priority>
-</url>
-
-
+  <url>
+    <loc>https://www.auromoonresidency.com/</loc>
+    <lastmod>2026-12-03T00:00:00+05:30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.00</priority>
+  </url>
+  <url>
+    <loc>https://www.auromoonresidency.com/Photos.php</loc>
+    <lastmod>2026-12-03T00:00:00+05:30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://www.auromoonresidency.com/OurPrices.php</loc>
+    <lastmod>2026-12-03T00:00:00+05:30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://www.auromoonresidency.com/BookingPage.php</loc>
+    <lastmod>2026-12-03T00:00:00+05:30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+  </url>
+  <url>
+    <loc>https://www.auromoonresidency.com/Calendar.php</loc>
+    <lastmod>2026-12-03T00:00:00+05:30</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.75</priority>
+  </url>
+  <url>
+    <loc>https://www.auromoonresidency.com/contact-us.php</loc>
+    <lastmod>2026-12-03T00:00:00+05:30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.80</priority>
+  </url>
 </urlset>

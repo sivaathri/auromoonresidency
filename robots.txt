@@ -1,4 +1,23 @@
 User-agent: *
-Disallow:
+Allow: /
+
+# Block admin, authentication, and backend endpoints from indexing
+Disallow: /Admin.php
+Disallow: /Booked.php
+Disallow: /ContactSubmissions.php
+Disallow: /login.php
+Disallow: /forgot-password.php
+Disallow: /fetch.php
+Disallow: /contactBackend.php
+Disallow: /calender-dates.php
+Disallow: /dbconfig.php
+Disallow: /download_tanto.php
+Disallow: /footer_preview.php
+Disallow: /prepare_login_assets.php
+Disallow: /setup_location.php
+Disallow: /setup_login_assets.php
+Disallow: /test_dimensions.php
+Disallow: /uploads/
+Disallow: /mailsent/
 
 Sitemap: https://www.auromoonresidency.com/sitemap.xml

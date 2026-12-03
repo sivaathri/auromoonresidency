@@ -5,9 +5,28 @@
     <meta charset="UTF-8" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="smile4kids" />
+    <meta name="description" content="Check live date availability for Auro Moon Residency homestay in Pondicherry near Auroville before reserving your stay." />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://www.auromoonresidency.com/Calendar.php" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Auro Moon Residency" />
+    <meta property="og:title" content="Availability Calendar | Auro Moon Residency Pondicherry" />
+    <meta property="og:description" content="Check available dates for Auro Moon Residency homestay in Pondicherry near Auroville." />
+    <meta property="og:url" content="https://www.auromoonresidency.com/Calendar.php" />
+    <meta property="og:image" content="https://www.auromoonresidency.com/assect/images/auro_moon_hero.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
     <link rel="shortcut icon" href="./assect/logo/auro_moon_logo.png" type="image/png">
-    <title>Auro Moon Residency || Calendar</title>
+    <title>Availability Calendar | Auro Moon Residency Pondicherry</title>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.auromoonresidency.com/" },
+        { "@type": "ListItem", "position": 2, "name": "Availability Calendar", "item": "https://www.auromoonresidency.com/Calendar.php" }
+      ]
+    }
+    </script>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-1BmE4kWBq78iYhFldvKuhfTAU6auU8tT94WrHftjDbrCEXSU1oBoqyl2QvZ6jIW3" crossorigin="anonymous">
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-ka7Sk0Gln4gmtz2MlQnikT1wXgYsOg+OMhuP+IlRH9sENBO0LRn5q+8nbTov4+1p" crossorigin="anonymous"></script>
     <link rel="stylesheet" href="style.css">

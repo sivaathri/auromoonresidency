@@ -6,7 +6,30 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="shortcut icon" href="./assect/logo/auro_moon_logo.png" type="image/png">
-    <title>Auro Moon Residency || Photo Gallery</title>
+    <title>Photo Gallery | Auro Moon Residency Homestay Pondicherry</title>
+    <meta name="description" content="Explore photos of Auro Moon Residency in Pondicherry near Auroville, including our 2BHK and 3BHK suites, AC bedrooms, living halls, and equipped kitchens.">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://www.auromoonresidency.com/Photos.php" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Auro Moon Residency" />
+    <meta property="og:title" content="Photo Gallery | Auro Moon Residency Homestay Pondicherry" />
+    <meta property="og:description" content="View bedrooms, living rooms, kitchens, and exterior photos of Auro Moon Residency in Pondicherry." />
+    <meta property="og:url" content="https://www.auromoonresidency.com/Photos.php" />
+    <meta property="og:image" content="https://www.auromoonresidency.com/assect/images/auro_about_bedroom.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Photo Gallery | Auro Moon Residency Homestay Pondicherry" />
+    <meta name="twitter:description" content="View bedrooms, living rooms, kitchens, and exterior photos of Auro Moon Residency in Pondicherry." />
+    <meta name="twitter:image" content="https://www.auromoonresidency.com/assect/images/auro_about_bedroom.jpg" />
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.auromoonresidency.com/" },
+        { "@type": "ListItem", "position": 2, "name": "Photo Gallery", "item": "https://www.auromoonresidency.com/Photos.php" }
+      ]
+    }
+    </script>
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>

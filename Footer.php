@@ -77,8 +77,8 @@
                 <div class="flex items-start gap-3">
                     <i class="fa-solid fa-location-dot text-[#1F2937] text-base mt-0.5"></i>
                     <div>
-                        <div class="text-sm font-bold text-[#1F2937]">Pondicherry, India</div>
-                        <div class="text-xs text-[#6B7788] mt-0.5">Close to beach &amp; major attractions</div>
+                        <div class="text-sm font-bold text-[#1F2937]">92, 12th Cross St, Anna Nagar, Pondicherry 605013</div>
+                        <div class="text-xs text-[#6B7788] mt-0.5">Close to Pondicherry attractions &amp; Auroville</div>
                     </div>
                 </div>
             </div>
@@ -151,15 +151,15 @@
                     <div class="flex items-center gap-3.5">
                         <i class="fa-solid fa-phone text-[#232F3E] text-sm w-4 text-center"></i>
                         <a href="tel:8098299921" class="text-sm font-medium text-[#232F3E] hover:text-[#C59239] transition-colors no-underline">
-                            +91 98765 43210
+                            +91 80982 99921
                         </a>
                     </div>
 
                     <!-- Email -->
                     <div class="flex items-center gap-3.5">
                         <i class="fa-regular fa-envelope text-[#232F3E] text-base w-4 text-center"></i>
-                        <a href="mailto:info@auromonresidency.com" class="text-sm font-medium text-[#232F3E] hover:text-[#C59239] transition-colors no-underline break-all">
-                            info@auromonresidency.com
+                        <a href="mailto:info@auromoonresidency.com" class="text-sm font-medium text-[#232F3E] hover:text-[#C59239] transition-colors no-underline break-all">
+                            info@auromoonresidency.com
                         </a>
                     </div>
 
@@ -167,8 +167,8 @@
                     <div class="flex items-start gap-3.5">
                         <i class="fa-solid fa-location-dot text-[#232F3E] text-base w-4 text-center mt-0.5"></i>
                         <div>
-                            <span class="text-sm font-bold text-[#1F2937] block">Pondicherry, India</span>
-                            <span class="text-xs text-[#6B7788] block mt-0.5">Close to beach &amp; major attractions</span>
+                            <span class="text-sm font-bold text-[#1F2937] block">92, 12th Cross St, Anna Nagar</span>
+                            <span class="text-xs text-[#6B7788] block mt-0.5">Pondicherry, 605013, India</span>
                         </div>
                     </div>
 

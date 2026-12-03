@@ -5,7 +5,30 @@
     <meta charset="UTF-8" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Auro Moon Residency || Our Pricing</title>
+    <title>Tariff &amp; Plans | Auro Moon Residency Homestay Pondicherry</title>
+    <meta name="description" content="View transparent entire-property tariffs at Auro Moon Residency in Pondicherry: ₹8,000/night Off-Peak and ₹12,000/night Peak season for 6 to 12 guests.">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://www.auromoonresidency.com/OurPrices.php" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Auro Moon Residency" />
+    <meta property="og:title" content="Tariff &amp; Plans | Auro Moon Residency Homestay Pondicherry" />
+    <meta property="og:description" content="Exclusive entire-property homestay booking for 6 to 12 guests in Pondicherry near Auroville." />
+    <meta property="og:url" content="https://www.auromoonresidency.com/OurPrices.php" />
+    <meta property="og:image" content="https://www.auromoonresidency.com/assect/images/auro_moon_hero.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Tariff &amp; Plans | Auro Moon Residency Homestay Pondicherry" />
+    <meta name="twitter:description" content="Exclusive entire-property homestay booking for 6 to 12 guests in Pondicherry near Auroville." />
+    <meta name="twitter:image" content="https://www.auromoonresidency.com/assect/images/auro_moon_hero.jpg" />
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.auromoonresidency.com/" },
+        { "@type": "ListItem", "position": 2, "name": "Tariff & Plans", "item": "https://www.auromoonresidency.com/OurPrices.php" }
+      ]
+    }
+    </script>
     <link rel="shortcut icon" href="./assect/logo/auro_moon_logo.png" type="image/png">
     
     <!-- Google Fonts -->
