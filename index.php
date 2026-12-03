@@ -184,18 +184,17 @@
     </script>
 
     <link rel="shortcut icon" href="./assect/logo/auro_moon_logo.svg" type="image/svg+xml">
-    <link rel="preload" as="image" href="./assect/images/herobg3.png" fetchpriority="high">
+    <link rel="preload" as="image" href="./assect/images/herobg3.jpg" fetchpriority="high">
     
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600;1,700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-1BmE4kWBq78iYhFldvKuhfTAU6auU8tT94WrHftjDbrCEXSU1oBoqyl2QvZ6jIW3" crossorigin="anonymous">
-    <script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-ka7Sk0Gln4gmtz2MlQnikT1wXgYsOg+OMhuP+IlRH9sENBO0LRn5q+8nbTov4+1p" crossorigin="anonymous"></script>
-    <!-- css link    -->
+    <!-- css link -->
     <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"></noscript>
     <script src="https://cdn.tailwindcss.com"></script>
 
 
@@ -546,10 +545,10 @@
         <!-- Background Image Container -->
         <div id="heroBgContainer" class="absolute inset-0 overflow-hidden pointer-events-none">
             <div id="heroSlide0" class="hero-bg-slide" style="transform: translateX(0%) translateZ(0);">
-                <img src="./assect/images/herobg3.png" alt="Auro Moon Residency Homestay in Pondicherry" fetchpriority="high" decoding="sync" class="w-full h-full object-cover object-center" />
+                <img src="./assect/images/herobg3.jpg" alt="Auro Moon Residency Homestay in Pondicherry" width="1440" height="775" fetchpriority="high" decoding="sync" class="w-full h-full object-cover object-center" />
             </div>
-            <div id="heroSlide1" class="hero-bg-slide" style="background-image: url('./assect/images/auro_moon_hero.jpg'); transform: translateX(100%) translateZ(0);"></div>
-            <div id="heroSlide2" class="hero-bg-slide" style="background-image: url('./assect/images/herobg2.png'); transform: translateX(100%) translateZ(0);"></div>
+            <div id="heroSlide1" class="hero-bg-slide" style="background-image: url('./assect/images/auro_moon_hero_opt.jpg'); transform: translateX(100%) translateZ(0);"></div>
+            <div id="heroSlide2" class="hero-bg-slide" style="background-image: url('./assect/images/herobg2.jpg'); transform: translateX(100%) translateZ(0);"></div>
         </div>
 
 
