@@ -541,6 +541,7 @@
 
 <body style="background-color:#fff;">
     <?php $skipNavbarAssets = true; include('navbar.php') ?>
+    <main>
     <!-- Exact Auro Moon Residency Hero Section -->
     <section id="home" class="relative w-full flex items-center overflow-hidden font-brand-sans min-h-[580px] sm:min-h-[640px] lg:h-[calc(100vh-80px)] lg:min-h-[720px] py-12 lg:py-0">
         <!-- Background Image Container -->
@@ -640,8 +641,8 @@
                             <path d="M19 7V4h-3v1.5"/>
                         </svg>
                     </div>
-                    <h3 class="font-bold text-[#1C2530] text-sm md:text-base leading-tight mb-1 font-brand-sans">Entire Property</h3>
-                    <p class="text-xs md:text-sm text-gray-500 font-normal font-brand-sans">Private & Peaceful Stay</p>
+                    <h2 class="font-bold text-[#1C2530] text-sm md:text-base leading-tight mb-1 font-brand-sans">Entire Property</h2>
+                    <p class="text-xs md:text-sm text-gray-600 font-normal font-brand-sans">Private & Peaceful Stay</p>
                 </div>
 
                 <!-- Feature 2: Prime Location -->
@@ -652,8 +653,8 @@
                             <circle cx="12" cy="9" r="2.5" fill="#DE9E36"/>
                         </svg>
                     </div>
-                    <h3 class="font-bold text-[#1C2530] text-sm md:text-base leading-tight mb-1 font-brand-sans">Prime Location</h3>
-                    <p class="text-xs md:text-sm text-gray-500 font-normal font-brand-sans">Close to Beach & Attractions</p>
+                    <h2 class="font-bold text-[#1C2530] text-sm md:text-base leading-tight mb-1 font-brand-sans">Prime Location</h2>
+                    <p class="text-xs md:text-sm text-gray-600 font-normal font-brand-sans">Close to Beach & Attractions</p>
                 </div>
 
                 <!-- Feature 3: Fully Furnished -->
@@ -665,8 +666,8 @@
                             <path d="M4 14h16"/>
                         </svg>
                     </div>
-                    <h3 class="font-bold text-[#1C2530] text-sm md:text-base leading-tight mb-1 font-brand-sans">Fully Furnished</h3>
-                    <p class="text-xs md:text-sm text-gray-500 font-normal font-brand-sans">Modern & Comfortable</p>
+                    <h2 class="font-bold text-[#1C2530] text-sm md:text-base leading-tight mb-1 font-brand-sans">Fully Furnished</h2>
+                    <p class="text-xs md:text-sm text-gray-600 font-normal font-brand-sans">Modern & Comfortable</p>
                 </div>
 
                 <!-- Feature 4: Safe & Secure -->
@@ -677,8 +678,8 @@
                             <path d="M9 12l2 2 4-4"/>
                         </svg>
                     </div>
-                    <h3 class="font-bold text-[#1C2530] text-sm md:text-base leading-tight mb-1 font-brand-sans">Safe & Secure</h3>
-                    <p class="text-xs md:text-sm text-gray-500 font-normal font-brand-sans">A Homely Atmosphere</p>
+                    <h2 class="font-bold text-[#1C2530] text-sm md:text-base leading-tight mb-1 font-brand-sans">Safe & Secure</h2>
+                    <p class="text-xs md:text-sm text-gray-600 font-normal font-brand-sans">A Homely Atmosphere</p>
                 </div>
             </div>
         </div>
@@ -716,7 +717,7 @@
                 <!-- Right Content Column -->
                 <div class="lg:col-span-6 pl-0 lg:pl-6">
                     <!-- Kicker -->
-                    <p class="text-[#B88028] text-xs md:text-sm font-semibold tracking-[0.24em] uppercase mb-2.5 select-none font-brand-sans">
+                    <p class="text-[#9A6518] text-xs md:text-sm font-semibold tracking-[0.24em] uppercase mb-2.5 select-none font-brand-sans">
                         ABOUT
                     </p>
 
@@ -751,7 +752,7 @@
             <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-5 mb-7 sm:mb-9">
                 <!-- Title & Kicker -->
                 <div>
-                    <p class="text-[#B88028] text-xs sm:text-sm font-bold tracking-[0.24em] uppercase mb-2 select-none">
+                    <p class="text-[#9A6518] text-xs sm:text-sm font-bold tracking-[0.24em] uppercase mb-2 select-none">
                         GALLERY
                     </p>
                     <h2 class="font-brand-serif text-3xl sm:text-4xl md:text-5xl font-bold text-[#1A2839] leading-tight">
@@ -837,7 +838,7 @@
             <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-5 mb-10 sm:mb-12">
                 <!-- Title & Kicker -->
                 <div>
-                    <p class="text-[#B88028] text-xs sm:text-sm font-bold tracking-[0.24em] uppercase mb-2 select-none">
+                    <p class="text-[#9A6518] text-xs sm:text-sm font-bold tracking-[0.24em] uppercase mb-2 select-none">
                         AMENITIES
                     </p>
                     <h2 class="font-brand-serif text-3xl sm:text-4xl md:text-5xl font-bold text-[#1A2839] leading-tight">
@@ -1014,7 +1015,7 @@ if (!function_exists('getHighResImg')) {
         <!-- Section Header Row -->
         <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-5">
             <div>
-                <p class="text-[#B88028] text-xs sm:text-sm font-bold tracking-[0.24em] uppercase mb-2 select-none">
+                <p class="text-[#9A6518] text-xs sm:text-sm font-bold tracking-[0.24em] uppercase mb-2 select-none">
                     LOCAL GUIDE
                 </p>
                 <h2 class="font-brand-serif text-3xl sm:text-4xl md:text-5xl font-bold text-[#1A2839] leading-tight">
@@ -1415,7 +1416,7 @@ if (!function_exists('getHighResImg')) {
 <section id="faq" class="py-12 md:py-16 bg-white font-brand-sans border-t border-[#ECE5D8]">
     <div class="max-w-5xl mx-auto px-6 sm:px-8 lg:px-12">
         <div class="text-center max-w-2xl mx-auto mb-9 sm:mb-11">
-            <p class="text-[#B88028] text-xs sm:text-sm font-bold tracking-[0.24em] uppercase mb-2 select-none">
+            <p class="text-[#9A6518] text-xs sm:text-sm font-bold tracking-[0.24em] uppercase mb-2 select-none">
                 GUEST INFORMATION
             </p>
             <h2 class="font-brand-serif text-3xl sm:text-4xl font-bold text-[#1A2839] leading-tight">
@@ -1448,7 +1449,7 @@ if (!function_exists('getHighResImg')) {
                     How can I book a room at Auro Moon Residency?
                 </h3>
                 <p class="text-sm text-[#556270] leading-relaxed m-0">
-                    You can reserve the entire property on our <a href="./BookingPage.php" class="text-[#B88028] font-semibold underline">Booking Page</a> by selecting check-in and check-out dates, entering guest details, and uploading a valid government ID PDF.
+                    You can reserve the entire property on our <a href="./BookingPage.php" class="text-[#9A6518] font-semibold underline">Booking Page</a> by selecting check-in and check-out dates, entering guest details, and uploading a valid government ID PDF.
                 </p>
             </div>
 
@@ -1457,7 +1458,7 @@ if (!function_exists('getHighResImg')) {
                     What types of accommodation are available?
                 </h3>
                 <p class="text-sm text-[#556270] leading-relaxed m-0">
-                    The property features Ground Floor and First Floor 2BHK suites and a Second Floor 3BHK suite, booked exclusively as an entire private homestay for 6 to 12 guests. View spaces in our <a href="./Photos.php" class="text-[#B88028] font-semibold underline">Photo Gallery</a>.
+                    The property features Ground Floor and First Floor 2BHK suites and a Second Floor 3BHK suite, booked exclusively as an entire private homestay for 6 to 12 guests. View spaces in our <a href="./Photos.php" class="text-[#9A6518] font-semibold underline">Photo Gallery</a>.
                 </p>
             </div>
 
@@ -1466,7 +1467,7 @@ if (!function_exists('getHighResImg')) {
                     What are the room prices?
                 </h3>
                 <p class="text-sm text-[#556270] leading-relaxed m-0">
-                    We charge for the entire property: ₹8,000 per night during Off-Peak months and ₹12,000 per night during Peak season (May 01 – June 05 and Dec 15 – Jan 05). See <a href="./OurPrices.php" class="text-[#B88028] font-semibold underline">Tariff &amp; Plans</a>.
+                    We charge for the entire property: ₹8,000 per night during Off-Peak months and ₹12,000 per night during Peak season (May 01 – June 05 and Dec 15 – Jan 05). See <a href="./OurPrices.php" class="text-[#9A6518] font-semibold underline">Tariff &amp; Plans</a>.
                 </p>
             </div>
 
@@ -1484,7 +1485,7 @@ if (!function_exists('getHighResImg')) {
                     How can I contact Auro Moon Residency?
                 </h3>
                 <p class="text-sm text-[#556270] leading-relaxed m-0">
-                    Call or WhatsApp us at <a href="tel:8098299921" class="text-[#B88028] font-semibold underline">+91 80982 99921</a>, email <a href="mailto:info@auromoonresidency.com" class="text-[#B88028] font-semibold underline">info@auromoonresidency.com</a>, or message us via <a href="./contact-us.php" class="text-[#B88028] font-semibold underline">Contact Us</a>.
+                    Call or WhatsApp us at <a href="tel:8098299921" class="text-[#9A6518] font-semibold underline">+91 80982 99921</a>, email <a href="mailto:info@auromoonresidency.com" class="text-[#9A6518] font-semibold underline">info@auromoonresidency.com</a>, or message us via <a href="./contact-us.php" class="text-[#9A6518] font-semibold underline">Contact Us</a>.
                 </p>
             </div>
 
@@ -1493,7 +1494,7 @@ if (!function_exists('getHighResImg')) {
                     How can I check room availability?
                 </h3>
                 <p class="text-sm text-[#556270] leading-relaxed m-0">
-                    You can check live booked and open dates on our <a href="./Calendar.php" class="text-[#B88028] font-semibold underline">Availability Calendar</a> or directly inside the date picker on the <a href="./BookingPage.php" class="text-[#B88028] font-semibold underline">Booking Page</a>.
+                    You can check live booked and open dates on our <a href="./Calendar.php" class="text-[#9A6518] font-semibold underline">Availability Calendar</a> or directly inside the date picker on the <a href="./BookingPage.php" class="text-[#9A6518] font-semibold underline">Booking Page</a>.
                 </p>
             </div>
 
@@ -1511,12 +1512,13 @@ if (!function_exists('getHighResImg')) {
                     How can I reach Auro Moon Residency?
                 </h3>
                 <p class="text-sm text-[#556270] leading-relaxed m-0">
-                    Navigate to 92, 12th Cross St, Anna Nagar, Pondicherry, 605013 using the <a href="https://www.google.com/maps/dir/?api=1&destination=92,+12th+Cross+St,+Anna+Nagar,+Pondicherry,+605013" target="_blank" rel="noopener noreferrer" class="text-[#B88028] font-semibold underline">Google Maps directions link</a>, or reach out for cab and travel support.
+                    Navigate to 92, 12th Cross St, Anna Nagar, Pondicherry, 605013 using the <a href="https://www.google.com/maps/dir/?api=1&destination=92,+12th+Cross+St,+Anna+Nagar,+Pondicherry,+605013" target="_blank" rel="noopener noreferrer" class="text-[#9A6518] font-semibold underline">Google Maps directions link</a>, or reach out for cab and travel support.
                 </p>
             </div>
         </div>
     </div>
 </section>
+</main>
 
 <!-- Back to Top Button -->
 <button id="backToTop" class="fixed bottom-6 right-6 bg-[#E5A93C] hover:bg-[#d69829] text-[#1a140c] p-3 rounded-full shadow-lg opacity-0 invisible transition-all duration-300 z-50">
