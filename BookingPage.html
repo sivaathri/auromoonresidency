@@ -339,7 +339,8 @@
                         </div>
 
                         <!-- Reservation Form -->
-                        <form action="BookingPage.php" method="POST" autocomplete="on" class="needs-validation" novalidate enctype="multipart/form-data" id="bookingForm">
+                        <form name="booking" method="POST" data-netlify="true" autocomplete="on" class="needs-validation" novalidate enctype="multipart/form-data" id="bookingForm">
+                            <input type="hidden" name="form-name" value="booking">
                             
                             <!-- Hidden inputs for legacy DB schema compatibility -->
                             <input type="hidden" name="aadhrno" id="aadhrno" value="ID Document Attached">
