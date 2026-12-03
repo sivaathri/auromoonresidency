@@ -1007,11 +1007,11 @@
 
 
 <!-- Premium UI Section: Things to Do in Auroville & Pondicherry -->
-<section id="explore" class="py-16 md:py-24 bg-[#FAF7F2] font-brand-sans border-t border-[#ECE5D8]">
-    <div class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
-        <!-- Header Row (Theme Pattern Matching Gallery) -->
-        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-5 mb-10 sm:mb-12">
-            <!-- Title & Kicker -->
+<section id="explore" class="py-12 md:py-16 bg-[#FAF7F2] font-brand-sans border-t border-[#ECE5D8]">
+    <!-- Centered Header Container Matching Amenities Layout -->
+    <div class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12 mb-8 sm:mb-10">
+        <!-- Section Header Row -->
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-5">
             <div>
                 <p class="text-[#B88028] text-xs sm:text-sm font-bold tracking-[0.24em] uppercase mb-2 select-none">
                     LOCAL GUIDE
@@ -1019,11 +1019,9 @@
                 <h2 class="font-brand-serif text-3xl sm:text-4xl md:text-5xl font-bold text-[#1A2839] leading-tight">
                     Things to Do in Auroville & Pondicherry
                 </h2>
-                <!-- Golden Underline Bar -->
                 <div class="w-12 h-1 bg-[#DE9E36] rounded-full mt-3"></div>
             </div>
 
-            <!-- Plan Your Trip CTA Button -->
             <div class="flex-shrink-0">
                 <a href="./BookingPage.php" class="amenities-book-btn inline-flex items-center gap-2.5 px-6 sm:px-7 py-2.5 sm:py-3 rounded-xl border-2 border-[#DE9E36] bg-transparent hover:bg-[#DE9E36] text-[#1A2839] hover:text-[#1a140c] font-semibold text-sm sm:text-base shadow-sm hover:shadow-md transition-all duration-300 no-underline group select-none">
                     <span>Plan Your Trip</span>
@@ -1031,227 +1029,380 @@
                 </a>
             </div>
         </div>
+    </div>
 
-        <!-- 2 Destination Showcase Cards -->
-        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-10">
-            <!-- Card 1: Auroville Highlights -->
-            <div class="bg-white rounded-3xl p-7 sm:p-9 border border-[#ECE5D8] shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between">
-                <div>
-                    <!-- Card Header -->
-                    <div class="flex items-center gap-4 mb-6">
-                        <div class="w-13 h-13 sm:w-14 sm:h-14 rounded-2xl bg-[#FAF3E7] text-[#DE9E36] flex items-center justify-center text-2xl flex-shrink-0 shadow-sm">
-                            <i class="fa-solid fa-leaf"></i>
-                        </div>
+    <!-- Full-Width Cards Container -->
+    <div class="w-full px-3 sm:px-5 lg:px-6">
+        <!-- 2 Side-by-Side Highlight Cards (Auroville & Pondicherry) -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 sm:gap-5 lg:gap-6">
+            <!-- ===================== AUROVILLE HIGHLIGHTS ===================== -->
+            <div class="bg-white rounded-xl p-2.5 sm:p-3 border border-gray-200/70 shadow-xs flex flex-col justify-between">
+                <!-- Top Hero Banner Card -->
+                <div class="relative overflow-hidden rounded-lg border border-gray-200/60 bg-[#FFFDF8] flex flex-col md:flex-row lg:flex-col xl:flex-row mb-4 group">
+                    <!-- Image Left Side -->
+                    <div class="relative w-full md:w-[60%] lg:w-full xl:w-[60%] h-44 sm:h-52 md:h-auto min-h-[190px] overflow-hidden flex-shrink-0">
+                        <img 
+                            src="./assect/images/auroville_hero.jpg" 
+                            alt="Matrimandir Auroville" 
+                            class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700 ease-out"
+                            loading="lazy"
+                        />
+                    </div>
+
+                    <!-- Dividing SVG Wave with Gold Accents -->
+                    <div class="hidden md:block lg:hidden xl:block absolute right-[38%] top-0 bottom-0 w-24 h-full pointer-events-none z-10">
+                        <svg class="w-full h-full" viewBox="0 0 100 200" preserveAspectRatio="none">
+                            <path d="M 100,0 C 40,25 15,70 15,100 C 15,130 40,175 100,200 L 100,200 L 100,0 Z" fill="#FFFDF8" />
+                            <path d="M 100,0 C 55,18 28,45 20,75 C 28,40 65,15 100,0 Z" fill="#F6BC47" />
+                            <path d="M 20,125 C 28,155 55,182 100,200 C 65,185 28,160 20,125 Z" fill="#F6BC47" />
+                        </svg>
+                    </div>
+
+                    <!-- Content Right Side -->
+                    <div class="relative w-full md:w-[40%] lg:w-full xl:w-[40%] bg-[#FFFDF8] p-4 sm:p-5 flex flex-col justify-between items-start z-10">
                         <div>
-                            <h3 class="font-brand-serif text-2xl sm:text-3xl font-bold text-[#1A2839] leading-tight">
+                            <!-- Gold Leaf Icon Badge -->
+                            <div class="w-11 h-11 rounded-full bg-[#FEF4E0] text-[#E69B19] flex items-center justify-center text-lg mb-2 shadow-2xs">
+                                <i class="fa-solid fa-leaf"></i>
+                            </div>
+                            <h3 class="font-brand-serif text-xl sm:text-2xl font-bold text-[#14233C] leading-tight mb-1.5">
                                 Auroville Highlights
                             </h3>
-                            <p class="text-xs sm:text-sm text-[#8A7968] font-medium mt-0.5">
-                                Spiritual landmarks, sound gardens & artisan bakeries
+                            <p class="text-xs text-[#5D6B78] leading-relaxed font-normal">
+                                Spiritual landmarks, sound gardens and artisan bakeries in a peaceful community.
                             </p>
                         </div>
-                    </div>
-
-                    <!-- Divider -->
-                    <div class="w-full h-px bg-[#ECE5D8] mb-6"></div>
-
-                    <!-- Top Places -->
-                    <div class="mb-7">
-                        <h4 class="text-xs uppercase font-bold tracking-[0.2em] text-[#B88028] mb-3.5 flex items-center gap-2">
-                            <i class="fa-solid fa-location-dot text-[#DE9E36]"></i> Top Places to Visit
-                        </h4>
-                        <div class="flex flex-wrap gap-2.5">
-                            <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-xl text-xs sm:text-sm font-medium bg-[#FCFBF8] text-[#1A2839] border border-[#ECE5D8] hover:border-[#DE9E36] transition-colors">
-                                <i class="fa-solid fa-location-pin text-[#DE9E36] text-xs"></i> Visitor's Centre
-                            </span>
-                            <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-xl text-xs sm:text-sm font-medium bg-[#FCFBF8] text-[#1A2839] border border-[#ECE5D8] hover:border-[#DE9E36] transition-colors">
-                                <i class="fa-solid fa-sun text-[#DE9E36] text-xs"></i> Matrimandir
-                            </span>
-                            <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-xl text-xs sm:text-sm font-medium bg-[#FCFBF8] text-[#1A2839] border border-[#ECE5D8] hover:border-[#DE9E36] transition-colors">
-                                <i class="fa-solid fa-music text-[#DE9E36] text-xs"></i> Svaram Sound Garden
-                            </span>
-                            <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-xl text-xs sm:text-sm font-medium bg-[#FCFBF8] text-[#1A2839] border border-[#ECE5D8] hover:border-[#DE9E36] transition-colors">
-                                <i class="fa-solid fa-tree text-[#DE9E36] text-xs"></i> Bamboo Centre
-                            </span>
-                            <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-xl text-xs sm:text-sm font-medium bg-[#FCFBF8] text-[#1A2839] border border-[#ECE5D8] hover:border-[#DE9E36] transition-colors">
-                                <i class="fa-solid fa-water text-[#DE9E36] text-xs"></i> Serenity Beach
-                            </span>
-                        </div>
-                    </div>
-
-                    <!-- Recommended Cafes -->
-                    <div class="mb-7">
-                        <h4 class="text-xs uppercase font-bold tracking-[0.2em] text-[#B88028] mb-3.5 flex items-center gap-2">
-                            <i class="fa-solid fa-utensils text-[#DE9E36]"></i> Recommended Cafes & Dining
-                        </h4>
-                        <div class="space-y-3">
-                            <div>
-                                <span class="text-[11px] font-bold text-[#8A7968] uppercase tracking-wider block mb-1.5">Breakfast</span>
-                                <div class="flex flex-wrap gap-2">
-                                    <span class="px-3 py-1 rounded-lg text-xs font-medium bg-[#FAF3E7] text-[#1A2839] border border-[#EADBCA]">Auroville Bakery</span>
-                                    <span class="px-3 py-1 rounded-lg text-xs font-medium bg-[#FAF3E7] text-[#1A2839] border border-[#EADBCA]">Bread and Chocolate</span>
-                                    <span class="px-3 py-1 rounded-lg text-xs font-medium bg-[#FAF3E7] text-[#1A2839] border border-[#EADBCA]">Marc's Cafe</span>
-                                    <span class="px-3 py-1 rounded-lg text-xs font-medium bg-[#FAF3E7] text-[#1A2839] border border-[#EADBCA]">Coffee Break</span>
-                                </div>
-                            </div>
-                            <div>
-                                <span class="text-[11px] font-bold text-[#8A7968] uppercase tracking-wider block mb-1.5">Lunch</span>
-                                <div class="flex flex-wrap gap-2">
-                                    <span class="px-3 py-1 rounded-lg text-xs font-medium bg-[#FAF3E7] text-[#1A2839] border border-[#EADBCA]">Tanto</span>
-                                    <span class="px-3 py-1 rounded-lg text-xs font-medium bg-[#FAF3E7] text-[#1A2839] border border-[#EADBCA]">Aurelec</span>
-                                    <span class="px-3 py-1 rounded-lg text-xs font-medium bg-[#FAF3E7] text-[#1A2839] border border-[#EADBCA]">Umami Kitchen</span>
-                                    <span class="px-3 py-1 rounded-lg text-xs font-medium bg-[#FAF3E7] text-[#1A2839] border border-[#EADBCA]">Cafe 73</span>
-                                </div>
-                            </div>
-                            <div>
-                                <span class="text-[11px] font-bold text-[#8A7968] uppercase tracking-wider block mb-1.5">Dinner</span>
-                                <div class="flex flex-wrap gap-2">
-                                    <span class="px-3 py-1 rounded-lg text-xs font-medium bg-[#FAF3E7] text-[#1A2839] border border-[#EADBCA]">Nowana</span>
-                                    <span class="px-3 py-1 rounded-lg text-xs font-medium bg-[#FAF3E7] text-[#1A2839] border border-[#EADBCA]">Tanto</span>
-                                    <span class="px-3 py-1 rounded-lg text-xs font-medium bg-[#FAF3E7] text-[#1A2839] border border-[#EADBCA]">Umami</span>
-                                </div>
-                            </div>
-                        </div>
+                        <a href="./BookingPage.php" class="inline-flex items-center gap-1.5 px-4 sm:px-5 py-2 rounded-full bg-[#F5B438] hover:bg-[#E5A122] text-[#1E2530] text-xs font-semibold shadow-2xs hover:shadow-xs transition-all duration-200 no-underline mt-3 group/btn select-none">
+                            <span>Explore Auroville</span>
+                            <i class="fa-solid fa-arrow-right text-[11px] transition-transform duration-200 group-hover/btn:translate-x-0.5"></i>
+                        </a>
                     </div>
                 </div>
 
-                <!-- Activities -->
-                <div class="pt-5 border-t border-[#ECE5D8]">
-                    <h4 class="text-xs uppercase font-bold tracking-[0.2em] text-[#B88028] mb-3.5 flex items-center gap-2">
-                        <i class="fa-solid fa-compass text-[#DE9E36]"></i> Popular Activities
-                    </h4>
-                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
-                        <div class="flex items-center gap-2.5 text-xs sm:text-sm text-[#1A2839]">
-                            <i class="fa-solid fa-water text-[#DE9E36] w-4 text-center"></i>
-                            <span>Surfing</span>
+                <!-- Top Places to Visit in Auroville -->
+                <div class="mb-5">
+                    <div class="flex items-center justify-between mb-3">
+                        <div class="flex items-center gap-2">
+                            <i class="fa-solid fa-location-dot text-[#F5B438] text-base"></i>
+                            <h4 class="font-brand-serif text-base sm:text-lg font-bold text-[#14233C]">
+                                Top Places to Visit in Auroville
+                            </h4>
                         </div>
-                        <div class="flex items-center gap-2.5 text-xs sm:text-sm text-[#1A2839]">
-                            <i class="fa-solid fa-bicycle text-[#DE9E36] w-4 text-center"></i>
-                            <span>E-Bike Cycling in Auroville</span>
+                        <a href="./Photos.php" class="text-xs font-semibold text-[#F5B438] hover:text-[#d9941b] flex items-center gap-1 no-underline transition-colors">
+                            <span>View All</span>
+                            <i class="fa-solid fa-arrow-right text-[10px]"></i>
+                        </a>
+                    </div>
+
+                    <div class="grid grid-cols-2 min-[460px]:grid-cols-3 md:grid-cols-5 lg:grid-cols-3 xl:grid-cols-5 gap-2 sm:gap-2.5">
+                        <!-- Matrimandir -->
+                        <a href="./Photos.php" class="group flex flex-col rounded-xl overflow-hidden border border-gray-200/90 bg-white shadow-2xs hover:shadow-md hover:-translate-y-0.5 transition-all duration-300 no-underline">
+                            <div class="w-full aspect-[16/10] overflow-hidden bg-gray-100">
+                                <img src="./assect/images/place_matrimandir.jpg" alt="Matrimandir" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
+                            </div>
+                            <div class="py-1.5 px-1 bg-white border-t border-gray-100 flex items-center justify-center gap-1 text-center">
+                                <i class="fa-solid fa-location-dot text-[#F5B438] text-[9px] flex-shrink-0"></i>
+                                <span class="text-[10px] sm:text-[11px] font-semibold text-[#182638] truncate">Matrimandir</span>
+                            </div>
+                        </a>
+
+                        <!-- Swaram Sound Garden -->
+                        <a href="./Photos.php" class="group flex flex-col rounded-xl overflow-hidden border border-gray-200/90 bg-white shadow-2xs hover:shadow-md hover:-translate-y-0.5 transition-all duration-300 no-underline">
+                            <div class="w-full aspect-[16/10] overflow-hidden bg-gray-100">
+                                <img src="./assect/images/place_swaram.jpg" alt="Swaram Sound Garden" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
+                            </div>
+                            <div class="py-1.5 px-1 bg-white border-t border-gray-100 flex items-center justify-center gap-1 text-center">
+                                <i class="fa-solid fa-location-dot text-[#F5B438] text-[9px] flex-shrink-0"></i>
+                                <span class="text-[10px] sm:text-[11px] font-semibold text-[#182638] truncate">Swaram Sound Garden</span>
+                            </div>
+                        </a>
+
+                        <!-- Visitor's Centre -->
+                        <a href="./Photos.php" class="group flex flex-col rounded-xl overflow-hidden border border-gray-200/90 bg-white shadow-2xs hover:shadow-md hover:-translate-y-0.5 transition-all duration-300 no-underline">
+                            <div class="w-full aspect-[16/10] overflow-hidden bg-gray-100">
+                                <img src="./assect/images/place_visitors_centre.jpg" alt="Visitor's Centre" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
+                            </div>
+                            <div class="py-1.5 px-1 bg-white border-t border-gray-100 flex items-center justify-center gap-1 text-center">
+                                <i class="fa-solid fa-location-dot text-[#F5B438] text-[9px] flex-shrink-0"></i>
+                                <span class="text-[10px] sm:text-[11px] font-semibold text-[#182638] truncate">Visitor's Centre</span>
+                            </div>
+                        </a>
+
+                        <!-- Bamboo Centre -->
+                        <a href="./Photos.php" class="group flex flex-col rounded-xl overflow-hidden border border-gray-200/90 bg-white shadow-2xs hover:shadow-md hover:-translate-y-0.5 transition-all duration-300 no-underline">
+                            <div class="w-full aspect-[16/10] overflow-hidden bg-gray-100">
+                                <img src="./assect/images/place_bamboo_centre.jpg" alt="Bamboo Centre" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
+                            </div>
+                            <div class="py-1.5 px-1 bg-white border-t border-gray-100 flex items-center justify-center gap-1 text-center">
+                                <i class="fa-solid fa-location-dot text-[#F5B438] text-[9px] flex-shrink-0"></i>
+                                <span class="text-[10px] sm:text-[11px] font-semibold text-[#182638] truncate">Bamboo Centre</span>
+                            </div>
+                        </a>
+
+                        <!-- Serenity Beach -->
+                        <a href="./Photos.php" class="group flex flex-col rounded-xl overflow-hidden border border-gray-200/90 bg-white shadow-2xs hover:shadow-md hover:-translate-y-0.5 transition-all duration-300 no-underline">
+                            <div class="w-full aspect-[16/10] overflow-hidden bg-gray-100">
+                                <img src="./assect/images/place_serenity_beach.jpg" alt="Serenity Beach" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
+                            </div>
+                            <div class="py-1.5 px-1 bg-white border-t border-gray-100 flex items-center justify-center gap-1 text-center">
+                                <i class="fa-solid fa-location-dot text-[#F5B438] text-[9px] flex-shrink-0"></i>
+                                <span class="text-[10px] sm:text-[11px] font-semibold text-[#182638] truncate">Serenity Beach</span>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Recommended Cafes & Dining in Auroville -->
+                <div>
+                    <div class="flex items-center justify-between mb-3">
+                        <div class="flex items-center gap-2">
+                            <i class="fa-solid fa-utensils text-[#F5B438] text-base"></i>
+                            <h4 class="font-brand-serif text-base sm:text-lg font-bold text-[#14233C]">
+                                Recommended Cafes & Dining in Auroville
+                            </h4>
                         </div>
-                        <div class="flex items-center gap-2.5 text-xs sm:text-sm text-[#1A2839]">
-                            <i class="fa-solid fa-spa text-[#DE9E36] w-4 text-center"></i>
-                            <span>Massage in Kalarigram</span>
-                        </div>
-                        <div class="flex items-center gap-2.5 text-xs sm:text-sm text-[#1A2839]">
-                            <i class="fa-solid fa-headphones text-[#DE9E36] w-4 text-center"></i>
-                            <span>Sound Healing</span>
-                        </div>
-                        <div class="flex items-center gap-2.5 text-xs sm:text-sm text-[#1A2839] sm:col-span-2">
-                            <i class="fa-solid fa-horse text-[#DE9E36] w-4 text-center"></i>
-                            <span>Horse Riding from Red Earth</span>
-                        </div>
+                        <a href="./Photos.php" class="text-xs font-semibold text-[#F5B438] hover:text-[#d9941b] flex items-center gap-1 no-underline transition-colors">
+                            <span>View All</span>
+                            <i class="fa-solid fa-arrow-right text-[10px]"></i>
+                        </a>
+                    </div>
+
+                    <div class="grid grid-cols-2 min-[460px]:grid-cols-3 md:grid-cols-5 lg:grid-cols-3 xl:grid-cols-5 gap-2 sm:gap-2.5">
+                        <!-- Auroville Bakery -->
+                        <a href="./Photos.php" class="group flex flex-col rounded-xl overflow-hidden border border-gray-200/90 bg-white shadow-2xs hover:shadow-md hover:-translate-y-0.5 transition-all duration-300 no-underline">
+                            <div class="w-full aspect-[16/10] overflow-hidden bg-gray-100">
+                                <img src="./assect/images/cafe_auroville_bakery.jpg" alt="Auroville Bakery" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
+                            </div>
+                            <div class="py-1.5 px-1 bg-white border-t border-gray-100 text-center">
+                                <span class="text-[10px] sm:text-[11px] font-semibold text-[#182638] truncate block">Auroville Bakery</span>
+                            </div>
+                        </a>
+
+                        <!-- Bread and Chocolate -->
+                        <a href="./Photos.php" class="group flex flex-col rounded-xl overflow-hidden border border-gray-200/90 bg-white shadow-2xs hover:shadow-md hover:-translate-y-0.5 transition-all duration-300 no-underline">
+                            <div class="w-full aspect-[16/10] overflow-hidden bg-gray-100">
+                                <img src="./assect/images/cafe_bread_chocolate.jpg" alt="Bread and Chocolate" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
+                            </div>
+                            <div class="py-1.5 px-1 bg-white border-t border-gray-100 text-center">
+                                <span class="text-[10px] sm:text-[11px] font-semibold text-[#182638] truncate block">Bread and Chocolate</span>
+                            </div>
+                        </a>
+
+                        <!-- Marc's Café -->
+                        <a href="./Photos.php" class="group flex flex-col rounded-xl overflow-hidden border border-gray-200/90 bg-white shadow-2xs hover:shadow-md hover:-translate-y-0.5 transition-all duration-300 no-underline">
+                            <div class="w-full aspect-[16/10] overflow-hidden bg-gray-100">
+                                <img src="./assect/images/cafe_marcs.jpg" alt="Marc's Café" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
+                            </div>
+                            <div class="py-1.5 px-1 bg-white border-t border-gray-100 text-center">
+                                <span class="text-[10px] sm:text-[11px] font-semibold text-[#182638] truncate block">Marc's Café</span>
+                            </div>
+                        </a>
+
+                        <!-- Tanto -->
+                        <a href="./Photos.php" class="group flex flex-col rounded-xl overflow-hidden border border-gray-200/90 bg-white shadow-2xs hover:shadow-md hover:-translate-y-0.5 transition-all duration-300 no-underline">
+                            <div class="w-full aspect-[16/10] overflow-hidden bg-gray-100">
+                                <img src="./assect/images/cafe_tanto.jpg" alt="Tanto" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
+                            </div>
+                            <div class="py-1.5 px-1 bg-white border-t border-gray-100 text-center">
+                                <span class="text-[10px] sm:text-[11px] font-semibold text-[#182638] truncate block">Tanto</span>
+                            </div>
+                        </a>
+
+                        <!-- Café 73 -->
+                        <a href="./Photos.php" class="group flex flex-col rounded-xl overflow-hidden border border-gray-200/90 bg-white shadow-2xs hover:shadow-md hover:-translate-y-0.5 transition-all duration-300 no-underline">
+                            <div class="w-full aspect-[16/10] overflow-hidden bg-gray-100">
+                                <img src="./assect/images/cafe_73.jpg" alt="Café 73" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
+                            </div>
+                            <div class="py-1.5 px-1 bg-white border-t border-gray-100 text-center">
+                                <span class="text-[10px] sm:text-[11px] font-semibold text-[#182638] truncate block">Café 73</span>
+                            </div>
+                        </a>
                     </div>
                 </div>
             </div>
 
-            <!-- Card 2: Pondicherry Highlights -->
-            <div class="bg-white rounded-3xl p-7 sm:p-9 border border-[#ECE5D8] shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between">
-                <div>
-                    <!-- Card Header -->
-                    <div class="flex items-center gap-4 mb-6">
-                        <div class="w-13 h-13 sm:w-14 sm:h-14 rounded-2xl bg-[#FAF3E7] text-[#DE9E36] flex items-center justify-center text-2xl flex-shrink-0 shadow-sm">
-                            <i class="fa-solid fa-landmark"></i>
-                        </div>
+            <!-- ===================== PONDICHERRY HIGHLIGHTS ===================== -->
+            <div class="bg-white rounded-xl p-2.5 sm:p-3 border border-gray-200/70 shadow-xs flex flex-col justify-between">
+                <!-- Top Hero Banner Card -->
+                <div class="relative overflow-hidden rounded-lg border border-gray-200/60 bg-[#FFFDF8] flex flex-col md:flex-row lg:flex-col xl:flex-row mb-4 group">
+                    <!-- Image Left Side -->
+                    <div class="relative w-full md:w-[60%] lg:w-full xl:w-[60%] h-44 sm:h-52 md:h-auto min-h-[190px] overflow-hidden flex-shrink-0">
+                        <img 
+                            src="./assect/images/pondicherry_hero.jpg" 
+                            alt="White Town Pondicherry" 
+                            class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700 ease-out"
+                            loading="lazy"
+                        />
+                    </div>
+
+                    <!-- Dividing SVG Wave with Gold Accents -->
+                    <div class="hidden md:block lg:hidden xl:block absolute right-[38%] top-0 bottom-0 w-24 h-full pointer-events-none z-10">
+                        <svg class="w-full h-full" viewBox="0 0 100 200" preserveAspectRatio="none">
+                            <path d="M 100,0 C 40,25 15,70 15,100 C 15,130 40,175 100,200 L 100,200 L 100,0 Z" fill="#FFFDF8" />
+                            <path d="M 100,0 C 55,18 28,45 20,75 C 28,40 65,15 100,0 Z" fill="#F6BC47" />
+                            <path d="M 20,125 C 28,155 55,182 100,200 C 65,185 28,160 20,125 Z" fill="#F6BC47" />
+                        </svg>
+                    </div>
+
+                    <!-- Content Right Side -->
+                    <div class="relative w-full md:w-[40%] lg:w-full xl:w-[40%] bg-[#FFFDF8] p-4 sm:p-5 flex flex-col justify-between items-start z-10">
                         <div>
-                            <h3 class="font-brand-serif text-2xl sm:text-3xl font-bold text-[#1A2839] leading-tight">
+                            <!-- Monument Icon Badge -->
+                            <div class="w-11 h-11 rounded-full bg-[#FEF4E0] text-[#E69B19] flex items-center justify-center text-lg mb-2 shadow-2xs">
+                                <i class="fa-solid fa-landmark"></i>
+                            </div>
+                            <h3 class="font-brand-serif text-xl sm:text-2xl font-bold text-[#14233C] leading-tight mb-1.5">
                                 Pondicherry Highlights
                             </h3>
-                            <p class="text-xs sm:text-sm text-[#8A7968] font-medium mt-0.5">
-                                French colonial lanes, coastal promenades & heritage shrines
+                            <p class="text-xs text-[#5D6B78] leading-relaxed font-normal">
+                                French colonial lanes, coastal promenades and heritage shrines.
                             </p>
                         </div>
-                    </div>
-
-                    <!-- Divider -->
-                    <div class="w-full h-px bg-[#ECE5D8] mb-6"></div>
-
-                    <!-- Top Places -->
-                    <div class="mb-7">
-                        <h4 class="text-xs uppercase font-bold tracking-[0.2em] text-[#B88028] mb-3.5 flex items-center gap-2">
-                            <i class="fa-solid fa-location-dot text-[#DE9E36]"></i> Top Places to Visit
-                        </h4>
-                        <div class="flex flex-wrap gap-2.5">
-                            <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-xl text-xs sm:text-sm font-medium bg-[#FCFBF8] text-[#1A2839] border border-[#ECE5D8] hover:border-[#DE9E36] transition-colors">
-                                <i class="fa-solid fa-umbrella-beach text-[#DE9E36] text-xs"></i> Promenade Beach
-                            </span>
-                            <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-xl text-xs sm:text-sm font-medium bg-[#FCFBF8] text-[#1A2839] border border-[#ECE5D8] hover:border-[#DE9E36] transition-colors">
-                                <i class="fa-solid fa-house-chimney text-[#DE9E36] text-xs"></i> White & French Town
-                            </span>
-                            <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-xl text-xs sm:text-sm font-medium bg-[#FCFBF8] text-[#1A2839] border border-[#ECE5D8] hover:border-[#DE9E36] transition-colors">
-                                <i class="fa-solid fa-church text-[#DE9E36] text-xs"></i> Lady of Angels Church
-                            </span>
-                            <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-xl text-xs sm:text-sm font-medium bg-[#FCFBF8] text-[#1A2839] border border-[#ECE5D8] hover:border-[#DE9E36] transition-colors">
-                                <i class="fa-solid fa-om text-[#DE9E36] text-xs"></i> Manakula Vinayagar Temple
-                            </span>
-                            <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-xl text-xs sm:text-sm font-medium bg-[#FCFBF8] text-[#1A2839] border border-[#ECE5D8] hover:border-[#DE9E36] transition-colors">
-                                <i class="fa-solid fa-hands-praying text-[#DE9E36] text-xs"></i> Aurobindo Ashram
-                            </span>
-                            <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-xl text-xs sm:text-sm font-medium bg-[#FCFBF8] text-[#1A2839] border border-[#ECE5D8] hover:border-[#DE9E36] transition-colors">
-                                <i class="fa-solid fa-water text-[#DE9E36] text-xs"></i> Paradise Island
-                            </span>
-                            <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-xl text-xs sm:text-sm font-medium bg-[#FCFBF8] text-[#1A2839] border border-[#ECE5D8] hover:border-[#DE9E36] transition-colors">
-                                <i class="fa-solid fa-umbrella-beach text-[#DE9E36] text-xs"></i> Sand Dunes Beach
-                            </span>
-                        </div>
-                    </div>
-
-                    <!-- Recommended Cafes -->
-                    <div class="mb-7">
-                        <h4 class="text-xs uppercase font-bold tracking-[0.2em] text-[#B88028] mb-3.5 flex items-center gap-2">
-                            <i class="fa-solid fa-utensils text-[#DE9E36]"></i> Recommended Cafes & Dining
-                        </h4>
-                        <div class="space-y-3">
-                            <div>
-                                <span class="text-[11px] font-bold text-[#8A7968] uppercase tracking-wider block mb-1.5">Breakfast</span>
-                                <div class="flex flex-wrap gap-2">
-                                    <span class="px-3 py-1 rounded-lg text-xs font-medium bg-[#FAF3E7] text-[#1A2839] border border-[#EADBCA]">Indian Coffee House</span>
-                                    <span class="px-3 py-1 rounded-lg text-xs font-medium bg-[#FAF3E7] text-[#1A2839] border border-[#EADBCA]">Surguru</span>
-                                    <span class="px-3 py-1 rounded-lg text-xs font-medium bg-[#FAF3E7] text-[#1A2839] border border-[#EADBCA]">Baker's Street</span>
-                                </div>
-                            </div>
-                            <div>
-                                <span class="text-[11px] font-bold text-[#8A7968] uppercase tracking-wider block mb-1.5">Lunch</span>
-                                <div class="flex flex-wrap gap-2">
-                                    <span class="px-3 py-1 rounded-lg text-xs font-medium bg-[#FAF3E7] text-[#1A2839] border border-[#EADBCA]">Coromandel Cafe</span>
-                                    <span class="px-3 py-1 rounded-lg text-xs font-medium bg-[#FAF3E7] text-[#1A2839] border border-[#EADBCA]">Hotel Kamatchi Mess</span>
-                                    <span class="px-3 py-1 rounded-lg text-xs font-medium bg-[#FAF3E7] text-[#1A2839] border border-[#EADBCA]">Promenade</span>
-                                </div>
-                            </div>
-                            <div>
-                                <span class="text-[11px] font-bold text-[#8A7968] uppercase tracking-wider block mb-1.5">Dinner</span>
-                                <div class="flex flex-wrap gap-2">
-                                    <span class="px-3 py-1 rounded-lg text-xs font-medium bg-[#FAF3E7] text-[#1A2839] border border-[#EADBCA]">Villa Shanti</span>
-                                    <span class="px-3 py-1 rounded-lg text-xs font-medium bg-[#FAF3E7] text-[#1A2839] border border-[#EADBCA]">Le Dupleix</span>
-                                    <span class="px-3 py-1 rounded-lg text-xs font-medium bg-[#FAF3E7] text-[#1A2839] border border-[#EADBCA]">Bay of Buddha</span>
-                                </div>
-                            </div>
-                        </div>
+                        <a href="./BookingPage.php" class="inline-flex items-center gap-1.5 px-4 sm:px-5 py-2 rounded-full bg-[#F5B438] hover:bg-[#E5A122] text-[#1E2530] text-xs font-semibold shadow-2xs hover:shadow-xs transition-all duration-200 no-underline mt-3 group/btn select-none">
+                            <span>Explore Pondicherry</span>
+                            <i class="fa-solid fa-arrow-right text-[11px] transition-transform duration-200 group-hover/btn:translate-x-0.5"></i>
+                        </a>
                     </div>
                 </div>
 
-                <!-- Activities -->
-                <div class="pt-5 border-t border-[#ECE5D8]">
-                    <h4 class="text-xs uppercase font-bold tracking-[0.2em] text-[#B88028] mb-3.5 flex items-center gap-2">
-                        <i class="fa-solid fa-compass text-[#DE9E36]"></i> Popular Activities
-                    </h4>
-                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
-                        <div class="flex items-center gap-2.5 text-xs sm:text-sm text-[#1A2839]">
-                            <i class="fa-solid fa-person-swimming text-[#DE9E36] w-4 text-center"></i>
-                            <span>Scuba with Temple Adventures</span>
+                <!-- Top Places to Visit in Pondicherry -->
+                <div class="mb-5">
+                    <div class="flex items-center justify-between mb-3">
+                        <div class="flex items-center gap-2">
+                            <i class="fa-solid fa-location-dot text-[#F5B438] text-base"></i>
+                            <h4 class="font-brand-serif text-base sm:text-lg font-bold text-[#14233C]">
+                                Top Places to Visit in Pondicherry
+                            </h4>
                         </div>
-                        <div class="flex items-center gap-2.5 text-xs sm:text-sm text-[#1A2839]">
-                            <i class="fa-solid fa-motorcycle text-[#DE9E36] w-4 text-center"></i>
-                            <span>Ride Around French Town</span>
+                        <a href="./Photos.php" class="text-xs font-semibold text-[#F5B438] hover:text-[#d9941b] flex items-center gap-1 no-underline transition-colors">
+                            <span>View All</span>
+                            <i class="fa-solid fa-arrow-right text-[10px]"></i>
+                        </a>
+                    </div>
+
+                    <div class="grid grid-cols-2 min-[460px]:grid-cols-3 md:grid-cols-5 lg:grid-cols-3 xl:grid-cols-5 gap-2 sm:gap-2.5">
+                        <!-- Promenade Beach -->
+                        <a href="./Photos.php" class="group flex flex-col rounded-xl overflow-hidden border border-gray-200/90 bg-white shadow-2xs hover:shadow-md hover:-translate-y-0.5 transition-all duration-300 no-underline">
+                            <div class="w-full aspect-[16/10] overflow-hidden bg-gray-100">
+                                <img src="./assect/images/place_promenade_beach.jpg" alt="Promenade Beach" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
+                            </div>
+                            <div class="py-1.5 px-1 bg-white border-t border-gray-100 flex items-center justify-center gap-1 text-center">
+                                <i class="fa-solid fa-location-dot text-[#F5B438] text-[9px] flex-shrink-0"></i>
+                                <span class="text-[10px] sm:text-[11px] font-semibold text-[#182638] truncate">Promenade Beach</span>
+                            </div>
+                        </a>
+
+                        <!-- White & French Town -->
+                        <a href="./Photos.php" class="group flex flex-col rounded-xl overflow-hidden border border-gray-200/90 bg-white shadow-2xs hover:shadow-md hover:-translate-y-0.5 transition-all duration-300 no-underline">
+                            <div class="w-full aspect-[16/10] overflow-hidden bg-gray-100">
+                                <img src="./assect/images/place_french_town.jpg" alt="White & French Town" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
+                            </div>
+                            <div class="py-1.5 px-1 bg-white border-t border-gray-100 flex items-center justify-center gap-1 text-center">
+                                <i class="fa-solid fa-location-dot text-[#F5B438] text-[9px] flex-shrink-0"></i>
+                                <span class="text-[10px] sm:text-[11px] font-semibold text-[#182638] truncate">White & French Town</span>
+                            </div>
+                        </a>
+
+                        <!-- Lady of Angels Church -->
+                        <a href="./Photos.php" class="group flex flex-col rounded-xl overflow-hidden border border-gray-200/90 bg-white shadow-2xs hover:shadow-md hover:-translate-y-0.5 transition-all duration-300 no-underline">
+                            <div class="w-full aspect-[16/10] overflow-hidden bg-gray-100">
+                                <img src="./assect/images/place_church.jpg" alt="Lady of Angels Church" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
+                            </div>
+                            <div class="py-1.5 px-1 bg-white border-t border-gray-100 flex items-center justify-center gap-1 text-center">
+                                <i class="fa-solid fa-location-dot text-[#F5B438] text-[9px] flex-shrink-0"></i>
+                                <span class="text-[10px] sm:text-[11px] font-semibold text-[#182638] truncate">Lady of Angels Church</span>
+                            </div>
+                        </a>
+
+                        <!-- Manakula Vinayagar Temple -->
+                        <a href="./Photos.php" class="group flex flex-col rounded-xl overflow-hidden border border-gray-200/90 bg-white shadow-2xs hover:shadow-md hover:-translate-y-0.5 transition-all duration-300 no-underline">
+                            <div class="w-full aspect-[16/10] overflow-hidden bg-gray-100">
+                                <img src="./assect/images/place_temple.jpg" alt="Manakula Vinayagar Temple" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
+                            </div>
+                            <div class="py-1.5 px-1 bg-white border-t border-gray-100 flex items-center justify-center gap-1 text-center">
+                                <i class="fa-solid fa-location-dot text-[#F5B438] text-[9px] flex-shrink-0"></i>
+                                <span class="text-[10px] sm:text-[11px] font-semibold text-[#182638] truncate">Manakula Vinayagar</span>
+                            </div>
+                        </a>
+
+                        <!-- Paradise Island -->
+                        <a href="./Photos.php" class="group flex flex-col rounded-xl overflow-hidden border border-gray-200/90 bg-white shadow-2xs hover:shadow-md hover:-translate-y-0.5 transition-all duration-300 no-underline">
+                            <div class="w-full aspect-[16/10] overflow-hidden bg-gray-100">
+                                <img src="./assect/images/place_paradise_island.jpg" alt="Paradise Island" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
+                            </div>
+                            <div class="py-1.5 px-1 bg-white border-t border-gray-100 flex items-center justify-center gap-1 text-center">
+                                <i class="fa-solid fa-location-dot text-[#F5B438] text-[9px] flex-shrink-0"></i>
+                                <span class="text-[10px] sm:text-[11px] font-semibold text-[#182638] truncate">Paradise Island</span>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Recommended Cafes & Dining in Pondicherry -->
+                <div>
+                    <div class="flex items-center justify-between mb-3">
+                        <div class="flex items-center gap-2">
+                            <i class="fa-solid fa-utensils text-[#F5B438] text-base"></i>
+                            <h4 class="font-brand-serif text-base sm:text-lg font-bold text-[#14233C]">
+                                Recommended Cafes & Dining in Pondicherry
+                            </h4>
                         </div>
-                        <div class="flex items-center gap-2.5 text-xs sm:text-sm text-[#1A2839]">
-                            <i class="fa-solid fa-ship text-[#DE9E36] w-4 text-center"></i>
-                            <span>Paradise Island Boat Ride</span>
-                        </div>
-                        <div class="flex items-center gap-2.5 text-xs sm:text-sm text-[#1A2839]">
-                            <i class="fa-solid fa-tree text-[#DE9E36] w-4 text-center"></i>
-                            <span>Mangrove Forest Boating</span>
-                        </div>
+                        <a href="./Photos.php" class="text-xs font-semibold text-[#F5B438] hover:text-[#d9941b] flex items-center gap-1 no-underline transition-colors">
+                            <span>View All</span>
+                            <i class="fa-solid fa-arrow-right text-[10px]"></i>
+                        </a>
+                    </div>
+
+                    <div class="grid grid-cols-2 min-[460px]:grid-cols-3 md:grid-cols-5 lg:grid-cols-3 xl:grid-cols-5 gap-2 sm:gap-2.5">
+                        <!-- Indian Coffee House -->
+                        <a href="./Photos.php" class="group flex flex-col rounded-xl overflow-hidden border border-gray-200/90 bg-white shadow-2xs hover:shadow-md hover:-translate-y-0.5 transition-all duration-300 no-underline">
+                            <div class="w-full aspect-[16/10] overflow-hidden bg-gray-100">
+                                <img src="./assect/images/cafe_indian_coffee_house.jpg" alt="Indian Coffee House" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
+                            </div>
+                            <div class="py-1.5 px-1 bg-white border-t border-gray-100 text-center">
+                                <span class="text-[10px] sm:text-[11px] font-semibold text-[#182638] truncate block">Indian Coffee House</span>
+                            </div>
+                        </a>
+
+                        <!-- Surguru -->
+                        <a href="./Photos.php" class="group flex flex-col rounded-xl overflow-hidden border border-gray-200/90 bg-white shadow-2xs hover:shadow-md hover:-translate-y-0.5 transition-all duration-300 no-underline">
+                            <div class="w-full aspect-[16/10] overflow-hidden bg-gray-100">
+                                <img src="./assect/images/cafe_surguru.jpg" alt="Surguru" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
+                            </div>
+                            <div class="py-1.5 px-1 bg-white border-t border-gray-100 text-center">
+                                <span class="text-[10px] sm:text-[11px] font-semibold text-[#182638] truncate block">Surguru</span>
+                            </div>
+                        </a>
+
+                        <!-- Baker's Street -->
+                        <a href="./Photos.php" class="group flex flex-col rounded-xl overflow-hidden border border-gray-200/90 bg-white shadow-2xs hover:shadow-md hover:-translate-y-0.5 transition-all duration-300 no-underline">
+                            <div class="w-full aspect-[16/10] overflow-hidden bg-gray-100">
+                                <img src="./assect/images/cafe_bakers_street.jpg" alt="Baker's Street" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
+                            </div>
+                            <div class="py-1.5 px-1 bg-white border-t border-gray-100 text-center">
+                                <span class="text-[10px] sm:text-[11px] font-semibold text-[#182638] truncate block">Baker's Street</span>
+                            </div>
+                        </a>
+
+                        <!-- Coromandel Café -->
+                        <a href="./Photos.php" class="group flex flex-col rounded-xl overflow-hidden border border-gray-200/90 bg-white shadow-2xs hover:shadow-md hover:-translate-y-0.5 transition-all duration-300 no-underline">
+                            <div class="w-full aspect-[16/10] overflow-hidden bg-gray-100">
+                                <img src="./assect/images/cafe_coromandel.jpg" alt="Coromandel Café" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
+                            </div>
+                            <div class="py-1.5 px-1 bg-white border-t border-gray-100 text-center">
+                                <span class="text-[10px] sm:text-[11px] font-semibold text-[#182638] truncate block">Coromandel Café</span>
+                            </div>
+                        </a>
+
+                        <!-- Hotel Kamatchi Mess -->
+                        <a href="./Photos.php" class="group flex flex-col rounded-xl overflow-hidden border border-gray-200/90 bg-white shadow-2xs hover:shadow-md hover:-translate-y-0.5 transition-all duration-300 no-underline">
+                            <div class="w-full aspect-[16/10] overflow-hidden bg-gray-100">
+                                <img src="./assect/images/cafe_kamatchi_mess.jpg" alt="Hotel Kamatchi Mess" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
+                            </div>
+                            <div class="py-1.5 px-1 bg-white border-t border-gray-100 text-center">
+                                <span class="text-[10px] sm:text-[11px] font-semibold text-[#182638] truncate block">Hotel Kamatchi Mess</span>
+                            </div>
+                        </a>
                     </div>
                 </div>
             </div>
@@ -1263,132 +1414,6 @@
 <button id="backToTop" class="fixed bottom-6 right-6 bg-[#E5A93C] hover:bg-[#d69829] text-[#1a140c] p-3 rounded-full shadow-lg opacity-0 invisible transition-all duration-300 z-50">
     <i class="fas fa-arrow-up"></i>
 </button>
-
-
-
-
-    <section class="testimonial-section">
-    <div class="container">
-        <div class="header">
-            <h2>What Our Guests Say</h2>
-            <div class="underline"></div>
-        </div>
-        <div class="testimonial-grid">
-            <div class="testimonial-card">
-                <div class="stars">
-                    <i class="fas fa-star"></i>
-                    <i class="fas fa-star"></i>
-                    <i class="fas fa-star"></i>
-                    <i class="fas fa-star"></i>
-                    <i class="fas fa-star"></i>
-                </div>
-                <p class="quote">"The perfect home away from home! The cooking facilities were a lifesaver for our family trip."</p>
-                <p class="author">- Ramesh K.</p>
-            </div>
-
-            <div class="testimonial-card">
-                <div class="stars">
-                    <i class="fas fa-star"></i>
-                    <i class="fas fa-star"></i>
-                    <i class="fas fa-star"></i>
-                    <i class="fas fa-star"></i>
-                    <i class="fas fa-star"></i>
-                </div>
-                <p class="quote">"Excellent location and very comfortable stay. The staff went above and beyond to help us."</p>
-                <p class="author">- Priya M.</p>
-            </div>
-
-            <div class="testimonial-card">
-                <div class="stars">
-                    <i class="fas fa-star"></i>
-                    <i class="fas fa-star"></i>
-                    <i class="fas fa-star"></i>
-                    <i class="fas fa-star"></i>
-                    <i class="fas fa-star-half-alt"></i>
-                </div>
-                <p class="quote">"Great value for money. The rooms were clean and had all the amenities we needed for our month-long stay."</p>
-                <p class="author">- Arjun S.</p>
-            </div>
-        </div>
-    </div>
-</section>
-
-
- <!-- Location Section -->
- <section id="location" class="py-16 bg-white">
-        <div class="container mx-auto px-4">
-            <div class="flex flex-col md:flex-row items-center">
-                <div class="md:w-1/2 mb-8 md:mb-0 md:pr-8">
-                    <div class="text-center md:text-left mb-8">
-                        <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Our Location</h2>
-                        <div class="w-24 h-1 bg-teal-600 mx-auto md:mx-0"></div>
-                    </div>
-                    
-                    <div class="bg-gray-100 p-6 rounded-lg">
-                        <h3 class="text-xl font-semibold mb-4 text-gray-800">Nearby Attractions</h3>
-                        <ul class="space-y-3">
-                            <li class="flex items-start">
-                                <i class="fas fa-map-marker-alt text-teal-600 mt-1 mr-3"></i>
-                                <span>Promenade Beach - 10 min drive</span>
-                            </li>
-                            <li class="flex items-start">
-                                <i class="fas fa-map-marker-alt text-teal-600 mt-1 mr-3"></i>
-                                <span>Auroville - 15 min drive</span>
-                            </li>
-                            <li class="flex items-start">
-                                <i class="fas fa-map-marker-alt text-teal-600 mt-1 mr-3"></i>
-                                <span>White Town - 12 min drive</span>
-                            </li>
-                            <li class="flex items-start">
-                                <i class="fas fa-map-marker-alt text-teal-600 mt-1 mr-3"></i>
-                                <span>Pondicherry Railway Station - 8 min drive</span>
-                            </li>
-                        </ul>
-                    </div>
-                </div>
-                <div class="md:w-1/2">
-                    <div class="h-96 w-full bg-gray-200 rounded-lg overflow-hidden">
-                        <iframe 
-                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d243.97254453737554!2d79.80971806108442!3d11.93562946751948!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a536174f703e3bd%3A0xc201ded8a0aaae5a!2s92%2C%2012th%20Cross%20St%2C%20Anna%20Nagar%2C%20Pondicherry%2C%20605013!5e0!3m2!1sen!2sin!4v1660889513828!5m2!1sen!2sin" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" 
-                            width="100%" 
-                            height="100%" 
-                            style="border:0;" 
-                            allowfullscreen="" 
-                            loading="lazy"
-                            class="w-full h-full">
-                        </iframe>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-   <!-- <div style="background-color: white;">
-   <div class="container">
-        <h2 class="text-center fw-bold mb-5 section-title">
-            DIRECTIONS
-        </h2>
-        <div class="pb-3">
-            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d243.97254453737554!2d79.80971806108442!3d11.93562946751948!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a536174f703e3bd%3A0xc201ded8a0aaae5a!2s92%2C%2012th%20Cross%20St%2C%20Anna%20Nagar%2C%20Pondicherry%2C%20605013!5e0!3m2!1sen!2sin!4v1660889513828!5m2!1sen!2sin" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-        </div>
-    </div>
-   </div> -->
- <!-- Keywords Section -->
- <section class="find-us-section">
-    <div class="container">
-        <div class="content">
-            <h3 style="color:white;">Find us as</h3>
-            <div class="tags">
-                <span>Budget homestay in Pondicherry</span>
-                <span>Homestay in Anna Nagar Pondicherry</span>
-                <span>Affordable rooms with cooking facilities Pondicherry</span>
-                <span>Homestay for family and business stay</span>
-                <span>Long-term stay homestay Pondicherry</span>
-                <span>Room with free Wi-Fi in Pondicherry</span>
-            </div>
-        </div>
-    </div>
-</section>
 
     <script>
 
@@ -1539,46 +1564,260 @@
             };
         }
     </script>
-    <!DOCTYPE html>
-<html lang="en">
+<!-- Luxury Master Footer -->
+<footer class="relative w-full font-brand-sans overflow-hidden bg-[#FAF8F5]">
+    <div class="relative z-10 w-full max-w-[1650px] 2xl:max-w-[1740px] mx-auto px-4 sm:px-6 lg:px-8 xl:px-10 pt-16 sm:pt-20 pb-12 sm:pb-16">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-8 lg:gap-10 xl:gap-12">
+            <!-- Column 1: Brand & Identity (4 Cols on LG) -->
+            <div class="lg:col-span-4 flex flex-col items-start">
+                <a href="./" class="inline-flex flex-col items-center group no-underline mb-4">
+                    <svg class="w-20 h-20 transition-transform duration-300 group-hover:scale-105" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <linearGradient id="auroGoldGrad" x1="15%" y1="10%" x2="85%" y2="90%">
+                                <stop offset="0%" stop-color="#E9B958" />
+                                <stop offset="45%" stop-color="#D49938" />
+                                <stop offset="100%" stop-color="#9C6619" />
+                            </linearGradient>
+                            <linearGradient id="lotusStrokeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#F2CA6D" />
+                                <stop offset="60%" stop-color="#C78E2C" />
+                                <stop offset="100%" stop-color="#8F5A13" />
+                            </linearGradient>
+                            <linearGradient id="lotusPetalFill" x1="0%" y1="0%" x2="0%" y2="100%">
+                                <stop offset="0%" stop-color="#FDF7EA" stop-opacity="0.9" />
+                                <stop offset="100%" stop-color="#F9E8C5" stop-opacity="0.8" />
+                            </linearGradient>
+                        </defs>
+                        <path d="M 28 22 C 16 38 18 68 38 84 C 54 96 74 95 86 86 C 64 92 42 84 34 68 C 26 52 30 36 38 22 C 34 22 30 22 28 22 Z" fill="url(#auroGoldGrad)" />
+                        <path d="M 55 36 C 55 36 47 48 47 58 C 47 64 50 69 55 71 C 60 69 63 64 63 58 C 63 48 55 36 55 36 Z" fill="url(#lotusPetalFill)" stroke="url(#lotusStrokeGrad)" stroke-width="2" stroke-linejoin="round" />
+                        <path d="M 52 42 C 43 49 39 57 42 65 C 44 69 49 71 53 71 C 49 66 49 57 52 42 Z" fill="url(#lotusPetalFill)" stroke="url(#lotusStrokeGrad)" stroke-width="1.8" stroke-linejoin="round" />
+                        <path d="M 58 42 C 67 49 71 57 68 65 C 66 69 61 71 57 71 C 61 66 61 57 58 42 Z" fill="url(#lotusPetalFill)" stroke="url(#lotusStrokeGrad)" stroke-width="1.8" stroke-linejoin="round" />
+                        <path d="M 43 54 C 34 60 31 67 35 72 C 38 74 44 74 50 71 C 42 70 38 64 43 54 Z" fill="url(#lotusPetalFill)" stroke="url(#lotusStrokeGrad)" stroke-width="1.8" stroke-linejoin="round" />
+                        <path d="M 67 54 C 76 60 79 67 75 72 C 72 74 66 74 60 71 C 68 70 72 64 67 54 Z" fill="url(#lotusPetalFill)" stroke="url(#lotusStrokeGrad)" stroke-width="1.8" stroke-linejoin="round" />
+                        <path d="M 38 68 C 46 73 64 73 72 68" stroke="url(#lotusStrokeGrad)" stroke-width="2" stroke-linecap="round" fill="none" />
+                    </svg>
 
-<head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-1BmE4kWBq78iYhFldvKuhfTAU6auU8tT94WrHftjDbrCEXSU1oBoqyl2QvZ6jIW3" crossorigin="anonymous" />
+                    <div class="flex flex-col items-center mt-2">
+                        <span class="font-brand-serif text-2xl sm:text-[28px] font-bold text-[#182333] tracking-tight leading-none group-hover:text-[#C59239] transition-colors">
+                            Auro Moon
+                        </span>
+                        <span class="text-[10.5px] uppercase font-semibold text-[#182333] tracking-[0.32em] mt-1.5 leading-none">
+                            RESIDENCY
+                        </span>
+                    </div>
+                </a>
 
+                <p class="text-sm text-[#546070] leading-relaxed max-w-sm lg:max-w-md mb-6">
+                    A cozy and comfortable homestay in the heart of Pondicherry, offering a peaceful and memorable stay for families, couples and solo travelers.
+                </p>
 
+                <div class="flex items-start gap-3">
+                    <i class="fa-solid fa-location-dot text-[#1F2937] text-base mt-0.5"></i>
+                    <div>
+                        <div class="text-sm font-bold text-[#1F2937]">Pondicherry, India</div>
+                        <div class="text-xs text-[#6B7788] mt-0.5">Close to beach &amp; major attractions</div>
+                    </div>
+                </div>
+            </div>
 
-</head>
+            <!-- Column 2: Quick Links -->
+            <div class="lg:col-span-2 sm:pl-2 lg:pl-4 xl:pl-8">
+                <h4 class="font-brand-serif text-xl sm:text-[22px] font-bold text-[#182333]">
+                    Quick Links
+                </h4>
+                <div class="w-8 h-[2.5px] bg-[#C59239] rounded-full mt-2 mb-6"></div>
 
-<body>
-  <!-- Footer -->
-  <footer class="bg-[#121A24] text-white py-10 font-brand-sans border-t border-gray-800">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex flex-col md:flex-row justify-between items-center gap-6">
-                <div class="text-center md:text-left">
-                    <div class="flex items-center justify-center md:justify-start gap-3">
-                        <a href="./login.php" class="no-underline">
-                            <img src="./assect/logo/auro_moon_logo.svg" alt="Auro Moon" class="w-9 h-9 object-contain" />
+                <ul class="space-y-3.5 list-none p-0 m-0">
+                    <li><a href="./" class="text-sm text-[#4B5768] hover:text-[#C59239] transition-colors no-underline">Home</a></li>
+                    <li><a href="./#about" class="text-sm text-[#4B5768] hover:text-[#C59239] transition-colors no-underline">About Us</a></li>
+                    <li><a href="./#amenities" class="text-sm text-[#4B5768] hover:text-[#C59239] transition-colors no-underline">Amenities</a></li>
+                    <li><a href="./Photos.php" class="text-sm text-[#4B5768] hover:text-[#C59239] transition-colors no-underline">Gallery</a></li>
+                    <li><a href="./#explore" class="text-sm text-[#4B5768] hover:text-[#C59239] transition-colors no-underline">Location</a></li>
+                    <li><a href="./contact-us.php" class="text-sm text-[#4B5768] hover:text-[#C59239] transition-colors no-underline">Contact</a></li>
+                </ul>
+            </div>
+
+            <!-- Column 3: Our Amenities -->
+            <div class="lg:col-span-3">
+                <h4 class="font-brand-serif text-xl sm:text-[22px] font-bold text-[#182333]">
+                    Our Amenities
+                </h4>
+                <div class="w-8 h-[2.5px] bg-[#C59239] rounded-full mt-2 mb-6"></div>
+
+                <ul class="space-y-3.5 list-none p-0 m-0">
+                    <li class="flex items-center gap-3.5 text-sm text-[#4B5768]">
+                        <i class="fa-solid fa-wifi w-5 text-center text-[#232F3E]"></i>
+                        <span>Free WiFi</span>
+                    </li>
+                    <li class="flex items-center gap-3.5 text-sm text-[#4B5768]">
+                        <i class="fa-regular fa-snowflake w-5 text-center text-[#232F3E]"></i>
+                        <span>Air Conditioning</span>
+                    </li>
+                    <li class="flex items-center gap-3.5 text-sm text-[#4B5768]">
+                        <i class="fa-solid fa-tv w-5 text-center text-[#232F3E]"></i>
+                        <span>Smart TV</span>
+                    </li>
+                    <li class="flex items-center gap-3.5 text-sm text-[#4B5768]">
+                        <i class="fa-solid fa-car-side w-5 text-center text-[#232F3E]"></i>
+                        <span>Car Parking</span>
+                    </li>
+                    <li class="flex items-center gap-3.5 text-sm text-[#4B5768]">
+                        <i class="fa-solid fa-mug-hot w-5 text-center text-[#232F3E]"></i>
+                        <span>Complimentary Tea/Coffee</span>
+                    </li>
+                    <li class="flex items-center gap-3.5 text-sm text-[#4B5768]">
+                        <i class="fa-regular fa-circle-check w-5 text-center text-[#232F3E]"></i>
+                        <span>Clean &amp; Hygienic</span>
+                    </li>
+                    <li class="flex items-center gap-3.5 text-sm text-[#4B5768]">
+                        <i class="fa-solid fa-users w-5 text-center text-[#232F3E]"></i>
+                        <span>Ideal for Families</span>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Column 4: Contact Us -->
+            <div class="lg:col-span-3">
+                <h4 class="font-brand-serif text-xl sm:text-[22px] font-bold text-[#182333]">
+                    Contact Us
+                </h4>
+                <div class="w-8 h-[2.5px] bg-[#C59239] rounded-full mt-2 mb-6"></div>
+
+                <div class="space-y-4">
+                    <div class="flex items-center gap-3.5">
+                        <i class="fa-solid fa-phone text-[#232F3E] text-sm w-4 text-center"></i>
+                        <a href="tel:8098299921" class="text-sm font-medium text-[#232F3E] hover:text-[#C59239] transition-colors no-underline">
+                            +91 98765 43210
                         </a>
+                    </div>
+
+                    <div class="flex items-center gap-3.5">
+                        <i class="fa-regular fa-envelope text-[#232F3E] text-base w-4 text-center"></i>
+                        <a href="mailto:info@auromonresidency.com" class="text-sm font-medium text-[#232F3E] hover:text-[#C59239] transition-colors no-underline break-all">
+                            info@auromonresidency.com
+                        </a>
+                    </div>
+
+                    <div class="flex items-start gap-3.5">
+                        <i class="fa-solid fa-location-dot text-[#232F3E] text-base w-4 text-center mt-0.5"></i>
                         <div>
-                            <span class="font-brand-serif text-xl font-bold italic tracking-tight">Auro Moon</span>
-                            <span class="block text-[8px] uppercase font-semibold tracking-[0.25em] text-[#E5A93C]">RESIDENCY</span>
+                            <span class="text-sm font-bold text-[#1F2937] block">Pondicherry, India</span>
+                            <span class="text-xs text-[#6B7788] block mt-0.5">Close to beach &amp; major attractions</span>
                         </div>
                     </div>
-                    <p class="mt-2 text-sm text-gray-400">Feel at Home in the Heart of Pondicherry</p>
-                </div>
-                <div class="flex flex-col items-center md:items-end text-sm text-gray-400">
-                    <p class="mb-1 text-gray-300">Licensed by Ministry of Tourism, Government of India</p>
-                    <p class="text-xs text-gray-500">&copy; 2026 Auro Moon Residency. All rights reserved.</p>
+
+                    <div class="pt-3 flex items-center gap-3">
+                        <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="w-10 h-10 rounded-full bg-[#F5ECE0] hover:bg-[#EBDBC8] text-[#4A3B2C] hover:text-[#1E2530] flex items-center justify-center transition-all duration-200 no-underline shadow-sm" title="Instagram">
+                            <i class="fa-brands fa-instagram text-base"></i>
+                        </a>
+                        <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="w-10 h-10 rounded-full bg-[#F5ECE0] hover:bg-[#EBDBC8] text-[#4A3B2C] hover:text-[#1E2530] flex items-center justify-center transition-all duration-200 no-underline shadow-sm" title="Facebook">
+                            <i class="fa-brands fa-facebook-f text-sm"></i>
+                        </a>
+                        <a href="https://wa.me/918098299921?text=Hello%20Auro%20Moon%20Residency%2C%20I%20would%20like%20to%20enquire%20about%20room%20availability%20and%20rates." target="_blank" rel="noopener noreferrer" class="w-10 h-10 rounded-full bg-[#F5ECE0] hover:bg-[#EBDBC8] text-[#4A3B2C] hover:text-[#1E2530] flex items-center justify-center transition-all duration-200 no-underline shadow-sm" title="Chat on WhatsApp">
+                            <i class="fa-brands fa-whatsapp text-base"></i>
+                        </a>
+                        <a href="https://www.google.com/maps/dir/?api=1&destination=92,+12th+Cross+St,+Anna+Nagar,+Pondicherry,+605013" target="_blank" rel="noopener noreferrer" class="w-10 h-10 rounded-full bg-[#F5ECE0] hover:bg-[#EBDBC8] text-[#4A3B2C] hover:text-[#1E2530] flex items-center justify-center transition-all duration-200 no-underline shadow-sm" title="Directions on Google Maps">
+                            <i class="fa-solid fa-map-location-dot text-sm"></i>
+                        </a>
+                    </div>
                 </div>
             </div>
         </div>
-    </footer>
+    </div>
 
+    <!-- Transition Wave, Botanical Leaves & Dark Bottom Bar -->
+    <div class="relative w-full overflow-hidden">
+        <div class="w-full leading-none -mb-[1px]">
+            <svg class="w-full h-20 sm:h-28 lg:h-36 block text-[#1C1713]" viewBox="0 0 1440 140" fill="none" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <linearGradient id="waveGoldAccent1" x1="50%" y1="0%" x2="100%" y2="80%">
+                        <stop offset="0%" stop-color="#D49938" stop-opacity="0.55" />
+                        <stop offset="60%" stop-color="#A26F1E" stop-opacity="0.35" />
+                        <stop offset="100%" stop-color="#1C1713" stop-opacity="0" />
+                    </linearGradient>
+                    <linearGradient id="waveGoldAccent2" x1="40%" y1="20%" x2="95%" y2="70%">
+                        <stop offset="0%" stop-color="#F2CA6D" stop-opacity="0.6" />
+                        <stop offset="50%" stop-color="#C78E2C" stop-opacity="0.3" />
+                        <stop offset="100%" stop-color="#1C1713" stop-opacity="0" />
+                    </linearGradient>
+                </defs>
+                <path d="M 620 90 C 850 60 1100 18 1440 28 L 1440 68 C 1180 50 920 78 620 90 Z" fill="url(#waveGoldAccent1)" />
+                <path d="M 780 72 C 1000 40 1230 12 1440 22 L 1440 45 C 1260 30 1060 55 780 72 Z" fill="url(#waveGoldAccent2)" />
+                <path d="M 0 45 C 320 85 550 110 880 78 C 1120 54 1300 20 1440 35 L 1440 140 L 0 140 Z" fill="#1C1713" />
+            </svg>
+        </div>
+
+        <div class="relative bg-[#1C1713] pt-2 pb-8 sm:pb-10">
+            <div class="absolute bottom-0 left-0 w-36 sm:w-48 lg:w-56 pointer-events-none z-10 opacity-90 select-none">
+                <svg viewBox="0 0 220 220" fill="none" class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                        <linearGradient id="leafGradLeft1" x1="20%" y1="0%" x2="80%" y2="100%">
+                            <stop offset="0%" stop-color="#DEAA52" />
+                            <stop offset="45%" stop-color="#A57321" />
+                            <stop offset="100%" stop-color="#462E08" />
+                        </linearGradient>
+                        <linearGradient id="leafGradLeft2" x1="0%" y1="10%" x2="100%" y2="90%">
+                            <stop offset="0%" stop-color="#F2C56F" />
+                            <stop offset="50%" stop-color="#B88329" />
+                            <stop offset="100%" stop-color="#55380D" />
+                        </linearGradient>
+                        <linearGradient id="leafDark1" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" stop-color="#805615" />
+                            <stop offset="100%" stop-color="#2D1C05" />
+                        </linearGradient>
+                    </defs>
+                    <path d="M -10 220 C 10 180 30 170 80 180 C 60 210 20 220 -10 220 Z" fill="url(#leafDark1)" opacity="0.85" />
+                    <path d="M -20 220 C -5 160 20 145 65 155 C 45 190 10 220 -20 220 Z" fill="url(#leafGradLeft1)" opacity="0.9" />
+                    <path d="M 0 200 C 15 150 40 100 80 65 C 85 90 70 140 35 180 Z" fill="url(#leafGradLeft2)" />
+                    <path d="M 0 200 Q 40 135 80 65" stroke="#FCE2A6" stroke-width="1.8" stroke-linecap="round" opacity="0.8" />
+                    <path d="M 28 155 Q 45 145 55 135" stroke="#FCE2A6" stroke-width="1" opacity="0.6" />
+                    <path d="M 45 125 Q 60 115 68 102" stroke="#FCE2A6" stroke-width="1" opacity="0.6" />
+                    <path d="M 18 175 Q 30 170 38 160" stroke="#FCE2A6" stroke-width="1" opacity="0.5" />
+                    <path d="M -10 170 C 10 130 30 95 65 80 C 60 110 40 145 5 170 Z" fill="url(#leafGradLeft1)" opacity="0.95" />
+                    <path d="M -10 170 Q 25 125 65 80" stroke="#FCE2A6" stroke-width="1.4" opacity="0.75" />
+                </svg>
+            </div>
+
+            <div class="absolute bottom-0 right-0 w-36 sm:w-48 lg:w-56 pointer-events-none z-10 opacity-85 select-none">
+                <svg viewBox="0 0 220 220" fill="none" class="w-full h-full" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                        <linearGradient id="leafGradRight1" x1="100%" y1="0%" x2="0%" y2="100%">
+                            <stop offset="0%" stop-color="#F2C56F" />
+                            <stop offset="50%" stop-color="#B88329" />
+                            <stop offset="100%" stop-color="#3D280A" />
+                        </linearGradient>
+                    </defs>
+                    <path d="M 230 220 Q 180 150 140 80" stroke="#FCE2A6" stroke-width="2" stroke-linecap="round" opacity="0.65" />
+                    <path d="M 215 180 C 185 140 150 110 140 80 C 165 95 195 130 215 180 Z" fill="url(#leafGradRight1)" />
+                    <path d="M 205 195 C 175 160 135 135 120 115 C 145 130 180 160 205 195 Z" fill="url(#leafGradRight1)" opacity="0.9" />
+                    <path d="M 225 160 C 190 120 160 85 155 55 C 180 75 210 110 225 160 Z" fill="url(#leafGradRight1)" opacity="0.95" />
+                    <path d="M 230 130 C 205 90 180 60 180 30 C 200 55 220 85 230 130 Z" fill="url(#leafGradRight1)" opacity="0.8" />
+                    <path d="M 190 210 C 160 185 130 170 110 160 C 135 175 165 195 190 210 Z" fill="url(#leafGradRight1)" opacity="0.75" />
+                </svg>
+            </div>
+
+            <div class="relative z-20 w-full max-w-[1650px] 2xl:max-w-[1740px] mx-auto px-4 sm:px-6 lg:px-8 xl:px-10 mb-5">
+                <div class="w-full h-[1px] bg-stone-700/60"></div>
+            </div>
+
+            <div class="relative z-20 w-full max-w-[1650px] 2xl:max-w-[1740px] mx-auto px-4 sm:px-6 lg:px-8 xl:px-10 flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-[#9CA3AF]">
+                <div class="flex flex-wrap items-center justify-center md:justify-start gap-2 sm:gap-3 text-stone-400">
+                    <a href="#" class="hover:text-[#DEAA52] transition-colors no-underline text-stone-400">Privacy Policy</a>
+                    <span class="text-stone-600">|</span>
+                    <a href="#" class="hover:text-[#DEAA52] transition-colors no-underline text-stone-400">Terms &amp; Conditions</a>
+                    <span class="text-stone-600">|</span>
+                    <a href="#" class="hover:text-[#DEAA52] transition-colors no-underline text-stone-400">Cancellation Policy</a>
+                </div>
+
+                <div class="flex flex-wrap items-center justify-center md:justify-end gap-2 text-stone-400 text-center md:text-right">
+                    <span>&copy; 2026 Auro Moon Residency. All rights reserved.</span>
+                    <span class="text-stone-600 hidden sm:inline">|</span>
+                    <span class="hidden sm:inline">Designed with <i class="fa-solid fa-heart text-red-500 text-[11px] mx-0.5"></i> in Pondicherry</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
 </body>
-
-</html></body>
 
 </html>
