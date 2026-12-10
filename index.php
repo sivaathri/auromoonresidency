@@ -76,7 +76,8 @@
             { "@type": "LocationFeatureSpecification", "name": "Equipped Kitchen", "value": true },
             { "@type": "LocationFeatureSpecification", "name": "Smart TV", "value": true },
             { "@type": "LocationFeatureSpecification", "name": "Car Parking", "value": true },
-            { "@type": "LocationFeatureSpecification", "name": "Laundry Facilities", "value": true }
+            { "@type": "LocationFeatureSpecification", "name": "Laundry Facilities", "value": true },
+            { "@type": "LocationFeatureSpecification", "name": "Swimming Pool", "value": true }
           ]
         },
         {
@@ -870,7 +871,7 @@
             </div>
 
             <!-- Amenities Grid -->
-            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
                 <!-- Amenity 1: Free Wi-Fi -->
                 <div class="group relative p-6 sm:p-7 rounded-2xl bg-[#FCFBF8] hover:bg-white border border-[#ECE5D8] hover:border-[#DE9E36]/70 shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 flex flex-col items-start">
                     <div class="w-14 h-14 rounded-2xl bg-[#FAF3E7] group-hover:bg-[#DE9E36] text-[#DE9E36] group-hover:text-white flex items-center justify-center mb-5 transition-all duration-300 shadow-sm">
@@ -972,6 +973,19 @@
                     </h3>
                     <p class="text-sm text-[#556270] leading-relaxed">
                         Peace of mind with secure surroundings, first-aid kit ready, and local medical support.
+                    </p>
+                </div>
+
+                <!-- Amenity 9: Swimming Pool -->
+                <div class="group relative p-6 sm:p-7 rounded-2xl bg-[#FCFBF8] hover:bg-white border border-[#ECE5D8] hover:border-[#DE9E36]/70 shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 flex flex-col items-start">
+                    <div class="w-14 h-14 rounded-2xl bg-[#FAF3E7] group-hover:bg-[#DE9E36] text-[#DE9E36] group-hover:text-white flex items-center justify-center mb-5 transition-all duration-300 shadow-sm">
+                        <i class="fa-solid fa-person-swimming text-2xl"></i>
+                    </div>
+                    <h3 class="font-brand-sans font-bold text-lg text-[#1A2839] group-hover:text-[#DE9E36] transition-colors duration-200 mb-2">
+                        Swimming Pool
+                    </h3>
+                    <p class="text-sm text-[#556270] leading-relaxed">
+                        Unwind and refresh with clean swimming pool access for families and guests during your stay.
                     </p>
                 </div>
             </div>
