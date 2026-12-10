@@ -81,43 +81,53 @@ $isCalendar = ($currentPage === 'Calendar.php');
                         Home
                     </a>
                     <?php if ($isHome): ?>
-                        <span class="block w-6 h-[3px] bg-[#E5A93C] rounded-full mt-1"></span>
+                        <span class="block w-6 h-[3px] bg-[#E5A93C] rounded-full absolute bottom-0"></span>
                     <?php endif; ?>
                 </div>
 
                 <!-- About Link -->
-                <a href="<?php echo $isHome ? '#about' : './#about'; ?>" class="text-[15px] font-medium text-gray-700 hover:text-[#C98B22] transition-colors no-underline">
-                    About
-                </a>
+                <div class="relative py-2 flex flex-col items-center">
+                    <a href="<?php echo $isHome ? '#about' : './#about'; ?>" class="text-[15px] font-medium text-gray-700 hover:text-[#C98B22] transition-colors no-underline">
+                        About
+                    </a>
+                </div>
 
                 <!-- Amenities Link -->
-                <a href="<?php echo $isHome ? '#amenities' : './#amenities'; ?>" class="text-[15px] font-medium text-gray-700 hover:text-[#C98B22] transition-colors no-underline">
-                    Amenities
-                </a>
+                <div class="relative py-2 flex flex-col items-center">
+                    <a href="<?php echo $isHome ? '#amenities' : './#amenities'; ?>" class="text-[15px] font-medium text-gray-700 hover:text-[#C98B22] transition-colors no-underline">
+                        Amenities
+                    </a>
+                </div>
 
                 <!-- Gallery Link -->
-                <a href="./Photos.php" class="text-[15px] font-medium transition-colors no-underline <?php echo $isGallery ? 'text-[#1A2839] font-semibold' : 'text-gray-700 hover:text-[#C98B22]'; ?>">
-                    Gallery
+                <div class="relative py-2 flex flex-col items-center">
+                    <a href="./Photos.php" class="text-[15px] font-medium transition-colors no-underline <?php echo $isGallery ? 'text-[#1A2839] font-semibold' : 'text-gray-700 hover:text-[#C98B22]'; ?>">
+                        Gallery
+                    </a>
                     <?php if ($isGallery): ?>
-                        <span class="block w-6 h-[3px] bg-[#E5A93C] rounded-full mt-1"></span>
+                        <span class="block w-6 h-[3px] bg-[#E5A93C] rounded-full absolute bottom-0"></span>
                     <?php endif; ?>
-                </a>
+                </div>
 
                 <!-- Pricing Link -->
-                <a href="./OurPrices.php" class="text-[15px] font-medium transition-colors no-underline <?php echo $isPrices ? 'text-[#1A2839] font-semibold' : 'text-gray-700 hover:text-[#C98B22]'; ?>">
-                    Tariff
+                <div class="relative py-2 flex flex-col items-center">
+                    <a href="./OurPrices.php" class="text-[15px] font-medium transition-colors no-underline <?php echo $isPrices ? 'text-[#1A2839] font-semibold' : 'text-gray-700 hover:text-[#C98B22]'; ?>">
+                        Tariff
+                    </a>
                     <?php if ($isPrices): ?>
-                        <span class="block w-6 h-[3px] bg-[#E5A93C] rounded-full mt-1"></span>
+                        <span class="block w-6 h-[3px] bg-[#E5A93C] rounded-full absolute bottom-0"></span>
                     <?php endif; ?>
-                </a>
+                </div>
 
                 <!-- Contact Link -->
-                <a href="./contact-us.php" class="text-[15px] font-medium transition-colors no-underline <?php echo $isContact ? 'text-[#1A2839] font-semibold' : 'text-gray-700 hover:text-[#C98B22]'; ?>">
-                    Contact
+                <div class="relative py-2 flex flex-col items-center">
+                    <a href="./contact-us.php" class="text-[15px] font-medium transition-colors no-underline <?php echo $isContact ? 'text-[#1A2839] font-semibold' : 'text-gray-700 hover:text-[#C98B22]'; ?>">
+                        Contact
+                    </a>
                     <?php if ($isContact): ?>
-                        <span class="block w-6 h-[3px] bg-[#E5A93C] rounded-full mt-1"></span>
+                        <span class="block w-6 h-[3px] bg-[#E5A93C] rounded-full absolute bottom-0"></span>
                     <?php endif; ?>
-                </a>
+                </div>
             </nav>
 
             <!-- Right CTA Button (Book Your Stay) -->
