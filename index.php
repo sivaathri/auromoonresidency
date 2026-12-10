@@ -1425,107 +1425,212 @@ if (!function_exists('getHighResImg')) {
 </section>
 
 <!-- Guest Information & Frequently Asked Questions (FAQ) -->
-<section id="faq" class="py-12 md:py-16 bg-white font-brand-sans border-t border-[#ECE5D8]">
-    <div class="max-w-5xl mx-auto px-6 sm:px-8 lg:px-12">
-        <div class="text-center max-w-2xl mx-auto mb-9 sm:mb-11">
+<section id="faq" class="py-14 md:py-20 bg-white font-brand-sans border-t border-[#ECE5D8]">
+    <style>
+        #faq .faq-panel {
+            display: grid;
+            grid-template-rows: 0fr;
+            transition: grid-template-rows 0.28s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        #faq .faq-item.is-open .faq-panel {
+            grid-template-rows: 1fr;
+        }
+        #faq .faq-item.is-open {
+            background-color: #FAF7F2;
+            border-color: rgba(222, 158, 54, 0.55);
+        }
+        #faq .faq-item.is-open .faq-chevron {
+            transform: rotate(180deg);
+            color: #9A6518;
+        }
+        #faq .faq-trigger:focus {
+            outline: none;
+        }
+        #faq .faq-trigger:focus-visible {
+            outline: 2px solid rgba(222, 158, 54, 0.7);
+            outline-offset: -2px;
+            border-radius: 0.75rem;
+        }
+        #faq .faq-panel a {
+            background-color: transparent;
+            width: auto;
+            height: auto;
+            margin: 0;
+            border-radius: 0;
+            text-decoration: underline;
+            text-underline-offset: 3px;
+        }
+    </style>
+    <div class="max-w-3xl mx-auto px-5 sm:px-8">
+        <div class="text-center max-w-xl mx-auto mb-10 sm:mb-12">
             <p class="text-[#9A6518] text-xs sm:text-sm font-bold tracking-[0.24em] uppercase mb-2 select-none">
                 GUEST INFORMATION
             </p>
             <h2 class="font-brand-serif text-3xl sm:text-4xl font-bold text-[#1A2839] leading-tight">
                 Frequently Asked Questions
             </h2>
-            <div class="w-12 h-1 bg-[#DE9E36] rounded-full mx-auto mt-3"></div>
+            <div class="w-12 h-1 bg-[#DE9E36] rounded-full mx-auto mt-3.5"></div>
         </div>
 
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
-            <div class="p-6 rounded-2xl bg-[#FAF7F2] border border-[#ECE5D8]">
-                <h3 class="font-brand-serif text-lg font-bold text-[#1A2839] mb-2">
-                    What is Auro Moon Residency?
-                </h3>
-                <p class="text-sm text-[#556270] leading-relaxed m-0">
-                    Auro Moon Residency is a single-property private homestay in Pondicherry offering peaceful, furnished accommodation for families, couples, and groups of 6 to 12 guests.
-                </p>
+        <div class="space-y-3" id="faqAccordion">
+            <div class="faq-item is-open rounded-xl bg-white border border-[#ECE5D8] hover:border-[#DE9E36]/50 transition-colors duration-200">
+                <button type="button" class="faq-trigger w-full flex items-center justify-between gap-4 px-5 py-4 sm:px-6 sm:py-5 text-left cursor-pointer" aria-expanded="true" aria-controls="faq-ans-1">
+                    <span class="font-brand-serif text-base sm:text-lg font-bold text-[#1A2839] leading-snug">
+                        What is Auro Moon Residency?
+                    </span>
+                    <i class="faq-chevron fa-solid fa-chevron-down text-xs text-[#9A6518] flex-shrink-0 transition-transform duration-300"></i>
+                </button>
+                <div id="faq-ans-1" class="faq-panel">
+                    <div class="overflow-hidden">
+                        <p class="px-5 sm:px-6 pb-5 text-sm text-[#556270] leading-relaxed m-0">
+                            Auro Moon Residency is a single-property private homestay in Pondicherry offering peaceful, furnished accommodation for families, couples, and groups of 6 to 12 guests.
+                        </p>
+                    </div>
+                </div>
             </div>
 
-            <div class="p-6 rounded-2xl bg-[#FAF7F2] border border-[#ECE5D8]">
-                <h3 class="font-brand-serif text-lg font-bold text-[#1A2839] mb-2">
-                    Where is Auro Moon Residency located?
-                </h3>
-                <p class="text-sm text-[#556270] leading-relaxed m-0">
-                    We are located at 92, 12th Cross St, Anna Nagar, Pondicherry, 605013, India—close to Pondicherry attractions and within driving distance of Auroville.
-                </p>
+            <div class="faq-item rounded-xl bg-white border border-[#ECE5D8] hover:border-[#DE9E36]/50 transition-colors duration-200">
+                <button type="button" class="faq-trigger w-full flex items-center justify-between gap-4 px-5 py-4 sm:px-6 sm:py-5 text-left cursor-pointer" aria-expanded="false" aria-controls="faq-ans-2">
+                    <span class="font-brand-serif text-base sm:text-lg font-bold text-[#1A2839] leading-snug">
+                        Where is Auro Moon Residency located?
+                    </span>
+                    <i class="faq-chevron fa-solid fa-chevron-down text-xs text-[#9A6518] flex-shrink-0 transition-transform duration-300"></i>
+                </button>
+                <div id="faq-ans-2" class="faq-panel">
+                    <div class="overflow-hidden">
+                        <p class="px-5 sm:px-6 pb-5 text-sm text-[#556270] leading-relaxed m-0">
+                            We are located at 92, 12th Cross St, Anna Nagar, Pondicherry, 605013, India—close to Pondicherry attractions and within driving distance of Auroville.
+                        </p>
+                    </div>
+                </div>
             </div>
 
-            <div class="p-6 rounded-2xl bg-[#FAF7F2] border border-[#ECE5D8]">
-                <h3 class="font-brand-serif text-lg font-bold text-[#1A2839] mb-2">
-                    How can I book a room at Auro Moon Residency?
-                </h3>
-                <p class="text-sm text-[#556270] leading-relaxed m-0">
-                    You can reserve the entire property on our <a href="./BookingPage.php" class="text-[#9A6518] font-semibold underline">Booking Page</a> by selecting check-in and check-out dates, entering guest details, and uploading a valid government ID PDF.
-                </p>
+            <div class="faq-item rounded-xl bg-white border border-[#ECE5D8] hover:border-[#DE9E36]/50 transition-colors duration-200">
+                <button type="button" class="faq-trigger w-full flex items-center justify-between gap-4 px-5 py-4 sm:px-6 sm:py-5 text-left cursor-pointer" aria-expanded="false" aria-controls="faq-ans-3">
+                    <span class="font-brand-serif text-base sm:text-lg font-bold text-[#1A2839] leading-snug">
+                        How can I book a room at Auro Moon Residency?
+                    </span>
+                    <i class="faq-chevron fa-solid fa-chevron-down text-xs text-[#9A6518] flex-shrink-0 transition-transform duration-300"></i>
+                </button>
+                <div id="faq-ans-3" class="faq-panel">
+                    <div class="overflow-hidden">
+                        <p class="px-5 sm:px-6 pb-5 text-sm text-[#556270] leading-relaxed m-0">
+                            You can reserve the entire property on our <a href="./BookingPage.php" class="text-[#9A6518] font-semibold underline hover:text-[#1A2839]">Booking Page</a> by selecting check-in and check-out dates, entering guest details, and uploading a valid government ID PDF.
+                        </p>
+                    </div>
+                </div>
             </div>
 
-            <div class="p-6 rounded-2xl bg-[#FAF7F2] border border-[#ECE5D8]">
-                <h3 class="font-brand-serif text-lg font-bold text-[#1A2839] mb-2">
-                    What types of accommodation are available?
-                </h3>
-                <p class="text-sm text-[#556270] leading-relaxed m-0">
-                    The property features Ground Floor and First Floor 2BHK suites and a Second Floor 3BHK suite, booked exclusively as an entire private homestay for 6 to 12 guests. View spaces in our <a href="./Photos.php" class="text-[#9A6518] font-semibold underline">Photo Gallery</a>.
-                </p>
+            <div class="faq-item rounded-xl bg-white border border-[#ECE5D8] hover:border-[#DE9E36]/50 transition-colors duration-200">
+                <button type="button" class="faq-trigger w-full flex items-center justify-between gap-4 px-5 py-4 sm:px-6 sm:py-5 text-left cursor-pointer" aria-expanded="false" aria-controls="faq-ans-4">
+                    <span class="font-brand-serif text-base sm:text-lg font-bold text-[#1A2839] leading-snug">
+                        What types of accommodation are available?
+                    </span>
+                    <i class="faq-chevron fa-solid fa-chevron-down text-xs text-[#9A6518] flex-shrink-0 transition-transform duration-300"></i>
+                </button>
+                <div id="faq-ans-4" class="faq-panel">
+                    <div class="overflow-hidden">
+                        <p class="px-5 sm:px-6 pb-5 text-sm text-[#556270] leading-relaxed m-0">
+                            The property features Ground Floor and First Floor 2BHK suites and a Second Floor 3BHK suite, booked exclusively as an entire private homestay for 6 to 12 guests. View spaces in our <a href="./Photos.php" class="text-[#9A6518] font-semibold underline hover:text-[#1A2839]">Photo Gallery</a>.
+                        </p>
+                    </div>
+                </div>
             </div>
 
-            <div class="p-6 rounded-2xl bg-[#FAF7F2] border border-[#ECE5D8]">
-                <h3 class="font-brand-serif text-lg font-bold text-[#1A2839] mb-2">
-                    What are the room prices?
-                </h3>
-                <p class="text-sm text-[#556270] leading-relaxed m-0">
-                    We charge for the entire property: ₹8,000 per night during Off-Peak months and ₹12,000 per night during Peak season (May 01 – June 05 and Dec 15 – Jan 05). See <a href="./OurPrices.php" class="text-[#9A6518] font-semibold underline">Tariff &amp; Plans</a>.
-                </p>
+            <div class="faq-item rounded-xl bg-white border border-[#ECE5D8] hover:border-[#DE9E36]/50 transition-colors duration-200">
+                <button type="button" class="faq-trigger w-full flex items-center justify-between gap-4 px-5 py-4 sm:px-6 sm:py-5 text-left cursor-pointer" aria-expanded="false" aria-controls="faq-ans-5">
+                    <span class="font-brand-serif text-base sm:text-lg font-bold text-[#1A2839] leading-snug">
+                        What are the room prices?
+                    </span>
+                    <i class="faq-chevron fa-solid fa-chevron-down text-xs text-[#9A6518] flex-shrink-0 transition-transform duration-300"></i>
+                </button>
+                <div id="faq-ans-5" class="faq-panel">
+                    <div class="overflow-hidden">
+                        <p class="px-5 sm:px-6 pb-5 text-sm text-[#556270] leading-relaxed m-0">
+                            We charge for the entire property: ₹8,000 per night during Off-Peak months and ₹12,000 per night during Peak season (May 01 – June 05 and Dec 15 – Jan 05). See <a href="./OurPrices.php" class="text-[#9A6518] font-semibold underline hover:text-[#1A2839]">Tariff &amp; Plans</a>.
+                        </p>
+                    </div>
+                </div>
             </div>
 
-            <div class="p-6 rounded-2xl bg-[#FAF7F2] border border-[#ECE5D8]">
-                <h3 class="font-brand-serif text-lg font-bold text-[#1A2839] mb-2">
-                    What facilities are available?
-                </h3>
-                <p class="text-sm text-[#556270] leading-relaxed m-0">
-                    Facilities include free high-speed Wi-Fi, air-conditioned bedrooms, an equipped kitchen with refrigerator and gas stove, smart TV, laundry facilities, car parking, cab support, and a first-aid kit.
-                </p>
+            <div class="faq-item rounded-xl bg-white border border-[#ECE5D8] hover:border-[#DE9E36]/50 transition-colors duration-200">
+                <button type="button" class="faq-trigger w-full flex items-center justify-between gap-4 px-5 py-4 sm:px-6 sm:py-5 text-left cursor-pointer" aria-expanded="false" aria-controls="faq-ans-6">
+                    <span class="font-brand-serif text-base sm:text-lg font-bold text-[#1A2839] leading-snug">
+                        What facilities are available?
+                    </span>
+                    <i class="faq-chevron fa-solid fa-chevron-down text-xs text-[#9A6518] flex-shrink-0 transition-transform duration-300"></i>
+                </button>
+                <div id="faq-ans-6" class="faq-panel">
+                    <div class="overflow-hidden">
+                        <p class="px-5 sm:px-6 pb-5 text-sm text-[#556270] leading-relaxed m-0">
+                            Facilities include free high-speed Wi-Fi, air-conditioned bedrooms, an equipped kitchen with refrigerator and gas stove, smart TV, laundry facilities, car parking, cab support, and a first-aid kit.
+                        </p>
+                    </div>
+                </div>
             </div>
 
-            <div class="p-6 rounded-2xl bg-[#FAF7F2] border border-[#ECE5D8]">
-                <h3 class="font-brand-serif text-lg font-bold text-[#1A2839] mb-2">
-                    How can I contact Auro Moon Residency?
-                </h3>
-                <p class="text-sm text-[#556270] leading-relaxed m-0">
-                    Call or WhatsApp us at <a href="tel:8098299921" class="text-[#9A6518] font-semibold underline">+91 80982 99921</a>, email <a href="mailto:info@auromoonresidency.com" class="text-[#9A6518] font-semibold underline">info@auromoonresidency.com</a>, or message us via <a href="./contact-us.php" class="text-[#9A6518] font-semibold underline">Contact Us</a>.
-                </p>
+            <div class="faq-item rounded-xl bg-white border border-[#ECE5D8] hover:border-[#DE9E36]/50 transition-colors duration-200">
+                <button type="button" class="faq-trigger w-full flex items-center justify-between gap-4 px-5 py-4 sm:px-6 sm:py-5 text-left cursor-pointer" aria-expanded="false" aria-controls="faq-ans-7">
+                    <span class="font-brand-serif text-base sm:text-lg font-bold text-[#1A2839] leading-snug">
+                        How can I contact Auro Moon Residency?
+                    </span>
+                    <i class="faq-chevron fa-solid fa-chevron-down text-xs text-[#9A6518] flex-shrink-0 transition-transform duration-300"></i>
+                </button>
+                <div id="faq-ans-7" class="faq-panel">
+                    <div class="overflow-hidden">
+                        <p class="px-5 sm:px-6 pb-5 text-sm text-[#556270] leading-relaxed m-0">
+                            Call or WhatsApp us at <a href="tel:8098299921" class="text-[#9A6518] font-semibold underline hover:text-[#1A2839]">+91 80982 99921</a>, email <a href="mailto:info@auromoonresidency.com" class="text-[#9A6518] font-semibold underline hover:text-[#1A2839]">info@auromoonresidency.com</a>, or message us via <a href="./contact-us.php" class="text-[#9A6518] font-semibold underline hover:text-[#1A2839]">Contact Us</a>.
+                        </p>
+                    </div>
+                </div>
             </div>
 
-            <div class="p-6 rounded-2xl bg-[#FAF7F2] border border-[#ECE5D8]">
-                <h3 class="font-brand-serif text-lg font-bold text-[#1A2839] mb-2">
-                    How can I check room availability?
-                </h3>
-                <p class="text-sm text-[#556270] leading-relaxed m-0">
-                    You can check live booked and open dates on our <a href="./Calendar.php" class="text-[#9A6518] font-semibold underline">Availability Calendar</a> or directly inside the date picker on the <a href="./BookingPage.php" class="text-[#9A6518] font-semibold underline">Booking Page</a>.
-                </p>
+            <div class="faq-item rounded-xl bg-white border border-[#ECE5D8] hover:border-[#DE9E36]/50 transition-colors duration-200">
+                <button type="button" class="faq-trigger w-full flex items-center justify-between gap-4 px-5 py-4 sm:px-6 sm:py-5 text-left cursor-pointer" aria-expanded="false" aria-controls="faq-ans-8">
+                    <span class="font-brand-serif text-base sm:text-lg font-bold text-[#1A2839] leading-snug">
+                        How can I check room availability?
+                    </span>
+                    <i class="faq-chevron fa-solid fa-chevron-down text-xs text-[#9A6518] flex-shrink-0 transition-transform duration-300"></i>
+                </button>
+                <div id="faq-ans-8" class="faq-panel">
+                    <div class="overflow-hidden">
+                        <p class="px-5 sm:px-6 pb-5 text-sm text-[#556270] leading-relaxed m-0">
+                            You can check live booked and open dates on our <a href="./Calendar.php" class="text-[#9A6518] font-semibold underline hover:text-[#1A2839]">Availability Calendar</a> or directly inside the date picker on the <a href="./BookingPage.php" class="text-[#9A6518] font-semibold underline hover:text-[#1A2839]">Booking Page</a>.
+                        </p>
+                    </div>
+                </div>
             </div>
 
-            <div class="p-6 rounded-2xl bg-[#FAF7F2] border border-[#ECE5D8]">
-                <h3 class="font-brand-serif text-lg font-bold text-[#1A2839] mb-2">
-                    Is Auro Moon Residency suitable for visitors to Pondicherry?
-                </h3>
-                <p class="text-sm text-[#556270] leading-relaxed m-0">
-                    Yes. Its private entire-property layout, equipped kitchen, and Anna Nagar location make it well suited for families, couples, and groups exploring Pondicherry and nearby Auroville.
-                </p>
+            <div class="faq-item rounded-xl bg-white border border-[#ECE5D8] hover:border-[#DE9E36]/50 transition-colors duration-200">
+                <button type="button" class="faq-trigger w-full flex items-center justify-between gap-4 px-5 py-4 sm:px-6 sm:py-5 text-left cursor-pointer" aria-expanded="false" aria-controls="faq-ans-9">
+                    <span class="font-brand-serif text-base sm:text-lg font-bold text-[#1A2839] leading-snug">
+                        Is Auro Moon Residency suitable for visitors to Pondicherry?
+                    </span>
+                    <i class="faq-chevron fa-solid fa-chevron-down text-xs text-[#9A6518] flex-shrink-0 transition-transform duration-300"></i>
+                </button>
+                <div id="faq-ans-9" class="faq-panel">
+                    <div class="overflow-hidden">
+                        <p class="px-5 sm:px-6 pb-5 text-sm text-[#556270] leading-relaxed m-0">
+                            Yes. Its private entire-property layout, equipped kitchen, and Anna Nagar location make it well suited for families, couples, and groups exploring Pondicherry and nearby Auroville.
+                        </p>
+                    </div>
+                </div>
             </div>
 
-            <div class="p-6 rounded-2xl bg-[#FAF7F2] border border-[#ECE5D8]">
-                <h3 class="font-brand-serif text-lg font-bold text-[#1A2839] mb-2">
-                    How can I reach Auro Moon Residency?
-                </h3>
-                <p class="text-sm text-[#556270] leading-relaxed m-0">
-                    Navigate to 92, 12th Cross St, Anna Nagar, Pondicherry, 605013 using the <a href="https://www.google.com/maps/dir/?api=1&destination=92,+12th+Cross+St,+Anna+Nagar,+Pondicherry,+605013" target="_blank" rel="noopener noreferrer" class="text-[#9A6518] font-semibold underline">Google Maps directions link</a>, or reach out for cab and travel support.
-                </p>
+            <div class="faq-item rounded-xl bg-white border border-[#ECE5D8] hover:border-[#DE9E36]/50 transition-colors duration-200">
+                <button type="button" class="faq-trigger w-full flex items-center justify-between gap-4 px-5 py-4 sm:px-6 sm:py-5 text-left cursor-pointer" aria-expanded="false" aria-controls="faq-ans-10">
+                    <span class="font-brand-serif text-base sm:text-lg font-bold text-[#1A2839] leading-snug">
+                        How can I reach Auro Moon Residency?
+                    </span>
+                    <i class="faq-chevron fa-solid fa-chevron-down text-xs text-[#9A6518] flex-shrink-0 transition-transform duration-300"></i>
+                </button>
+                <div id="faq-ans-10" class="faq-panel">
+                    <div class="overflow-hidden">
+                        <p class="px-5 sm:px-6 pb-5 text-sm text-[#556270] leading-relaxed m-0">
+                            Navigate to 92, 12th Cross St, Anna Nagar, Pondicherry, 605013 using the <a href="https://www.google.com/maps/dir/?api=1&destination=92,+12th+Cross+St,+Anna+Nagar,+Pondicherry,+605013" target="_blank" rel="noopener noreferrer" class="text-[#9A6518] font-semibold underline hover:text-[#1A2839]">Google Maps directions link</a>, or reach out for cab and travel support.
+                        </p>
+                    </div>
+                </div>
             </div>
         </div>
     </div>
@@ -1730,6 +1835,16 @@ document.addEventListener('DOMContentLoaded', function() {
                 }
             };
         }
+
+        // FAQ Accordion (multi-open)
+        document.querySelectorAll('#faqAccordion .faq-item').forEach((item) => {
+            const trigger = item.querySelector('.faq-trigger');
+            if (!trigger) return;
+            trigger.addEventListener('click', () => {
+                const isOpen = item.classList.toggle('is-open');
+                trigger.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+            });
+        });
     </script>
     <?php include ('Footer.php') ?>
 </body>
