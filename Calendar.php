@@ -16,7 +16,7 @@
     <meta property="og:image" content="https://www.auromoonresidency.com/assect/images/auro_moon_hero.jpg" />
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="shortcut icon" href="./assect/logo/auro_moon_logo.png" type="image/png">
-    <title>Availability Calendar | Auro Moon Residency Pondicherry</title>
+    <title>Availability Calendar | Pondicherry &amp; Auroville Stay | Auro Moon</title>
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",

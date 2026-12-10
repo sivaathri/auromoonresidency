@@ -6,7 +6,7 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="shortcut icon" href="./assect/logo/auro_moon_logo.png" type="image/png">
-    <title>Photo Gallery | Auro Moon Residency Homestay Pondicherry</title>
+    <title>Photo Gallery | Homestay in Pondicherry Near Auroville | Auro Moon</title>
     <meta name="description" content="Explore photos of Auro Moon Residency in Pondicherry near Auroville, including our 2BHK and 3BHK suites, AC bedrooms, living halls, and equipped kitchens.">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://www.auromoonresidency.com/Photos.php" />

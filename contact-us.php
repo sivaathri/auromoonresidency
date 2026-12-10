@@ -6,7 +6,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact Us | Auro Moon Residency Homestay Pondicherry</title>
+    <title>Contact Us | Pondicherry &amp; Auroville Homestay | Auro Moon Residency</title>
     <meta name="description" content="Contact Auro Moon Residency in Pondicherry near Auroville for homestay bookings, availability enquiries, directions, or group stay assistance.">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://www.auromoonresidency.com/contact-us.php" />

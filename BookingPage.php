@@ -214,7 +214,7 @@ if (isset($_POST['submit']) || isset($_POST['ajax'])) {
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="shortcut icon" href="./assect/logo/auro_moon_logo.png" type="image/png">
-    <title>Book Your Stay | Auro Moon Residency Homestay Pondicherry</title>
+    <title>Book Stay | Homestay in Pondicherry Near Auroville | Auro Moon</title>
     <meta name="description" content="Reserve your peaceful homestay near Auroville and Pondicherry at Auro Moon Residency. Select check-in/check-out dates and submit your entire-property booking request." />
     <meta name="robots" content="index, follow" />
     <link rel="canonical" href="https://www.auromoonresidency.com/BookingPage.php" />
