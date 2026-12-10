@@ -1,5 +1,14 @@
 <?php
-include('dbconfig.php');
+date_default_timezone_set('Asia/Kolkata');
+
+$dbconn = null;
+try {
+    if (file_exists(__DIR__ . '/dbconfig.php')) {
+        @include(__DIR__ . '/dbconfig.php');
+    }
+} catch (Throwable $e) {
+    $dbconn = null;
+}
 
 function daterange($first, $last, $step = '+1 day', $output_format = 'Y-m-d')
 {
@@ -16,7 +25,7 @@ function daterange($first, $last, $step = '+1 day', $output_format = 'Y-m-d')
 
 $individual_dates = array();
 try {
-    if (isset($dbconn)) {
+    if (isset($dbconn) && $dbconn instanceof PDO) {
         $select = "SELECT checkin,checkout FROM users WHERE request_status=1";
         $statement = $dbconn->prepare($select);
         $statement->execute();
@@ -34,41 +43,48 @@ try {
             }
         }
     }
-} catch (Exception $e) {
+} catch (Throwable $e) {
     // Graceful fallback if database connection is pending
 }
 $json_array = json_encode($individual_dates);
 
 if (isset($_POST['submit'])) {
-    $name = $_POST['name'] ?? '';
-    $mobnumber = $_POST['mobnumber'] ?? '';
-    $email = $_POST['email'] ?? '';
-    $guests = $_POST['guests'] ?? 'Entire Property (6-12 Guests)';
-    $aadhrno = $_POST['aadhrno'] ?? ($guests ?: 'ID Document Attached');
-    $fromdate = $_POST['checkin'] ?? '';
+    $name = trim($_POST['name'] ?? '');
+    $mobnumber = trim($_POST['mobnumber'] ?? '');
+    $email = trim($_POST['email'] ?? '');
+    $guests = trim($_POST['guests'] ?? 'Entire Property (6-12 Guests)');
+    $aadhrno = trim($_POST['aadhrno'] ?? ($guests ?: 'ID Document Attached'));
+    $fromdate = trim($_POST['checkin'] ?? '');
     $dateformt1 = !empty($fromdate) ? date("Y-m-d", strtotime($fromdate)) : date("Y-m-d");
-    $tilldate = $_POST['checkout'] ?? '';
+    $tilldate = trim($_POST['checkout'] ?? '');
     $dateformt2 = !empty($tilldate) ? date("Y-m-d", strtotime($tilldate)) : date("Y-m-d", strtotime("+1 day"));
-    $notes = $_POST['notes'] ?? ('Booking request for ' . $guests);
+    $notes = trim($_POST['notes'] ?? ('Booking request for ' . $guests));
 
-    // Handle Aadhar PDF upload
+    $nights = max(1, (int) round((strtotime($dateformt2) - strtotime($dateformt1)) / 86400));
+
+    // Handle ID Document PDF upload
     $aadhaar_pdf = null;
+    $uploadedTmpPath = null;
+    $uploadedOrigName = null;
     if (isset($_FILES['aad_pdf']) && $_FILES['aad_pdf']['error'] == UPLOAD_ERR_OK) {
+        $uploadedTmpPath = $_FILES['aad_pdf']['tmp_name'];
+        $uploadedOrigName = preg_replace('/[^a-zA-Z0-9_\.-]/', '_', basename($_FILES['aad_pdf']['name']));
+
         $uploadDir = 'uploads/aadhaar/';
         if (!is_dir($uploadDir)) {
-            mkdir($uploadDir, 0777, true);
+            @mkdir($uploadDir, 0777, true);
         }
-        $fileTmpPath = $_FILES['aad_pdf']['tmp_name'];
-        $fileName = uniqid('id_') . '_' . preg_replace('/[^a-zA-Z0-9_\.-]/', '_', basename($_FILES['aad_pdf']['name']));
+        $fileName = uniqid('id_') . '_' . $uploadedOrigName;
         $destPath = $uploadDir . $fileName;
-        if (move_uploaded_file($fileTmpPath, $destPath)) {
+        if (@move_uploaded_file($uploadedTmpPath, $destPath)) {
             $aadhaar_pdf = $destPath;
         }
     }
 
+    // Optional DB save (non-blocking if admin/DB is not used)
     $lastInsertId = null;
     try {
-        if (isset($dbconn)) {
+        if (isset($dbconn) && $dbconn instanceof PDO) {
             $sql = "INSERT INTO users (name,mobnumber,email,aadhrno,checkin,checkout,notes,aadhaar_pdf) 
                     VALUES (:name,:mobnumber,:email,:aadhrno,:dateformt1,:dateformt2,:notes,:aadhaar_pdf)";
             $insert = $dbconn->prepare($sql);
@@ -83,12 +99,13 @@ if (isset($_POST['submit'])) {
             $insert->execute();
             $lastInsertId = $dbconn->lastInsertId();
         }
-    } catch (Exception $e) {
-        // Log or handle DB insertion error
+    } catch (Throwable $e) {
+        // Continue to email delivery even if DB is unavailable
     }
 
-    // Send email notification
-    if ($lastInsertId || !empty($email)) {
+    // Send ALL booking request data + PDF attachment directly to owner email
+    $emailSent = false;
+    if (!empty($email) || !empty($name)) {
         if (file_exists('mailsent/class.phpmailer.php')) {
             require_once 'mailsent/PHPMailerAutoload.php';
             require_once 'mailsent/class.phpmailer.php';
@@ -102,22 +119,43 @@ if (isset($_POST['submit'])) {
                 $mail->Password   = 'nzeq qlsh idtk nyyg';
                 $mail->SMTPSecure = 'tls';
                 $mail->Port       = 587;
+                $mail->CharSet    = 'UTF-8';
 
                 $mail->setFrom('aahaserenitystays@gmail.com', 'Auro Moon Residency');
-                $mail->addAddress('aahaserenitystays@gmail.com');
-                $mail->addReplyTo($email, $name);
+                $mail->addAddress('aahaserenitystays@gmail.com', 'Auro Moon Residency');
+                if (!empty($email)) {
+                    $mail->addReplyTo($email, $name ?: 'Guest');
+                }
+
+                // Attach uploaded ID PDF directly to email
+                $attachmentPath = $aadhaar_pdf && file_exists($aadhaar_pdf) ? $aadhaar_pdf : ($uploadedTmpPath && file_exists($uploadedTmpPath) ? $uploadedTmpPath : null);
+                if ($attachmentPath) {
+                    $mail->addAttachment($attachmentPath, $uploadedOrigName ?: 'guest-id-document.pdf');
+                }
 
                 $mail->isHTML(true);
-                $mail->Subject = 'New Booking Request - Auro Moon Residency';
-                $mail->Body    = "<h3>New Booking Request</h3>" .
-                                 "<strong>Name:</strong> " . htmlspecialchars($name) . "<br>" .
-                                 "<strong>Phone:</strong> " . htmlspecialchars($mobnumber) . "<br>" .
-                                 "<strong>Email:</strong> " . htmlspecialchars($email) . "<br>" .
-                                 "<strong>Guests:</strong> " . htmlspecialchars($guests) . "<br>" .
-                                 "<strong>Check-In:</strong> " . htmlspecialchars($fromdate) . "<br>" .
-                                 "<strong>Check-Out:</strong> " . htmlspecialchars($tilldate) . "<br>" .
-                                 "<strong>ID Document:</strong> " . ($aadhaar_pdf ? 'Attached / Uploaded' : 'None') . "<br>";
+                $mail->Subject = 'New Booking Request: ' . $name . ' (' . $dateformt1 . ' to ' . $dateformt2 . ')';
+                $mail->Body    = '
+                    <div style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto; border: 1px solid #e5e7eb; border-radius: 12px; overflow: hidden;">
+                        <div style="background-color: #194643; color: #ffffff; padding: 20px 24px;">
+                            <h2 style="margin: 0; font-size: 20px;">New Booking Request — Auro Moon Residency</h2>
+                            <p style="margin: 4px 0 0; font-size: 13px; color: #d1fae5;">Submitted on ' . date('d M Y, h:i A') . ' IST</p>
+                        </div>
+                        <div style="padding: 24px; background-color: #ffffff;">
+                            <table style="width: 100%; border-collapse: collapse; font-size: 14px;">
+                                <tr><td style="padding: 10px 0; border-bottom: 1px solid #f3f4f6; color: #6b7280; width: 40%;"><strong>Full Name</strong></td><td style="padding: 10px 0; border-bottom: 1px solid #f3f4f6; color: #111827;">' . htmlspecialchars($name) . '</td></tr>
+                                <tr><td style="padding: 10px 0; border-bottom: 1px solid #f3f4f6; color: #6b7280;"><strong>Mobile Number</strong></td><td style="padding: 10px 0; border-bottom: 1px solid #f3f4f6; color: #111827;"><a href="tel:' . htmlspecialchars($mobnumber) . '">' . htmlspecialchars($mobnumber) . '</a></td></tr>
+                                <tr><td style="padding: 10px 0; border-bottom: 1px solid #f3f4f6; color: #6b7280;"><strong>Email Address</strong></td><td style="padding: 10px 0; border-bottom: 1px solid #f3f4f6; color: #111827;"><a href="mailto:' . htmlspecialchars($email) . '">' . htmlspecialchars($email) . '</a></td></tr>
+                                <tr><td style="padding: 10px 0; border-bottom: 1px solid #f3f4f6; color: #6b7280;"><strong>Guests</strong></td><td style="padding: 10px 0; border-bottom: 1px solid #f3f4f6; color: #111827;">' . htmlspecialchars($guests) . '</td></tr>
+                                <tr><td style="padding: 10px 0; border-bottom: 1px solid #f3f4f6; color: #6b7280;"><strong>Check-In Date</strong></td><td style="padding: 10px 0; border-bottom: 1px solid #f3f4f6; color: #111827;">' . htmlspecialchars($dateformt1) . '</td></tr>
+                                <tr><td style="padding: 10px 0; border-bottom: 1px solid #f3f4f6; color: #6b7280;"><strong>Check-Out Date</strong></td><td style="padding: 10px 0; border-bottom: 1px solid #f3f4f6; color: #111827;">' . htmlspecialchars($dateformt2) . ' (' . $nights . ' night' . ($nights > 1 ? 's' : '') . ')</td></tr>
+                                <tr><td style="padding: 10px 0; color: #6b7280;"><strong>ID Document (PDF)</strong></td><td style="padding: 10px 0; color: #111827;">' . ($attachmentPath ? 'Attached (' . htmlspecialchars($uploadedOrigName ?: 'ID.pdf') . ')' : 'Not attached') . '</td></tr>
+                            </table>
+                        </div>
+                    </div>';
+                $mail->AltBody = "New Booking Request\nName: $name\nPhone: $mobnumber\nEmail: $email\nGuests: $guests\nCheck-In: $dateformt1\nCheck-Out: $dateformt2 ($nights nights)\nID Document: " . ($attachmentPath ? ($uploadedOrigName ?: 'Attached') : 'None');
                 $mail->send();
+                $emailSent = true;
             } catch (Exception $e) {
                 // Ignore mail sending error
             }
@@ -455,9 +493,9 @@ if (isset($_POST['submit'])) {
                                     </label>
                                     <div class="relative">
                                         <i class="fa-regular fa-envelope absolute left-3.5 top-1/2 -translate-y-1/2 text-gray-400 text-xs pointer-events-none"></i>
-                                        <input type="email" id="email" name="email" required placeholder="Enter your email address" pattern="^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.com$" class="booking-input w-full pl-9 pr-3.5 py-2.5 sm:py-3 rounded-xl border border-[#DFE4EA] bg-white text-xs sm:text-sm text-[#14233C] placeholder-gray-400 transition-all duration-200" />
+                                        <input type="email" id="email" name="email" required placeholder="Enter your email address" class="booking-input w-full pl-9 pr-3.5 py-2.5 sm:py-3 rounded-xl border border-[#DFE4EA] bg-white text-xs sm:text-sm text-[#14233C] placeholder-gray-400 transition-all duration-200" />
                                     </div>
-                                    <small class="invalid-feedback text-xs text-red-500 hidden mt-1">Please enter a valid Email ending with .com</small>
+                                    <small class="invalid-feedback text-xs text-red-500 hidden mt-1">Please enter a valid email address.</small>
                                 </div>
 
                                 <!-- Guests -->
@@ -787,7 +825,7 @@ if (isset($_POST['submit'])) {
 
                     // Email validation
                     const email = document.getElementById('email');
-                    if (!email.value.trim() || !/^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.com$/.test(email.value.trim())) {
+                    if (!email.value.trim() || !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email.value.trim())) {
                         email.classList.add('border-red-500');
                         $(email).closest('div').next('.invalid-feedback').removeClass('hidden');
                         isValid = false;
