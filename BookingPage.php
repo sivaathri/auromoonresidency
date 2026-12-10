@@ -1,4 +1,5 @@
 <?php
+ob_start();
 date_default_timezone_set('Asia/Kolkata');
 
 $dbconn = null;
@@ -106,6 +107,33 @@ if (isset($_POST['submit']) || isset($_POST['ajax'])) {
         // Continue to email delivery even if DB is unavailable
     }
 
+    // Send response immediately for AJAX requests, then send email in the background
+    if (!empty($_POST['ajax']) && (!empty($email) || !empty($name))) {
+        ignore_user_abort(true);
+        if (ob_get_level() > 0) {
+            ob_end_clean();
+        }
+        $jsonResp = json_encode([
+            'status'   => 'success',
+            'name'     => $name,
+            'guests'   => $guests,
+            'checkin'  => $dateformt1,
+            'checkout' => $dateformt2,
+            'email'    => $email
+        ]);
+        header('Content-Type: application/json');
+        header('Connection: close');
+        header('Content-Length: ' . strlen($jsonResp));
+        echo $jsonResp;
+        if (ob_get_level() > 0) {
+            ob_end_flush();
+        }
+        flush();
+        if (function_exists('fastcgi_finish_request')) {
+            fastcgi_finish_request();
+        }
+    }
+
     // Send ALL booking request data + PDF attachment directly to owner email
     $emailSent = false;
     if (!empty($email) || !empty($name)) {
@@ -165,15 +193,6 @@ if (isset($_POST['submit']) || isset($_POST['ajax'])) {
             }
         }
         if (!empty($_POST['ajax'])) {
-            header('Content-Type: application/json');
-            echo json_encode([
-                'status'   => 'success',
-                'name'     => $name,
-                'guests'   => $guests,
-                'checkin'  => $dateformt1,
-                'checkout' => $dateformt2,
-                'email'    => $email
-            ]);
             exit();
         }
         $bookingSuccess = true;
