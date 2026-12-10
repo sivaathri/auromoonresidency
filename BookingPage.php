@@ -48,7 +48,10 @@ try {
 }
 $json_array = json_encode($individual_dates);
 
-if (isset($_POST['submit'])) {
+$bookingSuccess = false;
+$bookingSummary = [];
+
+if (isset($_POST['submit']) || isset($_POST['ajax'])) {
     $name = trim($_POST['name'] ?? '');
     $mobnumber = trim($_POST['mobnumber'] ?? '');
     $email = trim($_POST['email'] ?? '');
@@ -119,6 +122,7 @@ if (isset($_POST['submit'])) {
                 $mail->Password   = 'suhf xldr jpkf yhlp';
                 $mail->SMTPSecure = 'tls';
                 $mail->Port       = 587;
+                $mail->Timeout    = 10;
                 $mail->CharSet    = 'UTF-8';
 
                 $mail->setFrom('chrisgafney928@gmail.com', 'Auro Moon Residency');
@@ -160,10 +164,26 @@ if (isset($_POST['submit'])) {
                 // Ignore mail sending error
             }
         }
-        echo '<script language="javascript">
-        alert("Your Booking request has been placed successfully! We will contact you shortly."); 
-        window.location.href="./";</script>';
-        exit();
+        if (!empty($_POST['ajax'])) {
+            header('Content-Type: application/json');
+            echo json_encode([
+                'status'   => 'success',
+                'name'     => $name,
+                'guests'   => $guests,
+                'checkin'  => $dateformt1,
+                'checkout' => $dateformt2,
+                'email'    => $email
+            ]);
+            exit();
+        }
+        $bookingSuccess = true;
+        $bookingSummary = [
+            'name'     => $name,
+            'guests'   => $guests,
+            'checkin'  => $dateformt1,
+            'checkout' => $dateformt2,
+            'email'    => $email
+        ];
     }
 }
 ?>
@@ -451,7 +471,7 @@ if (isset($_POST['submit'])) {
                         </div>
 
                         <!-- Reservation Form -->
-                        <form action="#" method="POST" autocomplete="on" class="needs-validation" novalidate enctype="multipart/form-data" id="bookingForm">
+                        <form action="#" method="POST" autocomplete="on" class="needs-validation <?php echo $bookingSuccess ? 'hidden' : ''; ?>" novalidate enctype="multipart/form-data" id="bookingForm">
                             
                             <!-- Hidden inputs for legacy DB schema compatibility -->
                             <input type="hidden" name="aadhrno" id="aadhrno" value="ID Document Attached">
@@ -612,12 +632,50 @@ if (isset($_POST['submit'])) {
                             </div>
 
                             <!-- Submit Button -->
-                            <button type="submit" name="submit" class="w-full py-3.5 sm:py-4 rounded-xl bg-[#194643] hover:bg-[#123533] text-white font-bold text-sm sm:text-[15px] shadow-[0_8px_22px_rgba(25,70,67,0.3)] hover:shadow-[0_12px_28px_rgba(25,70,67,0.45)] hover:-translate-y-0.5 transition-all duration-200 cursor-pointer border-0 flex items-center justify-center gap-2.5">
-                                <span>Confirm Booking Request</span>
-                                <i class="fa-solid fa-arrow-right text-xs"></i>
+                            <button type="submit" name="submit" id="confirmBookingBtn" class="w-full py-3.5 sm:py-4 rounded-xl bg-[#194643] hover:bg-[#123533] text-white font-bold text-sm sm:text-[15px] shadow-[0_8px_22px_rgba(25,70,67,0.3)] hover:shadow-[0_12px_28px_rgba(25,70,67,0.45)] hover:-translate-y-0.5 transition-all duration-200 cursor-pointer border-0 flex items-center justify-center gap-2.5 disabled:opacity-75 disabled:cursor-not-allowed">
+                                <span id="confirmBtnText">Confirm Booking Request</span>
+                                <i id="confirmBtnIcon" class="fa-solid fa-arrow-right text-xs"></i>
                             </button>
 
                         </form>
+
+                        <!-- In-UI Booking Success Card (Replaces Browser Alert) -->
+                        <div id="bookingSuccessCard" class="<?php echo $bookingSuccess ? '' : 'hidden'; ?> py-6 text-center">
+                            <div class="w-16 h-16 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-600 flex items-center justify-center text-3xl mx-auto mb-4 shadow-xs">
+                                <i class="fa-solid fa-circle-check"></i>
+                            </div>
+                            <h3 class="font-brand-serif text-2xl sm:text-3xl font-bold text-[#112A24] mb-2">
+                                Booking Request Sent!
+                            </h3>
+                            <p class="text-xs sm:text-sm text-[#556370] max-w-md mx-auto leading-relaxed mb-6">
+                                Thank you, <strong id="successGuestName" class="text-[#112A24]"><?php echo htmlspecialchars($bookingSummary['name'] ?? 'Guest'); ?></strong>. Your booking request has been placed successfully and sent to our team. We will contact you shortly!
+                            </p>
+
+                            <div class="bg-[#FAF7F2] border border-[#ECE5D8] rounded-2xl p-4 sm:p-5 text-left max-w-md mx-auto mb-6 space-y-2.5 text-xs sm:text-sm">
+                                <div class="flex justify-between gap-3">
+                                    <span class="text-[#697887] font-medium">Check-In</span>
+                                    <span id="successCheckIn" class="font-bold text-[#14233C]"><?php echo htmlspecialchars($bookingSummary['checkin'] ?? ''); ?></span>
+                                </div>
+                                <div class="flex justify-between gap-3">
+                                    <span class="text-[#697887] font-medium">Check-Out</span>
+                                    <span id="successCheckOut" class="font-bold text-[#14233C]"><?php echo htmlspecialchars($bookingSummary['checkout'] ?? ''); ?></span>
+                                </div>
+                                <div class="flex justify-between gap-3">
+                                    <span class="text-[#697887] font-medium">Guests</span>
+                                    <span id="successGuests" class="font-bold text-[#14233C]"><?php echo htmlspecialchars($bookingSummary['guests'] ?? ''); ?></span>
+                                </div>
+                            </div>
+
+                            <div class="flex flex-col sm:flex-row items-center justify-center gap-3">
+                                <a href="./" class="gold-btn w-full sm:w-auto px-6 py-3 rounded-xl font-semibold text-sm no-underline inline-flex items-center justify-center gap-2">
+                                    <i class="fa-solid fa-house"></i>
+                                    <span>Back to Home</span>
+                                </a>
+                                <button type="button" id="newBookingBtn" class="w-full sm:w-auto px-6 py-3 rounded-xl border-2 border-[#DE9E36] bg-transparent hover:bg-[#FAF3E7] text-[#1A2839] font-semibold text-sm cursor-pointer transition-colors">
+                                    Make Another Request
+                                </button>
+                            </div>
+                        </div>
                     </div>
                 </div>
 
@@ -868,7 +926,66 @@ if (isset($_POST['submit'])) {
                     if (!isValid) {
                         event.preventDefault();
                         event.stopPropagation();
+                        return;
                     }
+
+                    // Submit asynchronously with loading spinner and show in-UI success card
+                    event.preventDefault();
+                    const confirmBtn = document.getElementById('confirmBookingBtn');
+                    const confirmBtnText = document.getElementById('confirmBtnText');
+                    const confirmBtnIcon = document.getElementById('confirmBtnIcon');
+
+                    if (confirmBtn) confirmBtn.disabled = true;
+                    if (confirmBtnText) confirmBtnText.textContent = 'Sending Booking Request...';
+                    if (confirmBtnIcon) confirmBtnIcon.className = 'fa-solid fa-spinner fa-spin text-xs';
+
+                    const formData = new FormData(form);
+                    formData.append('submit', '1');
+                    formData.append('ajax', '1');
+
+                    fetch('BookingPage.php', {
+                        method: 'POST',
+                        body: formData
+                    })
+                    .then(res => res.json())
+                    .then(data => {
+                        if (data && data.status === 'success') {
+                            document.getElementById('successGuestName').textContent = data.name || 'Guest';
+                            document.getElementById('successCheckIn').textContent = data.checkin || '';
+                            document.getElementById('successCheckOut').textContent = data.checkout || '';
+                            document.getElementById('successGuests').textContent = data.guests || '';
+
+                            form.classList.add('hidden');
+                            document.getElementById('bookingSuccessCard').classList.remove('hidden');
+                            document.getElementById('bookingSuccessCard').scrollIntoView({ behavior: 'smooth', block: 'center' });
+                        } else {
+                            if (confirmBtn) confirmBtn.disabled = false;
+                            if (confirmBtnText) confirmBtnText.textContent = 'Confirm Booking Request';
+                            if (confirmBtnIcon) confirmBtnIcon.className = 'fa-solid fa-arrow-right text-xs';
+                        }
+                    })
+                    .catch(() => {
+                        if (confirmBtn) confirmBtn.disabled = false;
+                        if (confirmBtnText) confirmBtnText.textContent = 'Confirm Booking Request';
+                        if (confirmBtnIcon) confirmBtnIcon.className = 'fa-solid fa-arrow-right text-xs';
+                    });
+                });
+            }
+
+            const newBookingBtn = document.getElementById('newBookingBtn');
+            if (newBookingBtn && form) {
+                newBookingBtn.addEventListener('click', function() {
+                    form.reset();
+                    clearSelectedFile();
+                    const confirmBtn = document.getElementById('confirmBookingBtn');
+                    const confirmBtnText = document.getElementById('confirmBtnText');
+                    const confirmBtnIcon = document.getElementById('confirmBtnIcon');
+                    if (confirmBtn) confirmBtn.disabled = false;
+                    if (confirmBtnText) confirmBtnText.textContent = 'Confirm Booking Request';
+                    if (confirmBtnIcon) confirmBtnIcon.className = 'fa-solid fa-arrow-right text-xs';
+
+                    document.getElementById('bookingSuccessCard').classList.add('hidden');
+                    form.classList.remove('hidden');
                 });
             }
         });
