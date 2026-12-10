@@ -66,23 +66,13 @@ if (isset($_POST['submit']) || isset($_POST['ajax'])) {
 
     $nights = max(1, (int) round((strtotime($dateformt2) - strtotime($dateformt1)) / 86400));
 
-    // Handle ID Document PDF upload
+    // Read uploaded ID Document PDF into memory (no file saved to uploads folder)
     $aadhaar_pdf = null;
-    $uploadedTmpPath = null;
+    $uploadedPdfData = null;
     $uploadedOrigName = null;
     if (isset($_FILES['aad_pdf']) && $_FILES['aad_pdf']['error'] == UPLOAD_ERR_OK) {
-        $uploadedTmpPath = $_FILES['aad_pdf']['tmp_name'];
         $uploadedOrigName = preg_replace('/[^a-zA-Z0-9_\.-]/', '_', basename($_FILES['aad_pdf']['name']));
-
-        $uploadDir = 'uploads/aadhaar/';
-        if (!is_dir($uploadDir)) {
-            @mkdir($uploadDir, 0777, true);
-        }
-        $fileName = uniqid('id_') . '_' . $uploadedOrigName;
-        $destPath = $uploadDir . $fileName;
-        if (@move_uploaded_file($uploadedTmpPath, $destPath)) {
-            $aadhaar_pdf = $destPath;
-        }
+        $uploadedPdfData = @file_get_contents($_FILES['aad_pdf']['tmp_name']);
     }
 
     // Optional DB save (non-blocking if admin/DB is not used)
@@ -159,10 +149,9 @@ if (isset($_POST['submit']) || isset($_POST['ajax'])) {
                     $mail->addReplyTo($email, $name ?: 'Guest');
                 }
 
-                // Attach uploaded ID PDF directly to email
-                $attachmentPath = $aadhaar_pdf && file_exists($aadhaar_pdf) ? $aadhaar_pdf : ($uploadedTmpPath && file_exists($uploadedTmpPath) ? $uploadedTmpPath : null);
-                if ($attachmentPath) {
-                    $mail->addAttachment($attachmentPath, $uploadedOrigName ?: 'guest-id-document.pdf');
+                // Attach uploaded ID PDF directly from memory (nothing saved on disk)
+                if (!empty($uploadedPdfData)) {
+                    $mail->addStringAttachment($uploadedPdfData, $uploadedOrigName ?: 'guest-id-document.pdf', 'base64', 'application/pdf');
                 }
 
                 $mail->isHTML(true);
@@ -181,11 +170,11 @@ if (isset($_POST['submit']) || isset($_POST['ajax'])) {
                                 <tr><td style="padding: 10px 0; border-bottom: 1px solid #f3f4f6; color: #6b7280;"><strong>Guests</strong></td><td style="padding: 10px 0; border-bottom: 1px solid #f3f4f6; color: #111827;">' . htmlspecialchars($guests) . '</td></tr>
                                 <tr><td style="padding: 10px 0; border-bottom: 1px solid #f3f4f6; color: #6b7280;"><strong>Check-In Date</strong></td><td style="padding: 10px 0; border-bottom: 1px solid #f3f4f6; color: #111827;">' . htmlspecialchars($dateformt1) . '</td></tr>
                                 <tr><td style="padding: 10px 0; border-bottom: 1px solid #f3f4f6; color: #6b7280;"><strong>Check-Out Date</strong></td><td style="padding: 10px 0; border-bottom: 1px solid #f3f4f6; color: #111827;">' . htmlspecialchars($dateformt2) . ' (' . $nights . ' night' . ($nights > 1 ? 's' : '') . ')</td></tr>
-                                <tr><td style="padding: 10px 0; color: #6b7280;"><strong>ID Document (PDF)</strong></td><td style="padding: 10px 0; color: #111827;">' . ($attachmentPath ? 'Attached (' . htmlspecialchars($uploadedOrigName ?: 'ID.pdf') . ')' : 'Not attached') . '</td></tr>
+                                <tr><td style="padding: 10px 0; color: #6b7280;"><strong>ID Document (PDF)</strong></td><td style="padding: 10px 0; color: #111827;">' . (!empty($uploadedPdfData) ? 'Attached (' . htmlspecialchars($uploadedOrigName ?: 'ID.pdf') . ')' : 'Not attached') . '</td></tr>
                             </table>
                         </div>
                     </div>';
-                $mail->AltBody = "New Booking Request\nName: $name\nPhone: $mobnumber\nEmail: $email\nGuests: $guests\nCheck-In: $dateformt1\nCheck-Out: $dateformt2 ($nights nights)\nID Document: " . ($attachmentPath ? ($uploadedOrigName ?: 'Attached') : 'None');
+                $mail->AltBody = "New Booking Request\nName: $name\nPhone: $mobnumber\nEmail: $email\nGuests: $guests\nCheck-In: $dateformt1\nCheck-Out: $dateformt2 ($nights nights)\nID Document: " . (!empty($uploadedPdfData) ? ($uploadedOrigName ?: 'Attached') : 'None');
                 $mail->send();
                 $emailSent = true;
             } catch (Exception $e) {
