@@ -115,14 +115,14 @@ if (isset($_POST['submit'])) {
                 $mail->isSMTP();
                 $mail->Host       = 'smtp.gmail.com';
                 $mail->SMTPAuth   = true;
-                $mail->Username   = 'aahaserenitystays@gmail.com';
-                $mail->Password   = 'nzeq qlsh idtk nyyg';
+                $mail->Username   = 'chrisgafney928@gmail.com';
+                $mail->Password   = 'suhf xldr jpkf yhlp';
                 $mail->SMTPSecure = 'tls';
                 $mail->Port       = 587;
                 $mail->CharSet    = 'UTF-8';
 
-                $mail->setFrom('aahaserenitystays@gmail.com', 'Auro Moon Residency');
-                $mail->addAddress('aahaserenitystays@gmail.com', 'Auro Moon Residency');
+                $mail->setFrom('chrisgafney928@gmail.com', 'Auro Moon Residency');
+                $mail->addAddress('chrisgafney928@gmail.com', 'Auro Moon Residency');
                 if (!empty($email)) {
                     $mail->addReplyTo($email, $name ?: 'Guest');
                 }
