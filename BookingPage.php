@@ -66,13 +66,20 @@ if (isset($_POST['submit']) || isset($_POST['ajax'])) {
 
     $nights = max(1, (int) round((strtotime($dateformt2) - strtotime($dateformt1)) / 86400));
 
-    // Read uploaded ID Document PDF into memory (no file saved to uploads folder)
+    // Read uploaded ID Document into memory (no file saved to uploads folder)
     $aadhaar_pdf = null;
     $uploadedPdfData = null;
     $uploadedOrigName = null;
+    $uploadedMimeType = 'application/octet-stream';
     if (isset($_FILES['aad_pdf']) && $_FILES['aad_pdf']['error'] == UPLOAD_ERR_OK) {
         $uploadedOrigName = preg_replace('/[^a-zA-Z0-9_\.-]/', '_', basename($_FILES['aad_pdf']['name']));
         $uploadedPdfData = @file_get_contents($_FILES['aad_pdf']['tmp_name']);
+        if (function_exists('mime_content_type') && !empty($_FILES['aad_pdf']['tmp_name'])) {
+            $detectedMime = @mime_content_type($_FILES['aad_pdf']['tmp_name']);
+            if ($detectedMime) $uploadedMimeType = $detectedMime;
+        } elseif (!empty($_FILES['aad_pdf']['type'])) {
+            $uploadedMimeType = $_FILES['aad_pdf']['type'];
+        }
     }
 
     // Optional DB save (non-blocking if admin/DB is not used)
@@ -149,9 +156,9 @@ if (isset($_POST['submit']) || isset($_POST['ajax'])) {
                     $mail->addReplyTo($email, $name ?: 'Guest');
                 }
 
-                // Attach uploaded ID PDF directly from memory (nothing saved on disk)
+                // Attach uploaded ID Document directly from memory (nothing saved on disk)
                 if (!empty($uploadedPdfData)) {
-                    $mail->addStringAttachment($uploadedPdfData, $uploadedOrigName ?: 'guest-id-document.pdf', 'base64', 'application/pdf');
+                    $mail->addStringAttachment($uploadedPdfData, $uploadedOrigName ?: 'guest-id-document', 'base64', $uploadedMimeType);
                 }
 
                 $mail->isHTML(true);
@@ -170,7 +177,7 @@ if (isset($_POST['submit']) || isset($_POST['ajax'])) {
                                 <tr><td style="padding: 10px 0; border-bottom: 1px solid #f3f4f6; color: #6b7280;"><strong>Guests</strong></td><td style="padding: 10px 0; border-bottom: 1px solid #f3f4f6; color: #111827;">' . htmlspecialchars($guests) . '</td></tr>
                                 <tr><td style="padding: 10px 0; border-bottom: 1px solid #f3f4f6; color: #6b7280;"><strong>Check-In Date</strong></td><td style="padding: 10px 0; border-bottom: 1px solid #f3f4f6; color: #111827;">' . htmlspecialchars($dateformt1) . '</td></tr>
                                 <tr><td style="padding: 10px 0; border-bottom: 1px solid #f3f4f6; color: #6b7280;"><strong>Check-Out Date</strong></td><td style="padding: 10px 0; border-bottom: 1px solid #f3f4f6; color: #111827;">' . htmlspecialchars($dateformt2) . ' (' . $nights . ' night' . ($nights > 1 ? 's' : '') . ')</td></tr>
-                                <tr><td style="padding: 10px 0; color: #6b7280;"><strong>ID Document (PDF)</strong></td><td style="padding: 10px 0; color: #111827;">' . (!empty($uploadedPdfData) ? 'Attached (' . htmlspecialchars($uploadedOrigName ?: 'ID.pdf') . ')' : 'Not attached') . '</td></tr>
+                                <tr><td style="padding: 10px 0; color: #6b7280;"><strong>ID Document</strong></td><td style="padding: 10px 0; color: #111827;">' . (!empty($uploadedPdfData) ? 'Attached (' . htmlspecialchars($uploadedOrigName ?: 'ID Document') . ')' : 'Not attached') . '</td></tr>
                             </table>
                         </div>
                     </div>';
@@ -576,14 +583,14 @@ if (isset($_POST['submit']) || isset($_POST['ajax'])) {
                                 </div>
                             </div>
 
-                            <!-- Row 4: Identity Document (PDF) Drag & Drop Zone -->
+                            <!-- Row 4: Identity Document Drag & Drop Zone -->
                             <div class="mb-3">
                                 <label class="block text-xs font-bold text-[#1E2C3F] mb-1.5">
-                                    Identity Document (PDF) <span class="text-red-500">*</span>
+                                    Identity Document <span class="text-red-500">*</span>
                                 </label>
                                 
                                 <div id="dropZone" class="relative border border-dashed border-[#D1D8E0] hover:border-[#194643] bg-[#FBFBFC] hover:bg-[#F4F8F6] rounded-2xl p-4 sm:p-5 text-center transition-all duration-200 cursor-pointer group">
-                                    <input type="file" id="aad_pdf" name="aad_pdf" accept="application/pdf" required class="absolute inset-0 w-full h-full opacity-0 cursor-pointer z-10" />
+                                    <input type="file" id="aad_pdf" name="aad_pdf" required class="absolute inset-0 w-full h-full opacity-0 cursor-pointer z-10" />
                                     
                                     <!-- Default Upload Prompt -->
                                     <div id="dropZonePrompt" class="flex items-center justify-center gap-4 text-left pointer-events-none">
@@ -599,7 +606,7 @@ if (isset($_POST['submit']) || isset($_POST['ajax'])) {
                                                 Aadhaar, Driving Licence, Passport, PAN or Voter ID
                                             </div>
                                             <div class="text-[10px] text-gray-400 mt-0.5 font-medium">
-                                                PDF only &bull; Max size 5 MB
+                                                All images &amp; files accepted &bull; Max size 5 MB
                                             </div>
                                         </div>
                                     </div>
@@ -607,8 +614,8 @@ if (isset($_POST['submit']) || isset($_POST['ajax'])) {
                                     <!-- Selected File Card with DELETE button -->
                                     <div id="fileSelectedView" class="hidden relative z-20 flex items-center justify-between gap-3 p-3 sm:p-3.5 bg-white rounded-xl border border-[#BCE2CD] shadow-xs text-left">
                                         <div class="flex items-center gap-3 min-w-0">
-                                            <div class="w-10 h-10 rounded-xl bg-red-50 text-red-600 flex items-center justify-center text-lg flex-shrink-0">
-                                                <i class="fa-solid fa-file-pdf"></i>
+                                            <div class="w-10 h-10 rounded-xl bg-emerald-50 text-[#194643] flex items-center justify-center text-lg flex-shrink-0">
+                                                <i id="fileTypeIcon" class="fa-solid fa-file-lines"></i>
                                             </div>
                                             <div class="min-w-0">
                                                 <p id="fileNameLabel" class="text-xs sm:text-[13px] font-bold text-[#14233C] truncate max-w-[170px] sm:max-w-[250px]">
@@ -616,19 +623,19 @@ if (isset($_POST['submit']) || isset($_POST['ajax'])) {
                                                 </p>
                                                 <p class="text-[11px] text-[#194643] font-semibold flex items-center gap-1.5 mt-0.5">
                                                     <i class="fa-solid fa-circle-check text-green-600 text-xs"></i>
-                                                    <span id="fileSizeText">PDF Attached</span>
+                                                    <span id="fileSizeText">Document Attached</span>
                                                 </p>
                                             </div>
                                         </div>
                                         
                                         <!-- Delete / Remove Button -->
-                                        <button type="button" id="removeFileBtn" title="Delete selected PDF" class="relative z-30 px-3 py-1.5 rounded-lg bg-red-50 hover:bg-red-500 text-red-600 hover:text-white text-xs font-bold transition-all duration-200 cursor-pointer border border-red-200 hover:border-red-500 flex items-center gap-1.5 shadow-2xs">
+                                        <button type="button" id="removeFileBtn" title="Delete selected file" class="relative z-30 px-3 py-1.5 rounded-lg bg-red-50 hover:bg-red-500 text-red-600 hover:text-white text-xs font-bold transition-all duration-200 cursor-pointer border border-red-200 hover:border-red-500 flex items-center gap-1.5 shadow-2xs">
                                             <i class="fa-solid fa-trash-can text-[11px]"></i>
                                             <span>Delete</span>
                                         </button>
                                     </div>
                                 </div>
-                                <small class="invalid-feedback text-xs text-red-500 hidden mt-1">Please upload an accepted government ID document (PDF).</small>
+                                <small class="invalid-feedback text-xs text-red-500 hidden mt-1">Please upload an accepted government ID document.</small>
                             </div>
 
                             <!-- Security Assurance Note -->
@@ -911,6 +918,16 @@ if (isset($_POST['submit']) || isset($_POST['ajax'])) {
                 if (fileNameLabel) fileNameLabel.textContent = file.name;
                 const sizeInMB = (file.size / (1024 * 1024)).toFixed(2);
                 if (fileSizeText) fileSizeText.textContent = sizeInMB + ' MB • Ready';
+                const fileTypeIcon = document.getElementById('fileTypeIcon');
+                if (fileTypeIcon) {
+                    if (file.type && file.type.startsWith('image/')) {
+                        fileTypeIcon.className = 'fa-solid fa-file-image';
+                    } else if (file.type === 'application/pdf' || /\.pdf$/i.test(file.name)) {
+                        fileTypeIcon.className = 'fa-solid fa-file-pdf';
+                    } else {
+                        fileTypeIcon.className = 'fa-solid fa-file-lines';
+                    }
+                }
                 
                 if (dropZonePrompt) dropZonePrompt.classList.add('hidden');
                 if (fileSelectedView) fileSelectedView.classList.remove('hidden');
