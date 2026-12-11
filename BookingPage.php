@@ -763,16 +763,115 @@ if (isset($_POST['submit']) || isset($_POST['ajax'])) {
                 return [valreturn, returnclass];
             }
 
+            function parseStrictISODate(str) {
+                var trimmed = $.trim(str || '');
+                var match = /^(\d{4})-(\d{2})-(\d{2})$/.exec(trimmed);
+                if (!match) return null;
+                var y = parseInt(match[1], 10);
+                var m = parseInt(match[2], 10);
+                var d = parseInt(match[3], 10);
+                var dt = new Date(y, m - 1, d);
+                if (dt.getFullYear() !== y || dt.getMonth() !== m - 1 || dt.getDate() !== d) {
+                    return null;
+                }
+                dt.setHours(0, 0, 0, 0);
+                return dt;
+            }
+
+            function setDateFieldError(inputEl, message) {
+                if (!inputEl) return;
+                var errEl = $(inputEl).closest('div').next('.invalid-feedback');
+                if (message) {
+                    inputEl.classList.add('border-red-500');
+                    inputEl.setCustomValidity(message);
+                    if (errEl.length) {
+                        errEl.text(message).removeClass('hidden');
+                    }
+                } else {
+                    inputEl.classList.remove('border-red-500');
+                    inputEl.setCustomValidity('');
+                    if (errEl.length) {
+                        errEl.addClass('hidden');
+                    }
+                }
+            }
+
+            function validateCheckInField(showEmptyError) {
+                var checkinEl = document.getElementById('check-in');
+                if (!checkinEl) return true;
+                var val = checkinEl.value.trim();
+                if (!val) {
+                    setDateFieldError(checkinEl, showEmptyError ? 'Please select a Check-In date.' : '');
+                    return !showEmptyError;
+                }
+                var parsed = parseStrictISODate(val);
+                if (!parsed) {
+                    setDateFieldError(checkinEl, 'Please enter a valid Check-In date (YYYY-MM-DD).');
+                    return false;
+                }
+                var today = new Date();
+                today.setHours(0, 0, 0, 0);
+                if (parsed < today) {
+                    setDateFieldError(checkinEl, 'Check-In date cannot be in the past.');
+                    return false;
+                }
+                if (disabledDates.indexOf(val) !== -1) {
+                    setDateFieldError(checkinEl, 'Selected Check-In date is unavailable.');
+                    return false;
+                }
+                setDateFieldError(checkinEl, '');
+                var nextDay = new Date(parsed.getTime());
+                nextDay.setDate(nextDay.getDate() + 1);
+                $('.checkOutDate').datepicker('option', 'minDate', nextDay);
+                return true;
+            }
+
+            function validateCheckOutField(showEmptyError) {
+                var checkinEl = document.getElementById('check-in');
+                var checkoutEl = document.getElementById('check-out');
+                if (!checkoutEl) return true;
+                var val = checkoutEl.value.trim();
+                if (!val) {
+                    setDateFieldError(checkoutEl, showEmptyError ? 'Please select a Check-Out date.' : '');
+                    return !showEmptyError;
+                }
+                var parsedOut = parseStrictISODate(val);
+                if (!parsedOut) {
+                    setDateFieldError(checkoutEl, 'Please enter a valid Check-Out date (YYYY-MM-DD).');
+                    return false;
+                }
+                var today = new Date();
+                today.setHours(0, 0, 0, 0);
+                var tomorrow = new Date(today.getTime());
+                tomorrow.setDate(tomorrow.getDate() + 1);
+
+                var parsedIn = checkinEl ? parseStrictISODate(checkinEl.value) : null;
+                if (parsedIn) {
+                    if (parsedOut <= parsedIn) {
+                        setDateFieldError(checkoutEl, 'Check-Out date must be after Check-In date.');
+                        return false;
+                    }
+                } else if (parsedOut < tomorrow) {
+                    setDateFieldError(checkoutEl, 'Check-Out date must be after today.');
+                    return false;
+                }
+                if (disabledDates.indexOf(val) !== -1) {
+                    setDateFieldError(checkoutEl, 'Selected Check-Out date is unavailable.');
+                    return false;
+                }
+                setDateFieldError(checkoutEl, '');
+                return true;
+            }
+
             $('.checkInDate').datepicker({
                 dateFormat: 'yy-mm-dd',
                 minDate: 0,
                 autoclose: true,
                 beforeShowDay: checkAvailability,
-                onSelect: function(dateText) {
-                    var minDate = $(this).datepicker('getDate');
-                    if (minDate) {
-                        minDate.setDate(minDate.getDate() + 1);
-                        $('.checkOutDate').datepicker('option', 'minDate', minDate);
+                onSelect: function() {
+                    validateCheckInField(true);
+                    if (document.getElementById('check-out').value.trim()) {
+                        validateCheckOutField(false);
                     }
                 }
             });
@@ -781,7 +880,21 @@ if (isset($_POST['submit']) || isset($_POST['ajax'])) {
                 dateFormat: 'yy-mm-dd',
                 minDate: 1,
                 autoclose: true,
-                beforeShowDay: checkAvailability
+                beforeShowDay: checkAvailability,
+                onSelect: function() {
+                    validateCheckOutField(true);
+                }
+            });
+
+            $('#check-in').on('blur change', function() {
+                validateCheckInField(false);
+                if (document.getElementById('check-out').value.trim()) {
+                    validateCheckOutField(false);
+                }
+            });
+
+            $('#check-out').on('blur change', function() {
+                validateCheckOutField(false);
             });
 
             // Drag and Drop & File Upload handling
@@ -901,24 +1014,11 @@ if (isset($_POST['submit']) || isset($_POST['ajax'])) {
                     }
 
                     // Dates validation
-                    const checkin = document.getElementById('check-in');
-                    const checkout = document.getElementById('check-out');
-                    if (!checkin.value.trim()) {
-                        checkin.classList.add('border-red-500');
-                        $(checkin).closest('div').next('.invalid-feedback').removeClass('hidden');
+                    if (!validateCheckInField(true)) {
                         isValid = false;
-                    } else {
-                        checkin.classList.remove('border-red-500');
-                        $(checkin).closest('div').next('.invalid-feedback').addClass('hidden');
                     }
-
-                    if (!checkout.value.trim()) {
-                        checkout.classList.add('border-red-500');
-                        $(checkout).closest('div').next('.invalid-feedback').removeClass('hidden');
+                    if (!validateCheckOutField(true)) {
                         isValid = false;
-                    } else {
-                        checkout.classList.remove('border-red-500');
-                        $(checkout).closest('div').next('.invalid-feedback').addClass('hidden');
                     }
 
                     // PDF validation
