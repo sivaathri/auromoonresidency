@@ -193,12 +193,6 @@ $isCalendar = ($currentPage === 'Calendar.php');
                         <span class="w-2 h-2 rounded-full bg-[#E5A93C]"></span>
                     <?php endif; ?>
                 </a>
-                <a href="./Calendar.php" class="flex items-center justify-between text-base font-medium text-gray-800 hover:text-[#C98B22] no-underline">
-                    <span>Calendar</span>
-                    <?php if ($isCalendar): ?>
-                        <span class="w-2 h-2 rounded-full bg-[#E5A93C]"></span>
-                    <?php endif; ?>
-                </a>
                 <a href="./contact-us.php" class="flex items-center justify-between text-base font-medium text-gray-800 hover:text-[#C98B22] no-underline">
                     <span>Contact</span>
                     <?php if ($isContact): ?>
