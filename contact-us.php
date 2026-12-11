@@ -244,32 +244,57 @@
                             
                             <!-- Row 1: Name and Email -->
                             <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
-                                <div class="relative">
-                                    <i class="fa-regular fa-user absolute left-3.5 top-1/2 -translate-y-1/2 text-gray-400 text-xs pointer-events-none"></i>
-                                    <input type="text" name="userName" required placeholder="Your Name *" class="w-full pl-9 pr-3.5 py-3 bg-[#FAF8F5] border border-stone-200/90 rounded-xl text-xs sm:text-sm text-[#142132] placeholder-gray-400 outline-none focus:bg-white focus:border-[#D49B35] focus:ring-2 focus:ring-[#D49B35]/20 transition-all duration-200" />
+                                <div>
+                                    <label for="contactName" class="block text-xs font-bold text-[#142132] mb-1.5">
+                                        Your Name <span class="text-red-500">*</span>
+                                    </label>
+                                    <div class="relative">
+                                        <i class="fa-regular fa-user absolute left-3.5 top-1/2 -translate-y-1/2 text-gray-400 text-xs pointer-events-none"></i>
+                                        <input type="text" id="contactName" name="userName" required placeholder="Enter your full name" class="w-full pl-9 pr-3.5 py-3 bg-[#FAF8F5] border border-stone-200/90 rounded-xl text-xs sm:text-sm text-[#142132] placeholder-gray-400 outline-none focus:bg-white focus:border-[#D49B35] focus:ring-2 focus:ring-[#D49B35]/20 transition-all duration-200" />
+                                    </div>
                                 </div>
-                                <div class="relative">
-                                    <i class="fa-regular fa-envelope absolute left-3.5 top-1/2 -translate-y-1/2 text-gray-400 text-xs pointer-events-none"></i>
-                                    <input type="email" name="userEmail" required placeholder="Your Email *" class="w-full pl-9 pr-3.5 py-3 bg-[#FAF8F5] border border-stone-200/90 rounded-xl text-xs sm:text-sm text-[#142132] placeholder-gray-400 outline-none focus:bg-white focus:border-[#D49B35] focus:ring-2 focus:ring-[#D49B35]/20 transition-all duration-200" />
+                                <div>
+                                    <label for="contactEmail" class="block text-xs font-bold text-[#142132] mb-1.5">
+                                        Your Email <span class="text-red-500">*</span>
+                                    </label>
+                                    <div class="relative">
+                                        <i class="fa-regular fa-envelope absolute left-3.5 top-1/2 -translate-y-1/2 text-gray-400 text-xs pointer-events-none"></i>
+                                        <input type="email" id="contactEmail" name="userEmail" required placeholder="Enter your email address" class="w-full pl-9 pr-3.5 py-3 bg-[#FAF8F5] border border-stone-200/90 rounded-xl text-xs sm:text-sm text-[#142132] placeholder-gray-400 outline-none focus:bg-white focus:border-[#D49B35] focus:ring-2 focus:ring-[#D49B35]/20 transition-all duration-200" />
+                                    </div>
                                 </div>
                             </div>
 
                             <!-- Row 2: Phone and Stay Dates -->
                             <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
-                                <div class="relative">
-                                    <i class="fa-solid fa-phone absolute left-3.5 top-1/2 -translate-y-1/2 text-gray-400 text-xs pointer-events-none"></i>
-                                    <input type="tel" name="userPhnumber" placeholder="Phone Number" class="w-full pl-9 pr-3.5 py-3 bg-[#FAF8F5] border border-stone-200/90 rounded-xl text-xs sm:text-sm text-[#142132] placeholder-gray-400 outline-none focus:bg-white focus:border-[#D49B35] focus:ring-2 focus:ring-[#D49B35]/20 transition-all duration-200" />
+                                <div>
+                                    <label for="contactPhone" class="block text-xs font-bold text-[#142132] mb-1.5">
+                                        Phone Number
+                                    </label>
+                                    <div class="relative">
+                                        <i class="fa-solid fa-phone absolute left-3.5 top-1/2 -translate-y-1/2 text-gray-400 text-xs pointer-events-none"></i>
+                                        <input type="tel" id="contactPhone" name="userPhnumber" placeholder="Enter your phone number" class="w-full pl-9 pr-3.5 py-3 bg-[#FAF8F5] border border-stone-200/90 rounded-xl text-xs sm:text-sm text-[#142132] placeholder-gray-400 outline-none focus:bg-white focus:border-[#D49B35] focus:ring-2 focus:ring-[#D49B35]/20 transition-all duration-200" />
+                                    </div>
                                 </div>
-                                <div class="relative">
-                                    <i class="fa-regular fa-calendar absolute left-3.5 top-1/2 -translate-y-1/2 text-gray-400 text-xs pointer-events-none"></i>
-                                    <input type="text" name="stayDates" placeholder="Stay Dates (Optional)" class="w-full pl-9 pr-3.5 py-3 bg-[#FAF8F5] border border-stone-200/90 rounded-xl text-xs sm:text-sm text-[#142132] placeholder-gray-400 outline-none focus:bg-white focus:border-[#D49B35] focus:ring-2 focus:ring-[#D49B35]/20 transition-all duration-200" />
+                                <div>
+                                    <label for="contactStayDates" class="block text-xs font-bold text-[#142132] mb-1.5">
+                                        Stay Dates <span class="text-gray-400 font-normal">(Optional)</span>
+                                    </label>
+                                    <div class="relative">
+                                        <i class="fa-regular fa-calendar absolute left-3.5 top-1/2 -translate-y-1/2 text-gray-400 text-xs pointer-events-none"></i>
+                                        <input type="text" id="contactStayDates" name="stayDates" placeholder="e.g., 15 Dec - 18 Dec" class="w-full pl-9 pr-3.5 py-3 bg-[#FAF8F5] border border-stone-200/90 rounded-xl text-xs sm:text-sm text-[#142132] placeholder-gray-400 outline-none focus:bg-white focus:border-[#D49B35] focus:ring-2 focus:ring-[#D49B35]/20 transition-all duration-200" />
+                                    </div>
                                 </div>
                             </div>
 
                             <!-- Row 3: Message Textarea -->
-                            <div class="relative">
-                                <i class="fa-regular fa-comment-dots absolute left-3.5 top-3.5 text-gray-400 text-xs pointer-events-none"></i>
-                                <textarea name="userMsg" rows="4" required placeholder="Let us know how we can help you..." class="w-full pl-9 pr-3.5 py-3 bg-[#FAF8F5] border border-stone-200/90 rounded-xl text-xs sm:text-sm text-[#142132] placeholder-gray-400 outline-none focus:bg-white focus:border-[#D49B35] focus:ring-2 focus:ring-[#D49B35]/20 transition-all duration-200 resize-none"></textarea>
+                            <div>
+                                <label for="contactMsg" class="block text-xs font-bold text-[#142132] mb-1.5">
+                                    Message <span class="text-red-500">*</span>
+                                </label>
+                                <div class="relative">
+                                    <i class="fa-regular fa-comment-dots absolute left-3.5 top-3.5 text-gray-400 text-xs pointer-events-none"></i>
+                                    <textarea id="contactMsg" name="userMsg" rows="4" required placeholder="Let us know how we can help you..." class="w-full pl-9 pr-3.5 py-3 bg-[#FAF8F5] border border-stone-200/90 rounded-xl text-xs sm:text-sm text-[#142132] placeholder-gray-400 outline-none focus:bg-white focus:border-[#D49B35] focus:ring-2 focus:ring-[#D49B35]/20 transition-all duration-200 resize-none"></textarea>
+                                </div>
                             </div>
 
                             <!-- Google reCAPTCHA Verification -->

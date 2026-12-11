@@ -1104,7 +1104,7 @@ if (!function_exists('getHighResImg')) {
                                 Spiritual landmarks, sound gardens and artisan bakeries in a peaceful community.
                             </p>
                         </div>
-                        <a href="./BookingPage.php" class="inline-flex items-center gap-1.5 px-4 sm:px-5 py-2 rounded-full bg-[#F5B438] hover:bg-[#E5A122] text-[#1E2530] text-xs font-semibold shadow-2xs hover:shadow-xs transition-all duration-200 no-underline mt-3 group/btn select-none">
+                        <a href="#auroville-places" data-guide-open="auroville" class="inline-flex items-center gap-1.5 px-4 sm:px-5 py-2 rounded-full bg-[#F5B438] hover:bg-[#E5A122] text-[#1E2530] text-xs font-semibold shadow-2xs hover:shadow-xs transition-all duration-200 no-underline mt-3 group/btn select-none">
                             <span>Explore Auroville</span>
                             <i class="fa-solid fa-arrow-right text-[11px] transition-transform duration-200 group-hover/btn:translate-x-0.5"></i>
                         </a>
@@ -1112,7 +1112,7 @@ if (!function_exists('getHighResImg')) {
                 </div>
 
                 <!-- Top Places to Visit in Auroville -->
-                <div class="mb-5">
+                <div id="auroville-places" class="mb-5">
                     <div class="flex items-center justify-between mb-3">
                         <div class="flex items-center gap-2">
                             <i class="fa-solid fa-location-dot text-[#F5B438] text-base"></i>
@@ -1120,7 +1120,7 @@ if (!function_exists('getHighResImg')) {
                                 Top Places to Visit in Auroville
                             </h4>
                         </div>
-                        <a href="./Photos.php" class="text-xs font-semibold text-[#9A6518] hover:text-[#784c0e] py-1.5 px-1 inline-flex items-center gap-1 no-underline transition-colors">
+                        <a href="#auroville-places" data-guide-open="auroville-places" class="text-xs font-semibold text-[#9A6518] hover:text-[#784c0e] py-1.5 px-1 inline-flex items-center gap-1 no-underline transition-colors">
                             <span>View All</span>
                             <i class="fa-solid fa-arrow-right text-[10px]"></i>
                         </a>
@@ -1128,7 +1128,7 @@ if (!function_exists('getHighResImg')) {
 
                     <div class="grid grid-cols-2 min-[460px]:grid-cols-3 md:grid-cols-5 lg:grid-cols-3 xl:grid-cols-5 gap-2 sm:gap-2.5">
                         <!-- Matrimandir -->
-                        <a href="./Photos.php" class="group flex flex-col rounded-xl overflow-hidden border border-gray-200/90 bg-white shadow-2xs hover:shadow-md hover:-translate-y-0.5 transition-all duration-300 no-underline">
+                        <a href="https://www.google.com/maps/search/?api=1&query=Matrimandir+Auroville" target="_blank" rel="noopener noreferrer" data-guide-place="matrimandir" class="group flex flex-col rounded-xl overflow-hidden border border-gray-200/90 bg-white shadow-2xs hover:shadow-md hover:-translate-y-0.5 transition-all duration-300 no-underline">
                             <div class="w-full aspect-[16/10] overflow-hidden bg-gray-100">
                                 <img src="<?= getHighResImg('place_matrimandir.jpg', 'https://images.unsplash.com/photo-1582510003544-4d00b7f74220?w=800&auto=format&fit=crop&q=85') ?>" alt="Matrimandir" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
                             </div>
@@ -1139,7 +1139,7 @@ if (!function_exists('getHighResImg')) {
                         </a>
 
                         <!-- Swaram Sound Garden -->
-                        <a href="./Photos.php" class="group flex flex-col rounded-xl overflow-hidden border border-gray-200/90 bg-white shadow-2xs hover:shadow-md hover:-translate-y-0.5 transition-all duration-300 no-underline">
+                        <a href="https://www.google.com/maps/search/?api=1&query=Swaram+Sound+Garden+Auroville" target="_blank" rel="noopener noreferrer" data-guide-place="swaram" class="group flex flex-col rounded-xl overflow-hidden border border-gray-200/90 bg-white shadow-2xs hover:shadow-md hover:-translate-y-0.5 transition-all duration-300 no-underline">
                             <div class="w-full aspect-[16/10] overflow-hidden bg-gray-100">
                                 <img src="<?= getHighResImg('place_swaram.jpg', 'https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=800&auto=format&fit=crop&q=85') ?>" alt="Swaram Sound Garden" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
                             </div>
@@ -1150,7 +1150,7 @@ if (!function_exists('getHighResImg')) {
                         </a>
 
                         <!-- Visitor's Centre -->
-                        <a href="./Photos.php" class="group flex flex-col rounded-xl overflow-hidden border border-gray-200/90 bg-white shadow-2xs hover:shadow-md hover:-translate-y-0.5 transition-all duration-300 no-underline">
+                        <a href="https://www.google.com/maps/search/?api=1&query=Auroville+Visitors+Centre" target="_blank" rel="noopener noreferrer" data-guide-place="visitors-centre" class="group flex flex-col rounded-xl overflow-hidden border border-gray-200/90 bg-white shadow-2xs hover:shadow-md hover:-translate-y-0.5 transition-all duration-300 no-underline">
                             <div class="w-full aspect-[16/10] overflow-hidden bg-gray-100">
                                 <img src="<?= getHighResImg('place_visitors_centre.jpg', 'https://images.unsplash.com/photo-1590412851493-2720b08e2ef8?w=800&auto=format&fit=crop&q=85') ?>" alt="Visitor's Centre" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
                             </div>
@@ -1161,7 +1161,7 @@ if (!function_exists('getHighResImg')) {
                         </a>
 
                         <!-- Bamboo Centre -->
-                        <a href="./Photos.php" class="group flex flex-col rounded-xl overflow-hidden border border-gray-200/90 bg-white shadow-2xs hover:shadow-md hover:-translate-y-0.5 transition-all duration-300 no-underline">
+                        <a href="https://www.google.com/maps/search/?api=1&query=Auroville+Bamboo+Centre" target="_blank" rel="noopener noreferrer" data-guide-place="bamboo-centre" class="group flex flex-col rounded-xl overflow-hidden border border-gray-200/90 bg-white shadow-2xs hover:shadow-md hover:-translate-y-0.5 transition-all duration-300 no-underline">
                             <div class="w-full aspect-[16/10] overflow-hidden bg-gray-100">
                                 <img src="<?= getHighResImg('place_bamboo_centre.jpg', 'https://images.unsplash.com/photo-1710330758599-c4a3328c4c67?w=800&auto=format&fit=crop&q=85') ?>" alt="Bamboo Centre" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
                             </div>
@@ -1172,7 +1172,7 @@ if (!function_exists('getHighResImg')) {
                         </a>
 
                         <!-- Serenity Beach -->
-                        <a href="./Photos.php" class="group flex flex-col rounded-xl overflow-hidden border border-gray-200/90 bg-white shadow-2xs hover:shadow-md hover:-translate-y-0.5 transition-all duration-300 no-underline">
+                        <a href="https://www.google.com/maps/search/?api=1&query=Serenity+Beach+Pondicherry" target="_blank" rel="noopener noreferrer" data-guide-place="serenity-beach" class="group flex flex-col rounded-xl overflow-hidden border border-gray-200/90 bg-white shadow-2xs hover:shadow-md hover:-translate-y-0.5 transition-all duration-300 no-underline">
                             <div class="w-full aspect-[16/10] overflow-hidden bg-gray-100">
                                 <img src="<?= getHighResImg('place_serenity_beach.jpg', 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&auto=format&fit=crop&q=85') ?>" alt="Serenity Beach" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
                             </div>
@@ -1185,7 +1185,7 @@ if (!function_exists('getHighResImg')) {
                 </div>
 
                 <!-- Recommended Cafes & Dining in Auroville -->
-                <div>
+                <div id="auroville-dining">
                     <div class="flex items-center justify-between mb-3">
                         <div class="flex items-center gap-2">
                             <i class="fa-solid fa-utensils text-[#F5B438] text-base"></i>
@@ -1193,7 +1193,7 @@ if (!function_exists('getHighResImg')) {
                                 Recommended Cafes & Dining in Auroville
                             </h4>
                         </div>
-                        <a href="./Photos.php" class="text-xs font-semibold text-[#9A6518] hover:text-[#784c0e] py-1.5 px-1 inline-flex items-center gap-1 no-underline transition-colors">
+                        <a href="#auroville-dining" data-guide-open="auroville-dining" class="text-xs font-semibold text-[#9A6518] hover:text-[#784c0e] py-1.5 px-1 inline-flex items-center gap-1 no-underline transition-colors">
                             <span>View All</span>
                             <i class="fa-solid fa-arrow-right text-[10px]"></i>
                         </a>
@@ -1201,7 +1201,7 @@ if (!function_exists('getHighResImg')) {
 
                     <div class="grid grid-cols-2 min-[460px]:grid-cols-3 md:grid-cols-5 lg:grid-cols-3 xl:grid-cols-5 gap-2 sm:gap-2.5">
                         <!-- Auroville Bakery -->
-                        <a href="./Photos.php" class="group flex flex-col rounded-xl overflow-hidden border border-gray-200/90 bg-white shadow-2xs hover:shadow-md hover:-translate-y-0.5 transition-all duration-300 no-underline">
+                        <a href="https://www.google.com/maps/search/?api=1&query=Auroville+Bakery+Auroville" target="_blank" rel="noopener noreferrer" data-guide-place="auroville-bakery" class="group flex flex-col rounded-xl overflow-hidden border border-gray-200/90 bg-white shadow-2xs hover:shadow-md hover:-translate-y-0.5 transition-all duration-300 no-underline">
                             <div class="w-full aspect-[16/10] overflow-hidden bg-gray-100">
                                 <img src="<?= getHighResImg('cafe_auroville_bakery.jpg', 'https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=800&auto=format&fit=crop&q=85') ?>" alt="Auroville Bakery" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
                             </div>
@@ -1211,7 +1211,7 @@ if (!function_exists('getHighResImg')) {
                         </a>
 
                         <!-- Bread and Chocolate -->
-                        <a href="./Photos.php" class="group flex flex-col rounded-xl overflow-hidden border border-gray-200/90 bg-white shadow-2xs hover:shadow-md hover:-translate-y-0.5 transition-all duration-300 no-underline">
+                        <a href="https://www.google.com/maps/search/?api=1&query=Bread+and+Chocolate+Auroville" target="_blank" rel="noopener noreferrer" data-guide-place="bread-chocolate" class="group flex flex-col rounded-xl overflow-hidden border border-gray-200/90 bg-white shadow-2xs hover:shadow-md hover:-translate-y-0.5 transition-all duration-300 no-underline">
                             <div class="w-full aspect-[16/10] overflow-hidden bg-gray-100">
                                 <img src="<?= getHighResImg('cafe_bread_chocolate.jpg', 'https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=800&auto=format&fit=crop&q=85') ?>" alt="Bread and Chocolate" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
                             </div>
@@ -1221,7 +1221,7 @@ if (!function_exists('getHighResImg')) {
                         </a>
 
                         <!-- Marc's Café -->
-                        <a href="./Photos.php" class="group flex flex-col rounded-xl overflow-hidden border border-gray-200/90 bg-white shadow-2xs hover:shadow-md hover:-translate-y-0.5 transition-all duration-300 no-underline">
+                        <a href="https://www.google.com/maps/search/?api=1&query=Marcs+Cafe+Auroville" target="_blank" rel="noopener noreferrer" data-guide-place="marcs-cafe" class="group flex flex-col rounded-xl overflow-hidden border border-gray-200/90 bg-white shadow-2xs hover:shadow-md hover:-translate-y-0.5 transition-all duration-300 no-underline">
                             <div class="w-full aspect-[16/10] overflow-hidden bg-gray-100">
                                 <img src="<?= getHighResImg('cafe_marcs.jpg', 'https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=800&auto=format&fit=crop&q=85') ?>" alt="Marc's Café" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
                             </div>
@@ -1231,7 +1231,7 @@ if (!function_exists('getHighResImg')) {
                         </a>
 
                         <!-- Tanto -->
-                        <a href="./Photos.php" class="group flex flex-col rounded-xl overflow-hidden border border-gray-200/90 bg-white shadow-2xs hover:shadow-md hover:-translate-y-0.5 transition-all duration-300 no-underline">
+                        <a href="https://www.google.com/maps/search/?api=1&query=Tanto+Pizzeria+Auroville" target="_blank" rel="noopener noreferrer" data-guide-place="tanto" class="group flex flex-col rounded-xl overflow-hidden border border-gray-200/90 bg-white shadow-2xs hover:shadow-md hover:-translate-y-0.5 transition-all duration-300 no-underline">
                             <div class="w-full aspect-[16/10] overflow-hidden bg-gray-100">
                                 <img src="<?= getHighResImg('cafe_tanto.jpg', 'https://images.unsplash.com/photo-1513104890138-7c749659a591?w=800&auto=format&fit=crop&q=85') ?>" alt="Tanto" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
                             </div>
@@ -1241,7 +1241,7 @@ if (!function_exists('getHighResImg')) {
                         </a>
 
                         <!-- Café 73 -->
-                        <a href="./Photos.php" class="group flex flex-col rounded-xl overflow-hidden border border-gray-200/90 bg-white shadow-2xs hover:shadow-md hover:-translate-y-0.5 transition-all duration-300 no-underline">
+                        <a href="https://www.google.com/maps/search/?api=1&query=Cafe+73+Auroville" target="_blank" rel="noopener noreferrer" data-guide-place="cafe-73" class="group flex flex-col rounded-xl overflow-hidden border border-gray-200/90 bg-white shadow-2xs hover:shadow-md hover:-translate-y-0.5 transition-all duration-300 no-underline">
                             <div class="w-full aspect-[16/10] overflow-hidden bg-gray-100">
                                 <img src="<?= getHighResImg('cafe_73.jpg', 'https://images.unsplash.com/photo-1517256064527-09c73fc73e38?w=800&auto=format&fit=crop&q=85') ?>" alt="Café 73" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
                             </div>
@@ -1290,7 +1290,7 @@ if (!function_exists('getHighResImg')) {
                                 French colonial lanes, coastal promenades and heritage shrines.
                             </p>
                         </div>
-                        <a href="./BookingPage.php" class="inline-flex items-center gap-1.5 px-4 sm:px-5 py-2 rounded-full bg-[#F5B438] hover:bg-[#E5A122] text-[#1E2530] text-xs font-semibold shadow-2xs hover:shadow-xs transition-all duration-200 no-underline mt-3 group/btn select-none">
+                        <a href="#pondicherry-places" data-guide-open="pondicherry" class="inline-flex items-center gap-1.5 px-4 sm:px-5 py-2 rounded-full bg-[#F5B438] hover:bg-[#E5A122] text-[#1E2530] text-xs font-semibold shadow-2xs hover:shadow-xs transition-all duration-200 no-underline mt-3 group/btn select-none">
                             <span>Explore Pondicherry</span>
                             <i class="fa-solid fa-arrow-right text-[11px] transition-transform duration-200 group-hover/btn:translate-x-0.5"></i>
                         </a>
@@ -1298,7 +1298,7 @@ if (!function_exists('getHighResImg')) {
                 </div>
 
                 <!-- Top Places to Visit in Pondicherry -->
-                <div class="mb-5">
+                <div id="pondicherry-places" class="mb-5">
                     <div class="flex items-center justify-between mb-3">
                         <div class="flex items-center gap-2">
                             <i class="fa-solid fa-location-dot text-[#F5B438] text-base"></i>
@@ -1306,7 +1306,7 @@ if (!function_exists('getHighResImg')) {
                                 Top Places to Visit in Pondicherry
                             </h4>
                         </div>
-                        <a href="./Photos.php" class="text-xs font-semibold text-[#9A6518] hover:text-[#784c0e] py-1.5 px-1 inline-flex items-center gap-1 no-underline transition-colors">
+                        <a href="#pondicherry-places" data-guide-open="pondicherry-places" class="text-xs font-semibold text-[#9A6518] hover:text-[#784c0e] py-1.5 px-1 inline-flex items-center gap-1 no-underline transition-colors">
                             <span>View All</span>
                             <i class="fa-solid fa-arrow-right text-[10px]"></i>
                         </a>
@@ -1314,7 +1314,7 @@ if (!function_exists('getHighResImg')) {
 
                     <div class="grid grid-cols-2 min-[460px]:grid-cols-3 md:grid-cols-5 lg:grid-cols-3 xl:grid-cols-5 gap-2 sm:gap-2.5">
                         <!-- Promenade Beach -->
-                        <a href="./Photos.php" class="group flex flex-col rounded-xl overflow-hidden border border-gray-200/90 bg-white shadow-2xs hover:shadow-md hover:-translate-y-0.5 transition-all duration-300 no-underline">
+                        <a href="https://www.google.com/maps/search/?api=1&query=Promenade+Beach+Pondicherry" target="_blank" rel="noopener noreferrer" data-guide-place="promenade-beach" class="group flex flex-col rounded-xl overflow-hidden border border-gray-200/90 bg-white shadow-2xs hover:shadow-md hover:-translate-y-0.5 transition-all duration-300 no-underline">
                             <div class="w-full aspect-[16/10] overflow-hidden bg-gray-100">
                                 <img src="<?= getHighResImg('place_promenade_beach.jpg', 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&auto=format&fit=crop&q=85') ?>" alt="Promenade Beach" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
                             </div>
@@ -1325,7 +1325,7 @@ if (!function_exists('getHighResImg')) {
                         </a>
 
                         <!-- White & French Town -->
-                        <a href="./Photos.php" class="group flex flex-col rounded-xl overflow-hidden border border-gray-200/90 bg-white shadow-2xs hover:shadow-md hover:-translate-y-0.5 transition-all duration-300 no-underline">
+                        <a href="https://www.google.com/maps/search/?api=1&query=White+Town+Pondicherry" target="_blank" rel="noopener noreferrer" data-guide-place="white-town" class="group flex flex-col rounded-xl overflow-hidden border border-gray-200/90 bg-white shadow-2xs hover:shadow-md hover:-translate-y-0.5 transition-all duration-300 no-underline">
                             <div class="w-full aspect-[16/10] overflow-hidden bg-gray-100">
                                 <img src="<?= getHighResImg('place_french_town.jpg', 'https://images.unsplash.com/photo-1513694203232-719a280e022f?w=800&auto=format&fit=crop&q=85') ?>" alt="White & French Town" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
                             </div>
@@ -1336,7 +1336,7 @@ if (!function_exists('getHighResImg')) {
                         </a>
 
                         <!-- Lady of Angels Church -->
-                        <a href="./Photos.php" class="group flex flex-col rounded-xl overflow-hidden border border-gray-200/90 bg-white shadow-2xs hover:shadow-md hover:-translate-y-0.5 transition-all duration-300 no-underline">
+                        <a href="https://www.google.com/maps/search/?api=1&query=Our+Lady+of+Angels+Church+Pondicherry" target="_blank" rel="noopener noreferrer" data-guide-place="lady-angels-church" class="group flex flex-col rounded-xl overflow-hidden border border-gray-200/90 bg-white shadow-2xs hover:shadow-md hover:-translate-y-0.5 transition-all duration-300 no-underline">
                             <div class="w-full aspect-[16/10] overflow-hidden bg-gray-100">
                                 <img src="<?= getHighResImg('place_church.jpg', 'https://images.unsplash.com/photo-1675427718764-44f43c3deadb?w=800&auto=format&fit=crop&q=85') ?>" alt="Lady of Angels Church" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
                             </div>
@@ -1347,7 +1347,7 @@ if (!function_exists('getHighResImg')) {
                         </a>
 
                         <!-- Manakula Vinayagar Temple -->
-                        <a href="./Photos.php" class="group flex flex-col rounded-xl overflow-hidden border border-gray-200/90 bg-white shadow-2xs hover:shadow-md hover:-translate-y-0.5 transition-all duration-300 no-underline">
+                        <a href="https://www.google.com/maps/search/?api=1&query=Arulmigu+Manakula+Vinayagar+Temple+Pondicherry" target="_blank" rel="noopener noreferrer" data-guide-place="manakula-vinayagar" class="group flex flex-col rounded-xl overflow-hidden border border-gray-200/90 bg-white shadow-2xs hover:shadow-md hover:-translate-y-0.5 transition-all duration-300 no-underline">
                             <div class="w-full aspect-[16/10] overflow-hidden bg-gray-100">
                                 <img src="<?= getHighResImg('place_temple.jpg', 'https://images.unsplash.com/photo-1582510003544-4d00b7f74220?w=800&auto=format&fit=crop&q=85') ?>" alt="Manakula Vinayagar Temple" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
                             </div>
@@ -1358,7 +1358,7 @@ if (!function_exists('getHighResImg')) {
                         </a>
 
                         <!-- Paradise Island -->
-                        <a href="./Photos.php" class="group flex flex-col rounded-xl overflow-hidden border border-gray-200/90 bg-white shadow-2xs hover:shadow-md hover:-translate-y-0.5 transition-all duration-300 no-underline">
+                        <a href="https://www.google.com/maps/search/?api=1&query=Paradise+Beach+Chunnambar+Pondicherry" target="_blank" rel="noopener noreferrer" data-guide-place="paradise-island" class="group flex flex-col rounded-xl overflow-hidden border border-gray-200/90 bg-white shadow-2xs hover:shadow-md hover:-translate-y-0.5 transition-all duration-300 no-underline">
                             <div class="w-full aspect-[16/10] overflow-hidden bg-gray-100">
                                 <img src="<?= getHighResImg('place_paradise_island.jpg', 'https://images.unsplash.com/photo-1519046904884-53103b34b206?w=800&auto=format&fit=crop&q=85') ?>" alt="Paradise Island" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
                             </div>
@@ -1371,7 +1371,7 @@ if (!function_exists('getHighResImg')) {
                 </div>
 
                 <!-- Recommended Cafes & Dining in Pondicherry -->
-                <div>
+                <div id="pondicherry-dining">
                     <div class="flex items-center justify-between mb-3">
                         <div class="flex items-center gap-2">
                             <i class="fa-solid fa-utensils text-[#F5B438] text-base"></i>
@@ -1379,7 +1379,7 @@ if (!function_exists('getHighResImg')) {
                                 Recommended Cafes & Dining in Pondicherry
                             </h4>
                         </div>
-                        <a href="./Photos.php" class="text-xs font-semibold text-[#9A6518] hover:text-[#784c0e] py-1.5 px-1 inline-flex items-center gap-1 no-underline transition-colors">
+                        <a href="#pondicherry-dining" data-guide-open="pondicherry-dining" class="text-xs font-semibold text-[#9A6518] hover:text-[#784c0e] py-1.5 px-1 inline-flex items-center gap-1 no-underline transition-colors">
                             <span>View All</span>
                             <i class="fa-solid fa-arrow-right text-[10px]"></i>
                         </a>
@@ -1387,7 +1387,7 @@ if (!function_exists('getHighResImg')) {
 
                     <div class="grid grid-cols-2 min-[460px]:grid-cols-3 md:grid-cols-5 lg:grid-cols-3 xl:grid-cols-5 gap-2 sm:gap-2.5">
                         <!-- Indian Coffee House -->
-                        <a href="./Photos.php" class="group flex flex-col rounded-xl overflow-hidden border border-gray-200/90 bg-white shadow-2xs hover:shadow-md hover:-translate-y-0.5 transition-all duration-300 no-underline">
+                        <a href="https://www.google.com/maps/search/?api=1&query=Indian+Coffee+House+Pondicherry" target="_blank" rel="noopener noreferrer" data-guide-place="indian-coffee-house" class="group flex flex-col rounded-xl overflow-hidden border border-gray-200/90 bg-white shadow-2xs hover:shadow-md hover:-translate-y-0.5 transition-all duration-300 no-underline">
                             <div class="w-full aspect-[16/10] overflow-hidden bg-gray-100">
                                 <img src="<?= getHighResImg('cafe_indian_coffee_house.jpg', 'https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=800&auto=format&fit=crop&q=85') ?>" alt="Indian Coffee House" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
                             </div>
@@ -1397,7 +1397,7 @@ if (!function_exists('getHighResImg')) {
                         </a>
 
                         <!-- Surguru -->
-                        <a href="./Photos.php" class="group flex flex-col rounded-xl overflow-hidden border border-gray-200/90 bg-white shadow-2xs hover:shadow-md hover:-translate-y-0.5 transition-all duration-300 no-underline">
+                        <a href="https://www.google.com/maps/search/?api=1&query=Hotel+Surguru+Pondicherry" target="_blank" rel="noopener noreferrer" data-guide-place="surguru" class="group flex flex-col rounded-xl overflow-hidden border border-gray-200/90 bg-white shadow-2xs hover:shadow-md hover:-translate-y-0.5 transition-all duration-300 no-underline">
                             <div class="w-full aspect-[16/10] overflow-hidden bg-gray-100">
                                 <img src="<?= getHighResImg('cafe_surguru.jpg', 'https://images.unsplash.com/photo-1668236543090-82eba5ee5976?w=800&auto=format&fit=crop&q=85') ?>" alt="Surguru" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
                             </div>
@@ -1407,7 +1407,7 @@ if (!function_exists('getHighResImg')) {
                         </a>
 
                         <!-- Baker's Street -->
-                        <a href="./Photos.php" class="group flex flex-col rounded-xl overflow-hidden border border-gray-200/90 bg-white shadow-2xs hover:shadow-md hover:-translate-y-0.5 transition-all duration-300 no-underline">
+                        <a href="https://www.google.com/maps/search/?api=1&query=Bakers+Street+Pondicherry" target="_blank" rel="noopener noreferrer" data-guide-place="bakers-street" class="group flex flex-col rounded-xl overflow-hidden border border-gray-200/90 bg-white shadow-2xs hover:shadow-md hover:-translate-y-0.5 transition-all duration-300 no-underline">
                             <div class="w-full aspect-[16/10] overflow-hidden bg-gray-100">
                                 <img src="<?= getHighResImg('cafe_bakers_street.jpg', 'https://images.unsplash.com/photo-1509440159596-0249088772ff?w=800&auto=format&fit=crop&q=85') ?>" alt="Baker's Street" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
                             </div>
@@ -1417,7 +1417,7 @@ if (!function_exists('getHighResImg')) {
                         </a>
 
                         <!-- Coromandel Café -->
-                        <a href="./Photos.php" class="group flex flex-col rounded-xl overflow-hidden border border-gray-200/90 bg-white shadow-2xs hover:shadow-md hover:-translate-y-0.5 transition-all duration-300 no-underline">
+                        <a href="https://www.google.com/maps/search/?api=1&query=Coromandel+Cafe+Pondicherry" target="_blank" rel="noopener noreferrer" data-guide-place="coromandel-cafe" class="group flex flex-col rounded-xl overflow-hidden border border-gray-200/90 bg-white shadow-2xs hover:shadow-md hover:-translate-y-0.5 transition-all duration-300 no-underline">
                             <div class="w-full aspect-[16/10] overflow-hidden bg-gray-100">
                                 <img src="<?= getHighResImg('cafe_coromandel.jpg', 'https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=85') ?>" alt="Coromandel Café" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
                             </div>
@@ -1427,7 +1427,7 @@ if (!function_exists('getHighResImg')) {
                         </a>
 
                         <!-- Hotel Kamatchi Mess -->
-                        <a href="./Photos.php" class="group flex flex-col rounded-xl overflow-hidden border border-gray-200/90 bg-white shadow-2xs hover:shadow-md hover:-translate-y-0.5 transition-all duration-300 no-underline">
+                        <a href="https://www.google.com/maps/search/?api=1&query=Hotel+Kamatchi+Mess+Pondicherry" target="_blank" rel="noopener noreferrer" data-guide-place="kamatchi-mess" class="group flex flex-col rounded-xl overflow-hidden border border-gray-200/90 bg-white shadow-2xs hover:shadow-md hover:-translate-y-0.5 transition-all duration-300 no-underline">
                             <div class="w-full aspect-[16/10] overflow-hidden bg-gray-100">
                                 <img src="<?= getHighResImg('cafe_kamatchi_mess.jpg', 'https://images.unsplash.com/photo-1610057099431-d73a1c9d2f2f?w=800&auto=format&fit=crop&q=85') ?>" alt="Hotel Kamatchi Mess" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
                             </div>
@@ -1441,6 +1441,149 @@ if (!function_exists('getHighResImg')) {
         </div>
     </div>
 </section>
+
+<!-- Local Guide Details & Directory Modal -->
+<div id="localGuideModal" class="fixed inset-0 z-[100] hidden items-center justify-center bg-black/60 backdrop-blur-xs p-4" role="dialog" aria-modal="true" aria-labelledby="localGuideModalTitle">
+    <div class="bg-white rounded-2xl max-w-2xl w-full max-h-[88vh] overflow-hidden shadow-2xl border border-[#ECE5D8] flex flex-col">
+        <div class="flex items-center justify-between px-5 py-4 border-b border-gray-100 bg-[#FFFDF8]">
+            <div>
+                <p id="localGuideModalSubtitle" class="text-[11px] font-bold uppercase tracking-widest text-[#9A6518] mb-0.5">Local Guide</p>
+                <h3 id="localGuideModalTitle" class="font-brand-serif text-xl sm:text-2xl font-bold text-[#14233C]">Place Details</h3>
+            </div>
+            <button type="button" id="closeLocalGuideModal" aria-label="Close Local Guide" class="w-9 h-9 rounded-full bg-gray-100 hover:bg-gray-200 text-gray-600 flex items-center justify-center transition-colors cursor-pointer border-0">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+        </div>
+        <div id="localGuideModalBody" class="p-5 overflow-y-auto space-y-4"></div>
+    </div>
+</div>
+
+<script>
+(function() {
+    const GUIDE_PLACES = {
+        'matrimandir': { name: 'Matrimandir', region: 'Auroville', category: 'Landmark', desc: 'Iconic golden meditation dome at the heart of Auroville, surrounded by tranquil gardens and walking paths.', mapUrl: 'https://www.google.com/maps/search/?api=1&query=Matrimandir+Auroville' },
+        'swaram': { name: 'Swaram Sound Garden', region: 'Auroville', category: 'Sound & Music', desc: 'Auroville musical instrument studio and outdoor sound garden featuring handcrafted acoustic installations.', mapUrl: 'https://www.google.com/maps/search/?api=1&query=Swaram+Sound+Garden+Auroville' },
+        'visitors-centre': { name: "Visitor's Centre", region: 'Auroville', category: 'Information & Crafts', desc: 'Gateway to Auroville with exhibition galleries, orientation films, boutique crafts, and shaded courtyard cafes.', mapUrl: 'https://www.google.com/maps/search/?api=1&query=Auroville+Visitors+Centre' },
+        'bamboo-centre': { name: 'Bamboo Centre', region: 'Auroville', category: 'Craft & Design', desc: 'Sustainable craft centre showcasing bamboo architecture, furniture, workshops, and eco-friendly products.', mapUrl: 'https://www.google.com/maps/search/?api=1&query=Auroville+Bamboo+Centre' },
+        'serenity-beach': { name: 'Serenity Beach', region: 'Auroville', category: 'Beach', desc: 'Quiet coastal stretch near Auroville known for sunrise views, gentle waves, and surf schools.', mapUrl: 'https://www.google.com/maps/search/?api=1&query=Serenity+Beach+Pondicherry' },
+        'auroville-bakery': { name: 'Auroville Bakery', region: 'Auroville', category: 'Cafe & Bakery', desc: 'Long-running community bakery serving sourdough breads, croissants, tarts, and organic coffee.', mapUrl: 'https://www.google.com/maps/search/?api=1&query=Auroville+Bakery+Auroville' },
+        'bread-chocolate': { name: 'Bread and Chocolate', region: 'Auroville', category: 'Cafe & Dining', desc: 'Popular artisan cafe known for bean-to-bar chocolate, smoothie bowls, and sourdough sandwiches.', mapUrl: 'https://www.google.com/maps/search/?api=1&query=Bread+and+Chocolate+Auroville' },
+        'marcs-cafe': { name: "Marc's Café", region: 'Auroville', category: 'Specialty Coffee', desc: 'Roastery and cafe offering single-origin Indian coffees, light breakfasts, and relaxed garden seating.', mapUrl: 'https://www.google.com/maps/search/?api=1&query=Marcs+Cafe+Auroville' },
+        'tanto': { name: 'Tanto', region: 'Auroville', category: 'Italian Dining', desc: 'Wood-fired Neapolitan pizzeria and trattoria set in a lush garden atmosphere in Auroville.', mapUrl: 'https://www.google.com/maps/search/?api=1&query=Tanto+Pizzeria+Auroville' },
+        'cafe-73': { name: 'Café 73', region: 'Auroville', category: 'Cafe & Dining', desc: 'Cozy neighborhood cafe serving freshly brewed coffee, desserts, and continental plates.', mapUrl: 'https://www.google.com/maps/search/?api=1&query=Cafe+73+Auroville' },
+        'promenade-beach': { name: 'Promenade Beach', region: 'Pondicherry', category: 'Coastal Promenade', desc: 'Scenic beachfront boulevard lined with heritage landmarks, statues, and evening sea breezes.', mapUrl: 'https://www.google.com/maps/search/?api=1&query=Promenade+Beach+Pondicherry' },
+        'white-town': { name: 'White & French Town', region: 'Pondicherry', category: 'Heritage Quarter', desc: 'Tree-lined streets with mustard-yellow French colonial villas, galleries, and boutique cafes.', mapUrl: 'https://www.google.com/maps/search/?api=1&query=White+Town+Pondicherry' },
+        'lady-angels-church': { name: 'Lady of Angels Church', region: 'Pondicherry', category: 'Heritage Church', desc: 'Historic Greco-Roman style church in White Town facing the Bay of Bengal.', mapUrl: 'https://www.google.com/maps/search/?api=1&query=Our+Lady+of+Angels+Church+Pondicherry' },
+        'manakula-vinayagar': { name: 'Manakula Vinayagar Temple', region: 'Pondicherry', category: 'Heritage Temple', desc: 'Centuries-old Ganesha temple near White Town celebrated for its intricate architecture and traditions.', mapUrl: 'https://www.google.com/maps/search/?api=1&query=Arulmigu+Manakula+Vinayagar+Temple+Pondicherry' },
+        'paradise-island': { name: 'Paradise Island', region: 'Pondicherry', category: 'Beach', desc: 'Secluded sandy peninsula reached by boat across the Chunnambar backwaters.', mapUrl: 'https://www.google.com/maps/search/?api=1&query=Paradise+Beach+Chunnambar+Pondicherry' },
+        'indian-coffee-house': { name: 'Indian Coffee House', region: 'Pondicherry', category: 'Classic Cafe', desc: 'Iconic heritage coffee house on Nehru Street serving filter coffee and classic South Indian snacks.', mapUrl: 'https://www.google.com/maps/search/?api=1&query=Indian+Coffee+House+Pondicherry' },
+        'surguru': { name: 'Surguru', region: 'Pondicherry', category: 'South Indian Dining', desc: 'Well-known vegetarian restaurant famous for dosas, idlis, and traditional South Indian thalis.', mapUrl: 'https://www.google.com/maps/search/?api=1&query=Hotel+Surguru+Pondicherry' },
+        'bakers-street': { name: "Baker's Street", region: 'Pondicherry', category: 'French Patisserie', desc: 'French-style boulangerie offering baguettes, pastries, quiches, and artisanal breads.', mapUrl: 'https://www.google.com/maps/search/?api=1&query=Bakers+Street+Pondicherry' },
+        'coromandel-cafe': { name: 'Coromandel Café', region: 'Pondicherry', category: 'Heritage Cafe', desc: 'Restored colonial mansion cafe in White Town serving global cuisine and craft beverages.', mapUrl: 'https://www.google.com/maps/search/?api=1&query=Coromandel+Cafe+Pondicherry' },
+        'kamatchi-mess': { name: 'Hotel Kamatchi Mess', region: 'Pondicherry', category: 'Local Mess', desc: 'Popular local dining spot known for homestyle Tamil non-veg and coastal meals.', mapUrl: 'https://www.google.com/maps/search/?api=1&query=Hotel+Kamatchi+Mess+Pondicherry' }
+    };
+
+    const GUIDE_GROUPS = {
+        'auroville': { title: 'Explore Auroville', subtitle: 'Auroville Local Guide', keys: ['matrimandir', 'swaram', 'visitors-centre', 'bamboo-centre', 'serenity-beach', 'auroville-bakery', 'bread-chocolate', 'marcs-cafe', 'tanto', 'cafe-73'] },
+        'auroville-places': { title: 'Top Places to Visit in Auroville', subtitle: 'Auroville Attractions', keys: ['matrimandir', 'swaram', 'visitors-centre', 'bamboo-centre', 'serenity-beach'] },
+        'auroville-dining': { title: 'Cafes & Dining in Auroville', subtitle: 'Auroville Dining Guide', keys: ['auroville-bakery', 'bread-chocolate', 'marcs-cafe', 'tanto', 'cafe-73'] },
+        'pondicherry': { title: 'Explore Pondicherry', subtitle: 'Pondicherry Local Guide', keys: ['promenade-beach', 'white-town', 'lady-angels-church', 'manakula-vinayagar', 'paradise-island', 'indian-coffee-house', 'surguru', 'bakers-street', 'coromandel-cafe', 'kamatchi-mess'] },
+        'pondicherry-places': { title: 'Top Places to Visit in Pondicherry', subtitle: 'Pondicherry Attractions', keys: ['promenade-beach', 'white-town', 'lady-angels-church', 'manakula-vinayagar', 'paradise-island'] },
+        'pondicherry-dining': { title: 'Cafes & Dining in Pondicherry', subtitle: 'Pondicherry Dining Guide', keys: ['indian-coffee-house', 'surguru', 'bakers-street', 'coromandel-cafe', 'kamatchi-mess'] }
+    };
+
+    const modal = document.getElementById('localGuideModal');
+    const modalTitle = document.getElementById('localGuideModalTitle');
+    const modalSubtitle = document.getElementById('localGuideModalSubtitle');
+    const modalBody = document.getElementById('localGuideModalBody');
+    const closeBtn = document.getElementById('closeLocalGuideModal');
+
+    function openGuideModal() {
+        if (!modal) return;
+        modal.classList.remove('hidden');
+        modal.classList.add('flex');
+        document.body.style.overflow = 'hidden';
+    }
+
+    function closeGuideModal() {
+        if (!modal) return;
+        modal.classList.add('hidden');
+        modal.classList.remove('flex');
+        document.body.style.overflow = '';
+    }
+
+    function getImgSrcForKey(key) {
+        const card = document.querySelector('[data-guide-place="' + key + '"] img');
+        return card ? card.getAttribute('src') : '';
+    }
+
+    document.querySelectorAll('[data-guide-place]').forEach(function(el) {
+        el.addEventListener('click', function(e) {
+            e.preventDefault();
+            const key = el.getAttribute('data-guide-place');
+            const place = GUIDE_PLACES[key];
+            if (!place || !modalBody) return;
+            const imgSrc = getImgSrcForKey(key);
+            modalSubtitle.textContent = place.region + ' • ' + place.category;
+            modalTitle.textContent = place.name;
+            modalBody.innerHTML =
+                '<div class="rounded-xl overflow-hidden border border-gray-200 aspect-[16/9] bg-gray-100">' +
+                    '<img src="' + imgSrc + '" alt="' + place.name + '" class="w-full h-full object-cover" />' +
+                '</div>' +
+                '<p class="text-sm text-[#4A5568] leading-relaxed">' + place.desc + '</p>' +
+                '<div class="flex flex-wrap items-center gap-3 pt-1">' +
+                    '<a href="' + place.mapUrl + '" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-[#F5B438] hover:bg-[#E5A122] text-[#1E2530] text-xs font-bold no-underline shadow-xs transition-colors">' +
+                        '<i class="fa-solid fa-map-location-dot"></i>' +
+                        '<span>Open in Google Maps</span>' +
+                    '</a>' +
+                '</div>';
+            openGuideModal();
+        });
+    });
+
+    document.querySelectorAll('[data-guide-open]').forEach(function(el) {
+        el.addEventListener('click', function(e) {
+            e.preventDefault();
+            const groupKey = el.getAttribute('data-guide-open');
+            const group = GUIDE_GROUPS[groupKey];
+            if (!group || !modalBody) return;
+            modalSubtitle.textContent = group.subtitle;
+            modalTitle.textContent = group.title;
+            modalBody.innerHTML = group.keys.map(function(key) {
+                const p = GUIDE_PLACES[key];
+                const imgSrc = getImgSrcForKey(key);
+                return '<div class="flex flex-col sm:flex-row gap-3.5 p-3 rounded-xl border border-gray-200/80 bg-[#FFFDF8]">' +
+                    '<img src="' + imgSrc + '" alt="' + p.name + '" class="w-full sm:w-28 h-32 sm:h-20 object-cover rounded-lg flex-shrink-0 bg-gray-100" />' +
+                    '<div class="flex-1 min-w-0">' +
+                        '<div class="flex items-center justify-between gap-2 mb-1">' +
+                            '<h4 class="font-brand-serif text-base font-bold text-[#14233C] m-0">' + p.name + '</h4>' +
+                            '<span class="text-[10px] font-semibold px-2 py-0.5 rounded-full bg-[#FEF4E0] text-[#9A6518] flex-shrink-0">' + p.category + '</span>' +
+                        '</div>' +
+                        '<p class="text-xs text-[#5D6B78] leading-relaxed mb-2">' + p.desc + '</p>' +
+                        '<a href="' + p.mapUrl + '" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs font-semibold text-[#9A6518] hover:text-[#14233C] no-underline">' +
+                            '<i class="fa-solid fa-location-dot"></i>' +
+                            '<span>View on Google Maps</span>' +
+                        '</a>' +
+                    '</div>' +
+                '</div>';
+            }).join('');
+            openGuideModal();
+        });
+    });
+
+    if (closeBtn) closeBtn.addEventListener('click', closeGuideModal);
+    if (modal) {
+        modal.addEventListener('click', function(e) {
+            if (e.target === modal) closeGuideModal();
+        });
+    }
+    document.addEventListener('keydown', function(e) {
+        if (e.key === 'Escape' && modal && !modal.classList.contains('hidden')) {
+            closeGuideModal();
+        }
+    });
+})();
+</script>
 
 <!-- Guest Information & Frequently Asked Questions (FAQ) -->
 <section id="faq" class="py-14 md:py-20 bg-white font-brand-sans border-t border-[#ECE5D8]">
@@ -1653,6 +1796,149 @@ if (!function_exists('getHighResImg')) {
         </div>
     </div>
 </section>
+
+<!-- Local Guide Details & Directory Modal -->
+<div id="localGuideModal" class="fixed inset-0 z-[100] hidden items-center justify-center bg-black/60 backdrop-blur-xs p-4" role="dialog" aria-modal="true" aria-labelledby="localGuideModalTitle">
+    <div class="bg-white rounded-2xl max-w-2xl w-full max-h-[88vh] overflow-hidden shadow-2xl border border-[#ECE5D8] flex flex-col">
+        <div class="flex items-center justify-between px-5 py-4 border-b border-gray-100 bg-[#FFFDF8]">
+            <div>
+                <p id="localGuideModalSubtitle" class="text-[11px] font-bold uppercase tracking-widest text-[#9A6518] mb-0.5">Local Guide</p>
+                <h3 id="localGuideModalTitle" class="font-brand-serif text-xl sm:text-2xl font-bold text-[#14233C]">Place Details</h3>
+            </div>
+            <button type="button" id="closeLocalGuideModal" aria-label="Close Local Guide" class="w-9 h-9 rounded-full bg-gray-100 hover:bg-gray-200 text-gray-600 flex items-center justify-center transition-colors cursor-pointer border-0">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+        </div>
+        <div id="localGuideModalBody" class="p-5 overflow-y-auto space-y-4"></div>
+    </div>
+</div>
+
+<script>
+(function() {
+    const GUIDE_PLACES = {
+        'matrimandir': { name: 'Matrimandir', region: 'Auroville', category: 'Landmark', desc: 'Iconic golden meditation dome at the heart of Auroville, surrounded by tranquil gardens and walking paths.', mapUrl: 'https://www.google.com/maps/search/?api=1&query=Matrimandir+Auroville' },
+        'swaram': { name: 'Swaram Sound Garden', region: 'Auroville', category: 'Sound & Music', desc: 'Auroville musical instrument studio and outdoor sound garden featuring handcrafted acoustic installations.', mapUrl: 'https://www.google.com/maps/search/?api=1&query=Swaram+Sound+Garden+Auroville' },
+        'visitors-centre': { name: "Visitor's Centre", region: 'Auroville', category: 'Information & Crafts', desc: 'Gateway to Auroville with exhibition galleries, orientation films, boutique crafts, and shaded courtyard cafes.', mapUrl: 'https://www.google.com/maps/search/?api=1&query=Auroville+Visitors+Centre' },
+        'bamboo-centre': { name: 'Bamboo Centre', region: 'Auroville', category: 'Craft & Design', desc: 'Sustainable craft centre showcasing bamboo architecture, furniture, workshops, and eco-friendly products.', mapUrl: 'https://www.google.com/maps/search/?api=1&query=Auroville+Bamboo+Centre' },
+        'serenity-beach': { name: 'Serenity Beach', region: 'Auroville', category: 'Beach', desc: 'Quiet coastal stretch near Auroville known for sunrise views, gentle waves, and surf schools.', mapUrl: 'https://www.google.com/maps/search/?api=1&query=Serenity+Beach+Pondicherry' },
+        'auroville-bakery': { name: 'Auroville Bakery', region: 'Auroville', category: 'Cafe & Bakery', desc: 'Long-running community bakery serving sourdough breads, croissants, tarts, and organic coffee.', mapUrl: 'https://www.google.com/maps/search/?api=1&query=Auroville+Bakery+Auroville' },
+        'bread-chocolate': { name: 'Bread and Chocolate', region: 'Auroville', category: 'Cafe & Dining', desc: 'Popular artisan cafe known for bean-to-bar chocolate, smoothie bowls, and sourdough sandwiches.', mapUrl: 'https://www.google.com/maps/search/?api=1&query=Bread+and+Chocolate+Auroville' },
+        'marcs-cafe': { name: "Marc's Café", region: 'Auroville', category: 'Specialty Coffee', desc: 'Roastery and cafe offering single-origin Indian coffees, light breakfasts, and relaxed garden seating.', mapUrl: 'https://www.google.com/maps/search/?api=1&query=Marcs+Cafe+Auroville' },
+        'tanto': { name: 'Tanto', region: 'Auroville', category: 'Italian Dining', desc: 'Wood-fired Neapolitan pizzeria and trattoria set in a lush garden atmosphere in Auroville.', mapUrl: 'https://www.google.com/maps/search/?api=1&query=Tanto+Pizzeria+Auroville' },
+        'cafe-73': { name: 'Café 73', region: 'Auroville', category: 'Cafe & Dining', desc: 'Cozy neighborhood cafe serving freshly brewed coffee, desserts, and continental plates.', mapUrl: 'https://www.google.com/maps/search/?api=1&query=Cafe+73+Auroville' },
+        'promenade-beach': { name: 'Promenade Beach', region: 'Pondicherry', category: 'Coastal Promenade', desc: 'Scenic beachfront boulevard lined with heritage landmarks, statues, and evening sea breezes.', mapUrl: 'https://www.google.com/maps/search/?api=1&query=Promenade+Beach+Pondicherry' },
+        'white-town': { name: 'White & French Town', region: 'Pondicherry', category: 'Heritage Quarter', desc: 'Tree-lined streets with mustard-yellow French colonial villas, galleries, and boutique cafes.', mapUrl: 'https://www.google.com/maps/search/?api=1&query=White+Town+Pondicherry' },
+        'lady-angels-church': { name: 'Lady of Angels Church', region: 'Pondicherry', category: 'Heritage Church', desc: 'Historic Greco-Roman style church in White Town facing the Bay of Bengal.', mapUrl: 'https://www.google.com/maps/search/?api=1&query=Our+Lady+of+Angels+Church+Pondicherry' },
+        'manakula-vinayagar': { name: 'Manakula Vinayagar Temple', region: 'Pondicherry', category: 'Heritage Temple', desc: 'Centuries-old Ganesha temple near White Town celebrated for its intricate architecture and traditions.', mapUrl: 'https://www.google.com/maps/search/?api=1&query=Arulmigu+Manakula+Vinayagar+Temple+Pondicherry' },
+        'paradise-island': { name: 'Paradise Island', region: 'Pondicherry', category: 'Beach', desc: 'Secluded sandy peninsula reached by boat across the Chunnambar backwaters.', mapUrl: 'https://www.google.com/maps/search/?api=1&query=Paradise+Beach+Chunnambar+Pondicherry' },
+        'indian-coffee-house': { name: 'Indian Coffee House', region: 'Pondicherry', category: 'Classic Cafe', desc: 'Iconic heritage coffee house on Nehru Street serving filter coffee and classic South Indian snacks.', mapUrl: 'https://www.google.com/maps/search/?api=1&query=Indian+Coffee+House+Pondicherry' },
+        'surguru': { name: 'Surguru', region: 'Pondicherry', category: 'South Indian Dining', desc: 'Well-known vegetarian restaurant famous for dosas, idlis, and traditional South Indian thalis.', mapUrl: 'https://www.google.com/maps/search/?api=1&query=Hotel+Surguru+Pondicherry' },
+        'bakers-street': { name: "Baker's Street", region: 'Pondicherry', category: 'French Patisserie', desc: 'French-style boulangerie offering baguettes, pastries, quiches, and artisanal breads.', mapUrl: 'https://www.google.com/maps/search/?api=1&query=Bakers+Street+Pondicherry' },
+        'coromandel-cafe': { name: 'Coromandel Café', region: 'Pondicherry', category: 'Heritage Cafe', desc: 'Restored colonial mansion cafe in White Town serving global cuisine and craft beverages.', mapUrl: 'https://www.google.com/maps/search/?api=1&query=Coromandel+Cafe+Pondicherry' },
+        'kamatchi-mess': { name: 'Hotel Kamatchi Mess', region: 'Pondicherry', category: 'Local Mess', desc: 'Popular local dining spot known for homestyle Tamil non-veg and coastal meals.', mapUrl: 'https://www.google.com/maps/search/?api=1&query=Hotel+Kamatchi+Mess+Pondicherry' }
+    };
+
+    const GUIDE_GROUPS = {
+        'auroville': { title: 'Explore Auroville', subtitle: 'Auroville Local Guide', keys: ['matrimandir', 'swaram', 'visitors-centre', 'bamboo-centre', 'serenity-beach', 'auroville-bakery', 'bread-chocolate', 'marcs-cafe', 'tanto', 'cafe-73'] },
+        'auroville-places': { title: 'Top Places to Visit in Auroville', subtitle: 'Auroville Attractions', keys: ['matrimandir', 'swaram', 'visitors-centre', 'bamboo-centre', 'serenity-beach'] },
+        'auroville-dining': { title: 'Cafes & Dining in Auroville', subtitle: 'Auroville Dining Guide', keys: ['auroville-bakery', 'bread-chocolate', 'marcs-cafe', 'tanto', 'cafe-73'] },
+        'pondicherry': { title: 'Explore Pondicherry', subtitle: 'Pondicherry Local Guide', keys: ['promenade-beach', 'white-town', 'lady-angels-church', 'manakula-vinayagar', 'paradise-island', 'indian-coffee-house', 'surguru', 'bakers-street', 'coromandel-cafe', 'kamatchi-mess'] },
+        'pondicherry-places': { title: 'Top Places to Visit in Pondicherry', subtitle: 'Pondicherry Attractions', keys: ['promenade-beach', 'white-town', 'lady-angels-church', 'manakula-vinayagar', 'paradise-island'] },
+        'pondicherry-dining': { title: 'Cafes & Dining in Pondicherry', subtitle: 'Pondicherry Dining Guide', keys: ['indian-coffee-house', 'surguru', 'bakers-street', 'coromandel-cafe', 'kamatchi-mess'] }
+    };
+
+    const modal = document.getElementById('localGuideModal');
+    const modalTitle = document.getElementById('localGuideModalTitle');
+    const modalSubtitle = document.getElementById('localGuideModalSubtitle');
+    const modalBody = document.getElementById('localGuideModalBody');
+    const closeBtn = document.getElementById('closeLocalGuideModal');
+
+    function openGuideModal() {
+        if (!modal) return;
+        modal.classList.remove('hidden');
+        modal.classList.add('flex');
+        document.body.style.overflow = 'hidden';
+    }
+
+    function closeGuideModal() {
+        if (!modal) return;
+        modal.classList.add('hidden');
+        modal.classList.remove('flex');
+        document.body.style.overflow = '';
+    }
+
+    function getImgSrcForKey(key) {
+        const card = document.querySelector('[data-guide-place="' + key + '"] img');
+        return card ? card.getAttribute('src') : '';
+    }
+
+    document.querySelectorAll('[data-guide-place]').forEach(function(el) {
+        el.addEventListener('click', function(e) {
+            e.preventDefault();
+            const key = el.getAttribute('data-guide-place');
+            const place = GUIDE_PLACES[key];
+            if (!place || !modalBody) return;
+            const imgSrc = getImgSrcForKey(key);
+            modalSubtitle.textContent = place.region + ' • ' + place.category;
+            modalTitle.textContent = place.name;
+            modalBody.innerHTML =
+                '<div class="rounded-xl overflow-hidden border border-gray-200 aspect-[16/9] bg-gray-100">' +
+                    '<img src="' + imgSrc + '" alt="' + place.name + '" class="w-full h-full object-cover" />' +
+                '</div>' +
+                '<p class="text-sm text-[#4A5568] leading-relaxed">' + place.desc + '</p>' +
+                '<div class="flex flex-wrap items-center gap-3 pt-1">' +
+                    '<a href="' + place.mapUrl + '" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-[#F5B438] hover:bg-[#E5A122] text-[#1E2530] text-xs font-bold no-underline shadow-xs transition-colors">' +
+                        '<i class="fa-solid fa-map-location-dot"></i>' +
+                        '<span>Open in Google Maps</span>' +
+                    '</a>' +
+                '</div>';
+            openGuideModal();
+        });
+    });
+
+    document.querySelectorAll('[data-guide-open]').forEach(function(el) {
+        el.addEventListener('click', function(e) {
+            e.preventDefault();
+            const groupKey = el.getAttribute('data-guide-open');
+            const group = GUIDE_GROUPS[groupKey];
+            if (!group || !modalBody) return;
+            modalSubtitle.textContent = group.subtitle;
+            modalTitle.textContent = group.title;
+            modalBody.innerHTML = group.keys.map(function(key) {
+                const p = GUIDE_PLACES[key];
+                const imgSrc = getImgSrcForKey(key);
+                return '<div class="flex flex-col sm:flex-row gap-3.5 p-3 rounded-xl border border-gray-200/80 bg-[#FFFDF8]">' +
+                    '<img src="' + imgSrc + '" alt="' + p.name + '" class="w-full sm:w-28 h-32 sm:h-20 object-cover rounded-lg flex-shrink-0 bg-gray-100" />' +
+                    '<div class="flex-1 min-w-0">' +
+                        '<div class="flex items-center justify-between gap-2 mb-1">' +
+                            '<h4 class="font-brand-serif text-base font-bold text-[#14233C] m-0">' + p.name + '</h4>' +
+                            '<span class="text-[10px] font-semibold px-2 py-0.5 rounded-full bg-[#FEF4E0] text-[#9A6518] flex-shrink-0">' + p.category + '</span>' +
+                        '</div>' +
+                        '<p class="text-xs text-[#5D6B78] leading-relaxed mb-2">' + p.desc + '</p>' +
+                        '<a href="' + p.mapUrl + '" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs font-semibold text-[#9A6518] hover:text-[#14233C] no-underline">' +
+                            '<i class="fa-solid fa-location-dot"></i>' +
+                            '<span>View on Google Maps</span>' +
+                        '</a>' +
+                    '</div>' +
+                '</div>';
+            }).join('');
+            openGuideModal();
+        });
+    });
+
+    if (closeBtn) closeBtn.addEventListener('click', closeGuideModal);
+    if (modal) {
+        modal.addEventListener('click', function(e) {
+            if (e.target === modal) closeGuideModal();
+        });
+    }
+    document.addEventListener('keydown', function(e) {
+        if (e.key === 'Escape' && modal && !modal.classList.contains('hidden')) {
+            closeGuideModal();
+        }
+    });
+})();
+</script>
 </main>
 
 <!-- Back to Top Button -->
