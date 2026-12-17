@@ -59,18 +59,9 @@ $isCalendar = ($currentPage === 'Calendar.php');
     <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8">
         <div class="flex items-center justify-between h-20">
             <!-- Brand Logo -->
-            <a href="./" class="flex items-center gap-2.5 sm:gap-3 group no-underline">
-                <div class="w-20 h-14 sm:w-24 sm:h-16 md:w-[116px] md:h-[74px] flex-shrink-0 transition-transform duration-300 group-hover:scale-105">
-                    <img src="./assect/logo/auro_moon_logo_sm.png?v=3" alt="Auro Moon Logo" width="116" height="74" class="w-full h-full object-contain" />
-                </div>
-                <div class="flex flex-col">
-                    <span class="font-brand-serif text-xl sm:text-2xl md:text-[26px] font-bold italic text-[#1A2839] tracking-tight leading-none">
-                        Auro Moon
-                    </span>
-                    <span class="text-[8.5px] sm:text-[9.5px] uppercase font-semibold text-[#1A2839] tracking-[0.28em] mt-1 leading-none">
-                        RESIDENCY
-                    </span>
-                </div>
+            <a href="./" class="flex items-center gap-2 sm:gap-2.5 group no-underline flex-shrink-0">
+                <img src="./assect/logo/auro_moon_logo_sm.png?v=3" alt="Auro Moon Logo" width="76" height="48" class="h-10 sm:h-12 md:h-14 w-auto object-contain flex-shrink-0 transition-transform duration-300 group-hover:scale-105" />
+                <img src="./assect/logo/auro_moon_wordmark.png?v=1" alt="Auro Moon Residency" width="218" height="40" class="h-7 sm:h-9 md:h-10 w-auto object-contain flex-shrink-0" />
             </a>
 
             <!-- Desktop Navigation -->
@@ -155,12 +146,9 @@ $isCalendar = ($currentPage === 'Calendar.php');
         <div>
             <!-- Header -->
             <div class="flex items-center justify-between pb-5 border-b border-gray-100">
-                <div class="flex items-center gap-2.5">
-                    <img src="./assect/logo/auro_moon_logo_sm.png?v=3" alt="Auro Moon" width="64" height="42" class="w-16 h-11 object-contain" />
-                    <div>
-                        <div class="font-brand-serif text-lg font-bold italic text-[#1A2839] leading-tight">Auro Moon</div>
-                        <div class="text-[8px] uppercase font-semibold text-[#1A2839] tracking-[0.25em]">RESIDENCY</div>
-                    </div>
+                <div class="flex items-center gap-2">
+                    <img src="./assect/logo/auro_moon_logo_sm.png?v=3" alt="Auro Moon Logo" width="56" height="36" class="h-9 w-auto object-contain flex-shrink-0" />
+                    <img src="./assect/logo/auro_moon_wordmark.png?v=1" alt="Auro Moon Residency" width="150" height="28" class="h-7 w-auto object-contain flex-shrink-0" />
                 </div>
                 <button id="closeMobileMenu" aria-label="Close Navigation Menu" class="text-gray-500 hover:text-gray-800 text-2xl focus:outline-none p-1">
                     <i class="fas fa-times"></i>
