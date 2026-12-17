@@ -166,7 +166,7 @@ if (isset($_POST['submit']) || isset($_POST['ajax'])) {
                 $mail->Body    = '
                     <div style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto; border: 1px solid #e5e7eb; border-radius: 12px; overflow: hidden;">
                         <div style="background-color: #194643; color: #ffffff; padding: 20px 24px;">
-                            <h2 style="margin: 0; font-size: 20px;">New Booking Request — Auro Moon Residency</h2>
+                            <h2 style="margin: 0; font-size: 20px;">New Booking Request â€” Auro Moon Residency</h2>
                             <p style="margin: 4px 0 0; font-size: 13px; color: #d1fae5;">Submitted on ' . date('d M Y, h:i A') . ' IST</p>
                         </div>
                         <div style="padding: 24px; background-color: #ffffff;">
@@ -209,7 +209,7 @@ if (isset($_POST['submit']) || isset($_POST['ajax'])) {
     <meta charset="UTF-8" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="shortcut icon" href="./assect/logo/auro_moon_logo.png" type="image/png">
+    <link rel="shortcut icon" href="./assect/logo/auro_moon_logo.png?v=2" type="image/png">
     <title>Book Stay | Homestay in Pondicherry Near Auroville | Auro Moon</title>
     <meta name="description" content="Reserve your peaceful homestay near Auroville and Pondicherry at Auro Moon Residency. Select check-in/check-out dates and submit your entire-property booking request." />
     <meta name="robots" content="index, follow" />
@@ -919,7 +919,7 @@ if (isset($_POST['submit']) || isset($_POST['ajax'])) {
                 if (!file) return;
                 if (fileNameLabel) fileNameLabel.textContent = file.name;
                 const sizeInMB = (file.size / (1024 * 1024)).toFixed(2);
-                if (fileSizeText) fileSizeText.textContent = sizeInMB + ' MB • Ready';
+                if (fileSizeText) fileSizeText.textContent = sizeInMB + ' MB â€¢ Ready';
                 const fileTypeIcon = document.getElementById('fileTypeIcon');
                 if (fileTypeIcon) {
                     if (file.type && file.type.startsWith('image/')) {

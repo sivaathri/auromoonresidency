@@ -27,7 +27,7 @@
       ]
     }
     </script>
-    <link rel="shortcut icon" href="./assect/logo/auro_moon_logo.png" type="image/png">
+    <link rel="shortcut icon" href="./assect/logo/auro_moon_logo.png?v=2" type="image/png">
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
