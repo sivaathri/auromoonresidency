@@ -188,7 +188,7 @@
     }
     </script>
 
-    <link rel="shortcut icon" href="./assect/logo/auro_moon_logo_sm.png?v=4" type="image/png">
+    <link rel="shortcut icon" href="./assect/logo/favicon.png?v=2" type="image/png">
     <link rel="preload" as="image" href="./assect/images/herobg3.jpg" imagesrcset="./assect/images/herobg3-sm.jpg 768w, ./assect/images/herobg3.jpg 1440w" imagesizes="100vw" fetchpriority="high">
     
     <!-- Google Fonts -->
