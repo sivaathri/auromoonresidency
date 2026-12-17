@@ -498,7 +498,7 @@ img {
 .gold-btn,
 .gold-btn:link,
 .gold-btn:visited {
-    background-color: #E5A93C !important;
+    background-color: #E59F1E !important;
     color: #1e170d !important;
     text-decoration: none !important;
     transition: all 0.25s ease;
@@ -550,14 +550,14 @@ img {
 }
 
 /* Universal attribute selectors to catch any Tailwind styled gold anchor */
-a[class*="bg-[#E5A93C]"]:hover,
-a[class*="bg-[#E5A93C]"]:hover *,
+a[class*="bg-[#E59F1E]"]:hover,
+a[class*="bg-[#E59F1E]"]:hover *,
 a[class*="bg-[#d69829]"]:hover,
 a[class*="bg-[#d69829]"]:hover *,
-a[class*="bg-[#F5B438]"]:hover,
-a[class*="bg-[#F5B438]"]:hover *,
-a[class*="bg-[#DE9E36]"]:hover,
-a[class*="bg-[#DE9E36]"]:hover * {
+a[class*="bg-[#ECA520]"]:hover,
+a[class*="bg-[#ECA520]"]:hover *,
+a[class*="bg-[#DC961A]"]:hover,
+a[class*="bg-[#DC961A]"]:hover * {
     text-decoration: none !important;
 }
 
@@ -577,8 +577,8 @@ a[class*="text-[#1e170d]"]:hover,
 a[class*="text-[#1e170d]"]:hover *,
 a[class*="text-[#1E2530]"]:hover,
 a[class*="text-[#1E2530]"]:hover *,
-a[class*="text-[#1A2839]"]:hover,
-a[class*="text-[#1A2839]"]:hover * {
+a[class*="text-[#084D28]"]:hover,
+a[class*="text-[#084D28]"]:hover * {
     color: #1a140c !important;
     text-decoration: none !important;
 }

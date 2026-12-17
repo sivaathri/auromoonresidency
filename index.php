@@ -218,7 +218,7 @@
         border-radius: 9999px;
       }
       ::-webkit-scrollbar-thumb:hover {
-        background: #DE9E36;
+        background: #DC961A;
       }
       * {
         scrollbar-width: thin;
@@ -252,7 +252,7 @@
       .amenities-book-btn,
       .amenities-book-btn:link,
       .amenities-book-btn:visited {
-        color: #1A2839 !important;
+        color: #084D28 !important;
         text-decoration: none !important;
       }
       .amenities-book-btn:hover,
@@ -619,7 +619,7 @@
                 </div>
 
                 <!-- CTA Button -->
-                <a href="./BookingPage.php" class="hero-book-btn inline-flex items-center gap-3 px-8 py-3.5 bg-[#E5A93C] hover:bg-[#d69829] text-[#FFFDF7] font-semibold text-base sm:text-lg rounded-xl shadow-[0_4px_20px_rgba(229,169,60,0.4)] hover:shadow-[0_6px_25px_rgba(229,169,60,0.55)] hover:-translate-y-0.5 transition-all duration-200 no-underline font-brand-sans group select-none">
+                <a href="./BookingPage.php" class="hero-book-btn inline-flex items-center gap-3 px-8 py-3.5 bg-[#E59F1E] hover:bg-[#d69829] text-[#FFFDF7] font-semibold text-base sm:text-lg rounded-xl shadow-[0_4px_20px_rgba(229,169,60,0.4)] hover:shadow-[0_6px_25px_rgba(229,169,60,0.55)] hover:-translate-y-0.5 transition-all duration-200 no-underline font-brand-sans group select-none">
                     <span>Book Your Stay</span>
                     <i class="fa-solid fa-arrow-right-long text-base transition-transform duration-200 group-hover:translate-x-1"></i>
                 </a>
@@ -647,7 +647,7 @@
                 <!-- Feature 1: Entire Property -->
                 <div class="flex flex-col items-center text-center px-4 py-4 md:py-2">
                     <div class="w-12 h-12 flex items-center justify-center mb-2.5">
-                        <svg class="w-8 h-8" viewBox="0 0 24 24" fill="none" stroke="#DE9E36" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                        <svg class="w-8 h-8" viewBox="0 0 24 24" fill="none" stroke="#DC961A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
                             <path d="M3 10.5L12 3l9 7.5"/>
                             <path d="M5 9.5V20a1 1 0 001 1h12a1 1 0 001-1V9.5"/>
                             <path d="M19 7V4h-3v1.5"/>
@@ -660,9 +660,9 @@
                 <!-- Feature 2: Prime Location -->
                 <div class="flex flex-col items-center text-center px-4 py-4 md:py-2">
                     <div class="w-12 h-12 flex items-center justify-center mb-2.5">
-                        <svg class="w-8 h-8" viewBox="0 0 24 24" fill="none" stroke="#DE9E36" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                        <svg class="w-8 h-8" viewBox="0 0 24 24" fill="none" stroke="#DC961A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
                             <path d="M12 21s7-6.5 7-12a7 7 0 10-14 0c0 5.5 7 12 7 12z"/>
-                            <circle cx="12" cy="9" r="2.5" fill="#DE9E36"/>
+                            <circle cx="12" cy="9" r="2.5" fill="#DC961A"/>
                         </svg>
                     </div>
                     <h2 class="font-bold text-[#1C2530] text-sm md:text-base leading-tight mb-1 font-brand-sans">Prime Location</h2>
@@ -672,7 +672,7 @@
                 <!-- Feature 3: Fully Furnished -->
                 <div class="flex flex-col items-center text-center px-4 py-4 md:py-2">
                     <div class="w-12 h-12 flex items-center justify-center mb-2.5">
-                        <svg class="w-8 h-8" viewBox="0 0 24 24" fill="none" stroke="#DE9E36" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                        <svg class="w-8 h-8" viewBox="0 0 24 24" fill="none" stroke="#DC961A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
                             <path d="M20 9V7a2 2 0 00-2-2H6a2 2 0 00-2 2v2"/>
                             <path d="M2 13v5a1 1 0 001 1h1v1a1 1 0 002 0v-1h12v1a1 1 0 002 0v-1h1a1 1 0 001-1v-5a3 3 0 00-3-3H5a3 3 0 00-3 3z"/>
                             <path d="M4 14h16"/>
@@ -685,7 +685,7 @@
                 <!-- Feature 4: Safe & Secure -->
                 <div class="flex flex-col items-center text-center px-4 py-4 md:py-2">
                     <div class="w-12 h-12 flex items-center justify-center mb-2.5">
-                        <svg class="w-8 h-8" viewBox="0 0 24 24" fill="none" stroke="#DE9E36" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                        <svg class="w-8 h-8" viewBox="0 0 24 24" fill="none" stroke="#DC961A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
                             <path d="M12 3s7 2.5 7 8c0 5.5-3.5 9-7 10-3.5-1-7-4.5-7-10 0-5.5 7-8 7-8z"/>
                             <path d="M9 12l2 2 4-4"/>
                         </svg>
@@ -729,17 +729,17 @@
                 <!-- Right Content Column -->
                 <div class="lg:col-span-6 pl-0 lg:pl-6">
                     <!-- Kicker -->
-                    <p class="text-[#9A6518] text-xs md:text-sm font-semibold tracking-[0.24em] uppercase mb-2.5 select-none font-brand-sans">
+                    <p class="text-[#A6680E] text-xs md:text-sm font-semibold tracking-[0.24em] uppercase mb-2.5 select-none font-brand-sans">
                         ABOUT
                     </p>
 
                     <!-- Title -->
-                    <h2 class="font-brand-serif text-3xl sm:text-4xl md:text-5xl font-bold text-[#1A2839] leading-[1.18] mb-4">
+                    <h2 class="font-brand-serif text-3xl sm:text-4xl md:text-5xl font-bold text-[#084D28] leading-[1.18] mb-4">
                         A Comfortable Homestay<br>in Pondicherry Near Auroville
                     </h2>
 
                     <!-- Golden Underline -->
-                    <div class="w-12 h-1 bg-[#DE9E36] rounded-full mb-6"></div>
+                    <div class="w-12 h-1 bg-[#DC961A] rounded-full mb-6"></div>
 
                     <!-- Description -->
                     <p class="text-[#556270] text-base md:text-lg leading-relaxed mb-8 font-normal font-brand-sans">
@@ -747,7 +747,7 @@
                     </p>
 
                     <!-- CTA Button -->
-                    <a href="./BookingPage.php" class="about-book-btn inline-flex items-center gap-3 px-7 sm:px-8 py-3.5 sm:py-4 bg-[#E5A93C] hover:bg-[#d69829] text-[#1a140c] font-semibold text-sm sm:text-base rounded-xl shadow-md hover:shadow-xl hover:-translate-y-0.5 transition-all duration-200 no-underline font-brand-sans group select-none">
+                    <a href="./BookingPage.php" class="about-book-btn inline-flex items-center gap-3 px-7 sm:px-8 py-3.5 sm:py-4 bg-[#E59F1E] hover:bg-[#d69829] text-[#1a140c] font-semibold text-sm sm:text-base rounded-xl shadow-md hover:shadow-xl hover:-translate-y-0.5 transition-all duration-200 no-underline font-brand-sans group select-none">
                         <i class="fa-regular fa-calendar-days text-base"></i>
                         <span>Book Your Stay</span>
                         <i class="fa-solid fa-arrow-right-long text-sm transition-transform duration-200 group-hover:translate-x-1"></i>
@@ -764,19 +764,19 @@
             <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-5 mb-7 sm:mb-9">
                 <!-- Title & Kicker -->
                 <div>
-                    <p class="text-[#9A6518] text-xs sm:text-sm font-bold tracking-[0.24em] uppercase mb-2 select-none">
+                    <p class="text-[#A6680E] text-xs sm:text-sm font-bold tracking-[0.24em] uppercase mb-2 select-none">
                         GALLERY
                     </p>
-                    <h2 class="font-brand-serif text-3xl sm:text-4xl md:text-5xl font-bold text-[#1A2839] leading-tight">
+                    <h2 class="font-brand-serif text-3xl sm:text-4xl md:text-5xl font-bold text-[#084D28] leading-tight">
                         Take a Look Inside
                     </h2>
                     <!-- Golden Underline Bar -->
-                    <div class="w-12 h-1 bg-[#DE9E36] rounded-full mt-3"></div>
+                    <div class="w-12 h-1 bg-[#DC961A] rounded-full mt-3"></div>
                 </div>
 
                 <!-- View Full Gallery CTA Button -->
                 <div class="flex-shrink-0">
-                    <a href="./Photos.php" class="inline-flex items-center gap-2.5 px-6 sm:px-7 py-2.5 sm:py-3 rounded-xl border-2 border-[#DE9E36] bg-transparent hover:bg-[#DE9E36] text-[#1A2839] hover:text-[#1a140c] font-semibold text-sm sm:text-base shadow-sm hover:shadow-md transition-all duration-300 no-underline group select-none">
+                    <a href="./Photos.php" class="inline-flex items-center gap-2.5 px-6 sm:px-7 py-2.5 sm:py-3 rounded-xl border-2 border-[#DC961A] bg-transparent hover:bg-[#DC961A] text-[#084D28] hover:text-[#1a140c] font-semibold text-sm sm:text-base shadow-sm hover:shadow-md transition-all duration-300 no-underline group select-none">
                         <span>View Full Gallery</span>
                         <i class="fa-solid fa-arrow-right text-sm transition-transform duration-300 group-hover:translate-x-1"></i>
                     </a>
@@ -855,19 +855,19 @@
             <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-5 mb-10 sm:mb-12">
                 <!-- Title & Kicker -->
                 <div>
-                    <p class="text-[#9A6518] text-xs sm:text-sm font-bold tracking-[0.24em] uppercase mb-2 select-none">
+                    <p class="text-[#A6680E] text-xs sm:text-sm font-bold tracking-[0.24em] uppercase mb-2 select-none">
                         AMENITIES
                     </p>
-                    <h2 class="font-brand-serif text-3xl sm:text-4xl md:text-5xl font-bold text-[#1A2839] leading-tight">
+                    <h2 class="font-brand-serif text-3xl sm:text-4xl md:text-5xl font-bold text-[#084D28] leading-tight">
                         Thoughtful Comforts for Your Stay
                     </h2>
                     <!-- Golden Underline Bar -->
-                    <div class="w-12 h-1 bg-[#DE9E36] rounded-full mt-3"></div>
+                    <div class="w-12 h-1 bg-[#DC961A] rounded-full mt-3"></div>
                 </div>
 
                 <!-- Book Your Stay CTA Button -->
                 <div class="flex-shrink-0">
-                    <a href="./BookingPage.php" class="amenities-book-btn inline-flex items-center gap-2.5 px-6 sm:px-7 py-2.5 sm:py-3 rounded-xl border-2 border-[#DE9E36] bg-transparent hover:bg-[#DE9E36] text-[#1A2839] hover:text-[#1a140c] font-semibold text-sm sm:text-base shadow-sm hover:shadow-md transition-all duration-300 no-underline group select-none">
+                    <a href="./BookingPage.php" class="amenities-book-btn inline-flex items-center gap-2.5 px-6 sm:px-7 py-2.5 sm:py-3 rounded-xl border-2 border-[#DC961A] bg-transparent hover:bg-[#DC961A] text-[#084D28] hover:text-[#1a140c] font-semibold text-sm sm:text-base shadow-sm hover:shadow-md transition-all duration-300 no-underline group select-none">
                         <span>Book Your Stay</span>
                         <i class="fa-solid fa-arrow-right text-sm transition-transform duration-300 group-hover:translate-x-1"></i>
                     </a>
@@ -877,11 +877,11 @@
             <!-- Amenities Grid -->
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
                 <!-- Amenity 1: Free Wi-Fi -->
-                <div class="group relative p-6 sm:p-7 rounded-2xl bg-[#FCFBF8] hover:bg-white border border-[#ECE5D8] hover:border-[#DE9E36]/70 shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 flex flex-col items-start">
-                    <div class="w-14 h-14 rounded-2xl bg-[#FAF3E7] group-hover:bg-[#DE9E36] text-[#DE9E36] group-hover:text-white flex items-center justify-center mb-5 transition-all duration-300 shadow-sm">
+                <div class="group relative p-6 sm:p-7 rounded-2xl bg-[#FCFBF8] hover:bg-white border border-[#ECE5D8] hover:border-[#DC961A]/70 shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 flex flex-col items-start">
+                    <div class="w-14 h-14 rounded-2xl bg-[#FAF3E7] group-hover:bg-[#DC961A] text-[#DC961A] group-hover:text-white flex items-center justify-center mb-5 transition-all duration-300 shadow-sm">
                         <i class="fa-solid fa-wifi text-2xl"></i>
                     </div>
-                    <h3 class="font-brand-sans font-bold text-lg text-[#1A2839] group-hover:text-[#DE9E36] transition-colors duration-200 mb-2">
+                    <h3 class="font-brand-sans font-bold text-lg text-[#084D28] group-hover:text-[#DC961A] transition-colors duration-200 mb-2">
                         Free High-Speed Wi-Fi
                     </h3>
                     <p class="text-sm text-[#556270] leading-relaxed">
@@ -890,11 +890,11 @@
                 </div>
 
                 <!-- Amenity 2: Cooking Facilities -->
-                <div class="group relative p-6 sm:p-7 rounded-2xl bg-[#FCFBF8] hover:bg-white border border-[#ECE5D8] hover:border-[#DE9E36]/70 shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 flex flex-col items-start">
-                    <div class="w-14 h-14 rounded-2xl bg-[#FAF3E7] group-hover:bg-[#DE9E36] text-[#DE9E36] group-hover:text-white flex items-center justify-center mb-5 transition-all duration-300 shadow-sm">
+                <div class="group relative p-6 sm:p-7 rounded-2xl bg-[#FCFBF8] hover:bg-white border border-[#ECE5D8] hover:border-[#DC961A]/70 shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 flex flex-col items-start">
+                    <div class="w-14 h-14 rounded-2xl bg-[#FAF3E7] group-hover:bg-[#DC961A] text-[#DC961A] group-hover:text-white flex items-center justify-center mb-5 transition-all duration-300 shadow-sm">
                         <i class="fa-solid fa-utensils text-2xl"></i>
                     </div>
-                    <h3 class="font-brand-sans font-bold text-lg text-[#1A2839] group-hover:text-[#DE9E36] transition-colors duration-200 mb-2">
+                    <h3 class="font-brand-sans font-bold text-lg text-[#084D28] group-hover:text-[#DC961A] transition-colors duration-200 mb-2">
                         Equipped Kitchen
                     </h3>
                     <p class="text-sm text-[#556270] leading-relaxed">
@@ -903,11 +903,11 @@
                 </div>
 
                 <!-- Amenity 3: TV & Entertainment -->
-                <div class="group relative p-6 sm:p-7 rounded-2xl bg-[#FCFBF8] hover:bg-white border border-[#ECE5D8] hover:border-[#DE9E36]/70 shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 flex flex-col items-start">
-                    <div class="w-14 h-14 rounded-2xl bg-[#FAF3E7] group-hover:bg-[#DE9E36] text-[#DE9E36] group-hover:text-white flex items-center justify-center mb-5 transition-all duration-300 shadow-sm">
+                <div class="group relative p-6 sm:p-7 rounded-2xl bg-[#FCFBF8] hover:bg-white border border-[#ECE5D8] hover:border-[#DC961A]/70 shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 flex flex-col items-start">
+                    <div class="w-14 h-14 rounded-2xl bg-[#FAF3E7] group-hover:bg-[#DC961A] text-[#DC961A] group-hover:text-white flex items-center justify-center mb-5 transition-all duration-300 shadow-sm">
                         <i class="fa-solid fa-tv text-2xl"></i>
                     </div>
-                    <h3 class="font-brand-sans font-bold text-lg text-[#1A2839] group-hover:text-[#DE9E36] transition-colors duration-200 mb-2">
+                    <h3 class="font-brand-sans font-bold text-lg text-[#084D28] group-hover:text-[#DC961A] transition-colors duration-200 mb-2">
                         Smart TV & Media
                     </h3>
                     <p class="text-sm text-[#556270] leading-relaxed">
@@ -916,11 +916,11 @@
                 </div>
 
                 <!-- Amenity 4: Air Conditioning -->
-                <div class="group relative p-6 sm:p-7 rounded-2xl bg-[#FCFBF8] hover:bg-white border border-[#ECE5D8] hover:border-[#DE9E36]/70 shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 flex flex-col items-start">
-                    <div class="w-14 h-14 rounded-2xl bg-[#FAF3E7] group-hover:bg-[#DE9E36] text-[#DE9E36] group-hover:text-white flex items-center justify-center mb-5 transition-all duration-300 shadow-sm">
+                <div class="group relative p-6 sm:p-7 rounded-2xl bg-[#FCFBF8] hover:bg-white border border-[#ECE5D8] hover:border-[#DC961A]/70 shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 flex flex-col items-start">
+                    <div class="w-14 h-14 rounded-2xl bg-[#FAF3E7] group-hover:bg-[#DC961A] text-[#DC961A] group-hover:text-white flex items-center justify-center mb-5 transition-all duration-300 shadow-sm">
                         <i class="fa-solid fa-snowflake text-2xl"></i>
                     </div>
-                    <h3 class="font-brand-sans font-bold text-lg text-[#1A2839] group-hover:text-[#DE9E36] transition-colors duration-200 mb-2">
+                    <h3 class="font-brand-sans font-bold text-lg text-[#084D28] group-hover:text-[#DC961A] transition-colors duration-200 mb-2">
                         Air Conditioning
                     </h3>
                     <p class="text-sm text-[#556270] leading-relaxed">
@@ -929,11 +929,11 @@
                 </div>
 
                 <!-- Amenity 5: Cab Rental -->
-                <div class="group relative p-6 sm:p-7 rounded-2xl bg-[#FCFBF8] hover:bg-white border border-[#ECE5D8] hover:border-[#DE9E36]/70 shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 flex flex-col items-start">
-                    <div class="w-14 h-14 rounded-2xl bg-[#FAF3E7] group-hover:bg-[#DE9E36] text-[#DE9E36] group-hover:text-white flex items-center justify-center mb-5 transition-all duration-300 shadow-sm">
+                <div class="group relative p-6 sm:p-7 rounded-2xl bg-[#FCFBF8] hover:bg-white border border-[#ECE5D8] hover:border-[#DC961A]/70 shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 flex flex-col items-start">
+                    <div class="w-14 h-14 rounded-2xl bg-[#FAF3E7] group-hover:bg-[#DC961A] text-[#DC961A] group-hover:text-white flex items-center justify-center mb-5 transition-all duration-300 shadow-sm">
                         <i class="fa-solid fa-car text-2xl"></i>
                     </div>
-                    <h3 class="font-brand-sans font-bold text-lg text-[#1A2839] group-hover:text-[#DE9E36] transition-colors duration-200 mb-2">
+                    <h3 class="font-brand-sans font-bold text-lg text-[#084D28] group-hover:text-[#DC961A] transition-colors duration-200 mb-2">
                         Cab & Travel Support
                     </h3>
                     <p class="text-sm text-[#556270] leading-relaxed">
@@ -942,11 +942,11 @@
                 </div>
 
                 <!-- Amenity 6: Laundry Service -->
-                <div class="group relative p-6 sm:p-7 rounded-2xl bg-[#FCFBF8] hover:bg-white border border-[#ECE5D8] hover:border-[#DE9E36]/70 shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 flex flex-col items-start">
-                    <div class="w-14 h-14 rounded-2xl bg-[#FAF3E7] group-hover:bg-[#DE9E36] text-[#DE9E36] group-hover:text-white flex items-center justify-center mb-5 transition-all duration-300 shadow-sm">
+                <div class="group relative p-6 sm:p-7 rounded-2xl bg-[#FCFBF8] hover:bg-white border border-[#ECE5D8] hover:border-[#DC961A]/70 shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 flex flex-col items-start">
+                    <div class="w-14 h-14 rounded-2xl bg-[#FAF3E7] group-hover:bg-[#DC961A] text-[#DC961A] group-hover:text-white flex items-center justify-center mb-5 transition-all duration-300 shadow-sm">
                         <i class="fa-solid fa-shirt text-2xl"></i>
                     </div>
-                    <h3 class="font-brand-sans font-bold text-lg text-[#1A2839] group-hover:text-[#DE9E36] transition-colors duration-200 mb-2">
+                    <h3 class="font-brand-sans font-bold text-lg text-[#084D28] group-hover:text-[#DC961A] transition-colors duration-200 mb-2">
                         Laundry Facilities
                     </h3>
                     <p class="text-sm text-[#556270] leading-relaxed">
@@ -955,11 +955,11 @@
                 </div>
 
                 <!-- Amenity 7: Attentive Hospitality -->
-                <div class="group relative p-6 sm:p-7 rounded-2xl bg-[#FCFBF8] hover:bg-white border border-[#ECE5D8] hover:border-[#DE9E36]/70 shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 flex flex-col items-start">
-                    <div class="w-14 h-14 rounded-2xl bg-[#FAF3E7] group-hover:bg-[#DE9E36] text-[#DE9E36] group-hover:text-white flex items-center justify-center mb-5 transition-all duration-300 shadow-sm">
+                <div class="group relative p-6 sm:p-7 rounded-2xl bg-[#FCFBF8] hover:bg-white border border-[#ECE5D8] hover:border-[#DC961A]/70 shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 flex flex-col items-start">
+                    <div class="w-14 h-14 rounded-2xl bg-[#FAF3E7] group-hover:bg-[#DC961A] text-[#DC961A] group-hover:text-white flex items-center justify-center mb-5 transition-all duration-300 shadow-sm">
                         <i class="fa-solid fa-bell-concierge text-2xl"></i>
                     </div>
-                    <h3 class="font-brand-sans font-bold text-lg text-[#1A2839] group-hover:text-[#DE9E36] transition-colors duration-200 mb-2">
+                    <h3 class="font-brand-sans font-bold text-lg text-[#084D28] group-hover:text-[#DC961A] transition-colors duration-200 mb-2">
                         Attentive Hospitality
                     </h3>
                     <p class="text-sm text-[#556270] leading-relaxed">
@@ -968,11 +968,11 @@
                 </div>
 
                 <!-- Amenity 8: Safe Stay & First Aid -->
-                <div class="group relative p-6 sm:p-7 rounded-2xl bg-[#FCFBF8] hover:bg-white border border-[#ECE5D8] hover:border-[#DE9E36]/70 shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 flex flex-col items-start">
-                    <div class="w-14 h-14 rounded-2xl bg-[#FAF3E7] group-hover:bg-[#DE9E36] text-[#DE9E36] group-hover:text-white flex items-center justify-center mb-5 transition-all duration-300 shadow-sm">
+                <div class="group relative p-6 sm:p-7 rounded-2xl bg-[#FCFBF8] hover:bg-white border border-[#ECE5D8] hover:border-[#DC961A]/70 shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 flex flex-col items-start">
+                    <div class="w-14 h-14 rounded-2xl bg-[#FAF3E7] group-hover:bg-[#DC961A] text-[#DC961A] group-hover:text-white flex items-center justify-center mb-5 transition-all duration-300 shadow-sm">
                         <i class="fa-solid fa-shield-halved text-2xl"></i>
                     </div>
-                    <h3 class="font-brand-sans font-bold text-lg text-[#1A2839] group-hover:text-[#DE9E36] transition-colors duration-200 mb-2">
+                    <h3 class="font-brand-sans font-bold text-lg text-[#084D28] group-hover:text-[#DC961A] transition-colors duration-200 mb-2">
                         Safe Stay & First Aid
                     </h3>
                     <p class="text-sm text-[#556270] leading-relaxed">
@@ -981,11 +981,11 @@
                 </div>
 
                 <!-- Amenity 9: Swimming Pool -->
-                <div class="group relative p-6 sm:p-7 rounded-2xl bg-[#FCFBF8] hover:bg-white border border-[#ECE5D8] hover:border-[#DE9E36]/70 shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 flex flex-col items-start">
-                    <div class="w-14 h-14 rounded-2xl bg-[#FAF3E7] group-hover:bg-[#DE9E36] text-[#DE9E36] group-hover:text-white flex items-center justify-center mb-5 transition-all duration-300 shadow-sm">
+                <div class="group relative p-6 sm:p-7 rounded-2xl bg-[#FCFBF8] hover:bg-white border border-[#ECE5D8] hover:border-[#DC961A]/70 shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 flex flex-col items-start">
+                    <div class="w-14 h-14 rounded-2xl bg-[#FAF3E7] group-hover:bg-[#DC961A] text-[#DC961A] group-hover:text-white flex items-center justify-center mb-5 transition-all duration-300 shadow-sm">
                         <i class="fa-solid fa-person-swimming text-2xl"></i>
                     </div>
-                    <h3 class="font-brand-sans font-bold text-lg text-[#1A2839] group-hover:text-[#DE9E36] transition-colors duration-200 mb-2">
+                    <h3 class="font-brand-sans font-bold text-lg text-[#084D28] group-hover:text-[#DC961A] transition-colors duration-200 mb-2">
                         Swimming Pool
                     </h3>
                     <p class="text-sm text-[#556270] leading-relaxed">
@@ -1045,17 +1045,17 @@ if (!function_exists('getHighResImg')) {
         <!-- Section Header Row -->
         <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-5">
             <div>
-                <p class="text-[#9A6518] text-xs sm:text-sm font-bold tracking-[0.24em] uppercase mb-2 select-none">
+                <p class="text-[#A6680E] text-xs sm:text-sm font-bold tracking-[0.24em] uppercase mb-2 select-none">
                     LOCAL GUIDE
                 </p>
-                <h2 class="font-brand-serif text-3xl sm:text-4xl md:text-5xl font-bold text-[#1A2839] leading-tight">
+                <h2 class="font-brand-serif text-3xl sm:text-4xl md:text-5xl font-bold text-[#084D28] leading-tight">
                     Things to Do in Auroville & Pondicherry
                 </h2>
-                <div class="w-12 h-1 bg-[#DE9E36] rounded-full mt-3"></div>
+                <div class="w-12 h-1 bg-[#DC961A] rounded-full mt-3"></div>
             </div>
 
             <div class="flex-shrink-0">
-                <a href="./BookingPage.php" class="amenities-book-btn inline-flex items-center gap-2.5 px-6 sm:px-7 py-2.5 sm:py-3 rounded-xl border-2 border-[#DE9E36] bg-transparent hover:bg-[#DE9E36] text-[#1A2839] hover:text-[#1a140c] font-semibold text-sm sm:text-base shadow-sm hover:shadow-md transition-all duration-300 no-underline group select-none">
+                <a href="./BookingPage.php" class="amenities-book-btn inline-flex items-center gap-2.5 px-6 sm:px-7 py-2.5 sm:py-3 rounded-xl border-2 border-[#DC961A] bg-transparent hover:bg-[#DC961A] text-[#084D28] hover:text-[#1a140c] font-semibold text-sm sm:text-base shadow-sm hover:shadow-md transition-all duration-300 no-underline group select-none">
                     <span>Plan Your Trip</span>
                     <i class="fa-solid fa-arrow-right text-sm transition-transform duration-300 group-hover:translate-x-1"></i>
                 </a>
@@ -1097,14 +1097,14 @@ if (!function_exists('getHighResImg')) {
                             <div class="w-11 h-11 rounded-full bg-[#FEF4E0] text-[#E69B19] flex items-center justify-center text-lg mb-2 shadow-2xs">
                                 <i class="fa-solid fa-leaf"></i>
                             </div>
-                            <h3 class="font-brand-serif text-xl sm:text-2xl font-bold text-[#14233C] leading-tight mb-1.5">
+                            <h3 class="font-brand-serif text-xl sm:text-2xl font-bold text-[#084D28] leading-tight mb-1.5">
                                 Auroville Highlights
                             </h3>
                             <p class="text-xs text-[#5D6B78] leading-relaxed font-normal">
                                 Spiritual landmarks, sound gardens and artisan bakeries in a peaceful community.
                             </p>
                         </div>
-                        <a href="#auroville-places" data-guide-open="auroville" class="inline-flex items-center gap-1.5 px-4 sm:px-5 py-2 rounded-full bg-[#F5B438] hover:bg-[#E5A122] text-[#1E2530] text-xs font-semibold shadow-2xs hover:shadow-xs transition-all duration-200 no-underline mt-3 group/btn select-none">
+                        <a href="#auroville-places" data-guide-open="auroville" class="inline-flex items-center gap-1.5 px-4 sm:px-5 py-2 rounded-full bg-[#ECA520] hover:bg-[#D68E14] text-[#1E2530] text-xs font-semibold shadow-2xs hover:shadow-xs transition-all duration-200 no-underline mt-3 group/btn select-none">
                             <span>Explore Auroville</span>
                             <i class="fa-solid fa-arrow-right text-[11px] transition-transform duration-200 group-hover/btn:translate-x-0.5"></i>
                         </a>
@@ -1115,12 +1115,12 @@ if (!function_exists('getHighResImg')) {
                 <div id="auroville-places" class="mb-5">
                     <div class="flex items-center justify-between mb-3">
                         <div class="flex items-center gap-2">
-                            <i class="fa-solid fa-location-dot text-[#F5B438] text-base"></i>
-                            <h4 class="font-brand-serif text-base sm:text-lg font-bold text-[#14233C]">
+                            <i class="fa-solid fa-location-dot text-[#ECA520] text-base"></i>
+                            <h4 class="font-brand-serif text-base sm:text-lg font-bold text-[#084D28]">
                                 Top Places to Visit in Auroville
                             </h4>
                         </div>
-                        <a href="#auroville-places" data-guide-open="auroville-places" class="text-xs font-semibold text-[#9A6518] hover:text-[#784c0e] py-1.5 px-1 inline-flex items-center gap-1 no-underline transition-colors">
+                        <a href="#auroville-places" data-guide-open="auroville-places" class="text-xs font-semibold text-[#A6680E] hover:text-[#784c0e] py-1.5 px-1 inline-flex items-center gap-1 no-underline transition-colors">
                             <span>View All</span>
                             <i class="fa-solid fa-arrow-right text-[10px]"></i>
                         </a>
@@ -1133,8 +1133,8 @@ if (!function_exists('getHighResImg')) {
                                 <img src="<?= getHighResImg('place_matrimandir.jpg', 'https://images.unsplash.com/photo-1582510003544-4d00b7f74220?w=800&auto=format&fit=crop&q=85') ?>" alt="Matrimandir" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
                             </div>
                             <div class="py-1.5 px-1 bg-white border-t border-gray-100 flex items-center justify-center gap-1 text-center">
-                                <i class="fa-solid fa-location-dot text-[#F5B438] text-[9px] flex-shrink-0"></i>
-                                <span class="text-[10px] sm:text-[11px] font-semibold text-[#182638] truncate">Matrimandir</span>
+                                <i class="fa-solid fa-location-dot text-[#ECA520] text-[9px] flex-shrink-0"></i>
+                                <span class="text-[10px] sm:text-[11px] font-semibold text-[#084D28] truncate">Matrimandir</span>
                             </div>
                         </a>
 
@@ -1144,8 +1144,8 @@ if (!function_exists('getHighResImg')) {
                                 <img src="<?= getHighResImg('place_swaram.jpg', 'https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=800&auto=format&fit=crop&q=85') ?>" alt="Swaram Sound Garden" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
                             </div>
                             <div class="py-1.5 px-1 bg-white border-t border-gray-100 flex items-center justify-center gap-1 text-center">
-                                <i class="fa-solid fa-location-dot text-[#F5B438] text-[9px] flex-shrink-0"></i>
-                                <span class="text-[10px] sm:text-[11px] font-semibold text-[#182638] truncate">Swaram Sound Garden</span>
+                                <i class="fa-solid fa-location-dot text-[#ECA520] text-[9px] flex-shrink-0"></i>
+                                <span class="text-[10px] sm:text-[11px] font-semibold text-[#084D28] truncate">Swaram Sound Garden</span>
                             </div>
                         </a>
 
@@ -1155,8 +1155,8 @@ if (!function_exists('getHighResImg')) {
                                 <img src="<?= getHighResImg('place_visitors_centre.jpg', 'https://images.unsplash.com/photo-1590412851493-2720b08e2ef8?w=800&auto=format&fit=crop&q=85') ?>" alt="Visitor's Centre" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
                             </div>
                             <div class="py-1.5 px-1 bg-white border-t border-gray-100 flex items-center justify-center gap-1 text-center">
-                                <i class="fa-solid fa-location-dot text-[#F5B438] text-[9px] flex-shrink-0"></i>
-                                <span class="text-[10px] sm:text-[11px] font-semibold text-[#182638] truncate">Visitor's Centre</span>
+                                <i class="fa-solid fa-location-dot text-[#ECA520] text-[9px] flex-shrink-0"></i>
+                                <span class="text-[10px] sm:text-[11px] font-semibold text-[#084D28] truncate">Visitor's Centre</span>
                             </div>
                         </a>
 
@@ -1166,8 +1166,8 @@ if (!function_exists('getHighResImg')) {
                                 <img src="<?= getHighResImg('place_bamboo_centre.jpg', 'https://images.unsplash.com/photo-1710330758599-c4a3328c4c67?w=800&auto=format&fit=crop&q=85') ?>" alt="Bamboo Centre" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
                             </div>
                             <div class="py-1.5 px-1 bg-white border-t border-gray-100 flex items-center justify-center gap-1 text-center">
-                                <i class="fa-solid fa-location-dot text-[#F5B438] text-[9px] flex-shrink-0"></i>
-                                <span class="text-[10px] sm:text-[11px] font-semibold text-[#182638] truncate">Bamboo Centre</span>
+                                <i class="fa-solid fa-location-dot text-[#ECA520] text-[9px] flex-shrink-0"></i>
+                                <span class="text-[10px] sm:text-[11px] font-semibold text-[#084D28] truncate">Bamboo Centre</span>
                             </div>
                         </a>
 
@@ -1177,8 +1177,8 @@ if (!function_exists('getHighResImg')) {
                                 <img src="<?= getHighResImg('place_serenity_beach.jpg', 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&auto=format&fit=crop&q=85') ?>" alt="Serenity Beach" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
                             </div>
                             <div class="py-1.5 px-1 bg-white border-t border-gray-100 flex items-center justify-center gap-1 text-center">
-                                <i class="fa-solid fa-location-dot text-[#F5B438] text-[9px] flex-shrink-0"></i>
-                                <span class="text-[10px] sm:text-[11px] font-semibold text-[#182638] truncate">Serenity Beach</span>
+                                <i class="fa-solid fa-location-dot text-[#ECA520] text-[9px] flex-shrink-0"></i>
+                                <span class="text-[10px] sm:text-[11px] font-semibold text-[#084D28] truncate">Serenity Beach</span>
                             </div>
                         </a>
                     </div>
@@ -1188,12 +1188,12 @@ if (!function_exists('getHighResImg')) {
                 <div id="auroville-dining">
                     <div class="flex items-center justify-between mb-3">
                         <div class="flex items-center gap-2">
-                            <i class="fa-solid fa-utensils text-[#F5B438] text-base"></i>
-                            <h4 class="font-brand-serif text-base sm:text-lg font-bold text-[#14233C]">
+                            <i class="fa-solid fa-utensils text-[#ECA520] text-base"></i>
+                            <h4 class="font-brand-serif text-base sm:text-lg font-bold text-[#084D28]">
                                 Recommended Cafes & Dining in Auroville
                             </h4>
                         </div>
-                        <a href="#auroville-dining" data-guide-open="auroville-dining" class="text-xs font-semibold text-[#9A6518] hover:text-[#784c0e] py-1.5 px-1 inline-flex items-center gap-1 no-underline transition-colors">
+                        <a href="#auroville-dining" data-guide-open="auroville-dining" class="text-xs font-semibold text-[#A6680E] hover:text-[#784c0e] py-1.5 px-1 inline-flex items-center gap-1 no-underline transition-colors">
                             <span>View All</span>
                             <i class="fa-solid fa-arrow-right text-[10px]"></i>
                         </a>
@@ -1206,7 +1206,7 @@ if (!function_exists('getHighResImg')) {
                                 <img src="<?= getHighResImg('cafe_auroville_bakery.jpg', 'https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=800&auto=format&fit=crop&q=85') ?>" alt="Auroville Bakery" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
                             </div>
                             <div class="py-1.5 px-1 bg-white border-t border-gray-100 text-center">
-                                <span class="text-[10px] sm:text-[11px] font-semibold text-[#182638] truncate block">Auroville Bakery</span>
+                                <span class="text-[10px] sm:text-[11px] font-semibold text-[#084D28] truncate block">Auroville Bakery</span>
                             </div>
                         </a>
 
@@ -1216,7 +1216,7 @@ if (!function_exists('getHighResImg')) {
                                 <img src="<?= getHighResImg('cafe_bread_chocolate.jpg', 'https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=800&auto=format&fit=crop&q=85') ?>" alt="Bread and Chocolate" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
                             </div>
                             <div class="py-1.5 px-1 bg-white border-t border-gray-100 text-center">
-                                <span class="text-[10px] sm:text-[11px] font-semibold text-[#182638] truncate block">Bread and Chocolate</span>
+                                <span class="text-[10px] sm:text-[11px] font-semibold text-[#084D28] truncate block">Bread and Chocolate</span>
                             </div>
                         </a>
 
@@ -1226,7 +1226,7 @@ if (!function_exists('getHighResImg')) {
                                 <img src="<?= getHighResImg('cafe_marcs.jpg', 'https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=800&auto=format&fit=crop&q=85') ?>" alt="Marc's Café" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
                             </div>
                             <div class="py-1.5 px-1 bg-white border-t border-gray-100 text-center">
-                                <span class="text-[10px] sm:text-[11px] font-semibold text-[#182638] truncate block">Marc's Café</span>
+                                <span class="text-[10px] sm:text-[11px] font-semibold text-[#084D28] truncate block">Marc's Café</span>
                             </div>
                         </a>
 
@@ -1236,7 +1236,7 @@ if (!function_exists('getHighResImg')) {
                                 <img src="<?= getHighResImg('cafe_tanto.jpg', 'https://images.unsplash.com/photo-1513104890138-7c749659a591?w=800&auto=format&fit=crop&q=85') ?>" alt="Tanto" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
                             </div>
                             <div class="py-1.5 px-1 bg-white border-t border-gray-100 text-center">
-                                <span class="text-[10px] sm:text-[11px] font-semibold text-[#182638] truncate block">Tanto</span>
+                                <span class="text-[10px] sm:text-[11px] font-semibold text-[#084D28] truncate block">Tanto</span>
                             </div>
                         </a>
 
@@ -1246,7 +1246,7 @@ if (!function_exists('getHighResImg')) {
                                 <img src="<?= getHighResImg('cafe_73.jpg', 'https://images.unsplash.com/photo-1517256064527-09c73fc73e38?w=800&auto=format&fit=crop&q=85') ?>" alt="Café 73" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
                             </div>
                             <div class="py-1.5 px-1 bg-white border-t border-gray-100 text-center">
-                                <span class="text-[10px] sm:text-[11px] font-semibold text-[#182638] truncate block">Café 73</span>
+                                <span class="text-[10px] sm:text-[11px] font-semibold text-[#084D28] truncate block">Café 73</span>
                             </div>
                         </a>
                     </div>
@@ -1283,14 +1283,14 @@ if (!function_exists('getHighResImg')) {
                             <div class="w-11 h-11 rounded-full bg-[#FEF4E0] text-[#E69B19] flex items-center justify-center text-lg mb-2 shadow-2xs">
                                 <i class="fa-solid fa-landmark"></i>
                             </div>
-                            <h3 class="font-brand-serif text-xl sm:text-2xl font-bold text-[#14233C] leading-tight mb-1.5">
+                            <h3 class="font-brand-serif text-xl sm:text-2xl font-bold text-[#084D28] leading-tight mb-1.5">
                                 Pondicherry Highlights
                             </h3>
                             <p class="text-xs text-[#5D6B78] leading-relaxed font-normal">
                                 French colonial lanes, coastal promenades and heritage shrines.
                             </p>
                         </div>
-                        <a href="#pondicherry-places" data-guide-open="pondicherry" class="inline-flex items-center gap-1.5 px-4 sm:px-5 py-2 rounded-full bg-[#F5B438] hover:bg-[#E5A122] text-[#1E2530] text-xs font-semibold shadow-2xs hover:shadow-xs transition-all duration-200 no-underline mt-3 group/btn select-none">
+                        <a href="#pondicherry-places" data-guide-open="pondicherry" class="inline-flex items-center gap-1.5 px-4 sm:px-5 py-2 rounded-full bg-[#ECA520] hover:bg-[#D68E14] text-[#1E2530] text-xs font-semibold shadow-2xs hover:shadow-xs transition-all duration-200 no-underline mt-3 group/btn select-none">
                             <span>Explore Pondicherry</span>
                             <i class="fa-solid fa-arrow-right text-[11px] transition-transform duration-200 group-hover/btn:translate-x-0.5"></i>
                         </a>
@@ -1301,12 +1301,12 @@ if (!function_exists('getHighResImg')) {
                 <div id="pondicherry-places" class="mb-5">
                     <div class="flex items-center justify-between mb-3">
                         <div class="flex items-center gap-2">
-                            <i class="fa-solid fa-location-dot text-[#F5B438] text-base"></i>
-                            <h4 class="font-brand-serif text-base sm:text-lg font-bold text-[#14233C]">
+                            <i class="fa-solid fa-location-dot text-[#ECA520] text-base"></i>
+                            <h4 class="font-brand-serif text-base sm:text-lg font-bold text-[#084D28]">
                                 Top Places to Visit in Pondicherry
                             </h4>
                         </div>
-                        <a href="#pondicherry-places" data-guide-open="pondicherry-places" class="text-xs font-semibold text-[#9A6518] hover:text-[#784c0e] py-1.5 px-1 inline-flex items-center gap-1 no-underline transition-colors">
+                        <a href="#pondicherry-places" data-guide-open="pondicherry-places" class="text-xs font-semibold text-[#A6680E] hover:text-[#784c0e] py-1.5 px-1 inline-flex items-center gap-1 no-underline transition-colors">
                             <span>View All</span>
                             <i class="fa-solid fa-arrow-right text-[10px]"></i>
                         </a>
@@ -1319,8 +1319,8 @@ if (!function_exists('getHighResImg')) {
                                 <img src="<?= getHighResImg('place_promenade_beach.jpg', 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&auto=format&fit=crop&q=85') ?>" alt="Promenade Beach" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
                             </div>
                             <div class="py-1.5 px-1 bg-white border-t border-gray-100 flex items-center justify-center gap-1 text-center">
-                                <i class="fa-solid fa-location-dot text-[#F5B438] text-[9px] flex-shrink-0"></i>
-                                <span class="text-[10px] sm:text-[11px] font-semibold text-[#182638] truncate">Promenade Beach</span>
+                                <i class="fa-solid fa-location-dot text-[#ECA520] text-[9px] flex-shrink-0"></i>
+                                <span class="text-[10px] sm:text-[11px] font-semibold text-[#084D28] truncate">Promenade Beach</span>
                             </div>
                         </a>
 
@@ -1330,8 +1330,8 @@ if (!function_exists('getHighResImg')) {
                                 <img src="<?= getHighResImg('place_french_town.jpg', 'https://images.unsplash.com/photo-1513694203232-719a280e022f?w=800&auto=format&fit=crop&q=85') ?>" alt="White & French Town" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
                             </div>
                             <div class="py-1.5 px-1 bg-white border-t border-gray-100 flex items-center justify-center gap-1 text-center">
-                                <i class="fa-solid fa-location-dot text-[#F5B438] text-[9px] flex-shrink-0"></i>
-                                <span class="text-[10px] sm:text-[11px] font-semibold text-[#182638] truncate">White & French Town</span>
+                                <i class="fa-solid fa-location-dot text-[#ECA520] text-[9px] flex-shrink-0"></i>
+                                <span class="text-[10px] sm:text-[11px] font-semibold text-[#084D28] truncate">White & French Town</span>
                             </div>
                         </a>
 
@@ -1341,8 +1341,8 @@ if (!function_exists('getHighResImg')) {
                                 <img src="<?= getHighResImg('place_church.jpg', 'https://images.unsplash.com/photo-1675427718764-44f43c3deadb?w=800&auto=format&fit=crop&q=85') ?>" alt="Lady of Angels Church" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
                             </div>
                             <div class="py-1.5 px-1 bg-white border-t border-gray-100 flex items-center justify-center gap-1 text-center">
-                                <i class="fa-solid fa-location-dot text-[#F5B438] text-[9px] flex-shrink-0"></i>
-                                <span class="text-[10px] sm:text-[11px] font-semibold text-[#182638] truncate">Lady of Angels Church</span>
+                                <i class="fa-solid fa-location-dot text-[#ECA520] text-[9px] flex-shrink-0"></i>
+                                <span class="text-[10px] sm:text-[11px] font-semibold text-[#084D28] truncate">Lady of Angels Church</span>
                             </div>
                         </a>
 
@@ -1352,8 +1352,8 @@ if (!function_exists('getHighResImg')) {
                                 <img src="<?= getHighResImg('place_temple.jpg', 'https://images.unsplash.com/photo-1582510003544-4d00b7f74220?w=800&auto=format&fit=crop&q=85') ?>" alt="Manakula Vinayagar Temple" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
                             </div>
                             <div class="py-1.5 px-1 bg-white border-t border-gray-100 flex items-center justify-center gap-1 text-center">
-                                <i class="fa-solid fa-location-dot text-[#F5B438] text-[9px] flex-shrink-0"></i>
-                                <span class="text-[10px] sm:text-[11px] font-semibold text-[#182638] truncate">Manakula Vinayagar</span>
+                                <i class="fa-solid fa-location-dot text-[#ECA520] text-[9px] flex-shrink-0"></i>
+                                <span class="text-[10px] sm:text-[11px] font-semibold text-[#084D28] truncate">Manakula Vinayagar</span>
                             </div>
                         </a>
 
@@ -1363,8 +1363,8 @@ if (!function_exists('getHighResImg')) {
                                 <img src="<?= getHighResImg('place_paradise_island.jpg', 'https://images.unsplash.com/photo-1519046904884-53103b34b206?w=800&auto=format&fit=crop&q=85') ?>" alt="Paradise Island" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
                             </div>
                             <div class="py-1.5 px-1 bg-white border-t border-gray-100 flex items-center justify-center gap-1 text-center">
-                                <i class="fa-solid fa-location-dot text-[#F5B438] text-[9px] flex-shrink-0"></i>
-                                <span class="text-[10px] sm:text-[11px] font-semibold text-[#182638] truncate">Paradise Island</span>
+                                <i class="fa-solid fa-location-dot text-[#ECA520] text-[9px] flex-shrink-0"></i>
+                                <span class="text-[10px] sm:text-[11px] font-semibold text-[#084D28] truncate">Paradise Island</span>
                             </div>
                         </a>
                     </div>
@@ -1374,12 +1374,12 @@ if (!function_exists('getHighResImg')) {
                 <div id="pondicherry-dining">
                     <div class="flex items-center justify-between mb-3">
                         <div class="flex items-center gap-2">
-                            <i class="fa-solid fa-utensils text-[#F5B438] text-base"></i>
-                            <h4 class="font-brand-serif text-base sm:text-lg font-bold text-[#14233C]">
+                            <i class="fa-solid fa-utensils text-[#ECA520] text-base"></i>
+                            <h4 class="font-brand-serif text-base sm:text-lg font-bold text-[#084D28]">
                                 Recommended Cafes & Dining in Pondicherry
                             </h4>
                         </div>
-                        <a href="#pondicherry-dining" data-guide-open="pondicherry-dining" class="text-xs font-semibold text-[#9A6518] hover:text-[#784c0e] py-1.5 px-1 inline-flex items-center gap-1 no-underline transition-colors">
+                        <a href="#pondicherry-dining" data-guide-open="pondicherry-dining" class="text-xs font-semibold text-[#A6680E] hover:text-[#784c0e] py-1.5 px-1 inline-flex items-center gap-1 no-underline transition-colors">
                             <span>View All</span>
                             <i class="fa-solid fa-arrow-right text-[10px]"></i>
                         </a>
@@ -1392,7 +1392,7 @@ if (!function_exists('getHighResImg')) {
                                 <img src="<?= getHighResImg('cafe_indian_coffee_house.jpg', 'https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=800&auto=format&fit=crop&q=85') ?>" alt="Indian Coffee House" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
                             </div>
                             <div class="py-1.5 px-1 bg-white border-t border-gray-100 text-center">
-                                <span class="text-[10px] sm:text-[11px] font-semibold text-[#182638] truncate block">Indian Coffee House</span>
+                                <span class="text-[10px] sm:text-[11px] font-semibold text-[#084D28] truncate block">Indian Coffee House</span>
                             </div>
                         </a>
 
@@ -1402,7 +1402,7 @@ if (!function_exists('getHighResImg')) {
                                 <img src="<?= getHighResImg('cafe_surguru.jpg', 'https://images.unsplash.com/photo-1668236543090-82eba5ee5976?w=800&auto=format&fit=crop&q=85') ?>" alt="Surguru" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
                             </div>
                             <div class="py-1.5 px-1 bg-white border-t border-gray-100 text-center">
-                                <span class="text-[10px] sm:text-[11px] font-semibold text-[#182638] truncate block">Surguru</span>
+                                <span class="text-[10px] sm:text-[11px] font-semibold text-[#084D28] truncate block">Surguru</span>
                             </div>
                         </a>
 
@@ -1412,7 +1412,7 @@ if (!function_exists('getHighResImg')) {
                                 <img src="<?= getHighResImg('cafe_bakers_street.jpg', 'https://images.unsplash.com/photo-1509440159596-0249088772ff?w=800&auto=format&fit=crop&q=85') ?>" alt="Baker's Street" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
                             </div>
                             <div class="py-1.5 px-1 bg-white border-t border-gray-100 text-center">
-                                <span class="text-[10px] sm:text-[11px] font-semibold text-[#182638] truncate block">Baker's Street</span>
+                                <span class="text-[10px] sm:text-[11px] font-semibold text-[#084D28] truncate block">Baker's Street</span>
                             </div>
                         </a>
 
@@ -1422,7 +1422,7 @@ if (!function_exists('getHighResImg')) {
                                 <img src="<?= getHighResImg('cafe_coromandel.jpg', 'https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=85') ?>" alt="Coromandel Café" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
                             </div>
                             <div class="py-1.5 px-1 bg-white border-t border-gray-100 text-center">
-                                <span class="text-[10px] sm:text-[11px] font-semibold text-[#182638] truncate block">Coromandel Café</span>
+                                <span class="text-[10px] sm:text-[11px] font-semibold text-[#084D28] truncate block">Coromandel Café</span>
                             </div>
                         </a>
 
@@ -1432,7 +1432,7 @@ if (!function_exists('getHighResImg')) {
                                 <img src="<?= getHighResImg('cafe_kamatchi_mess.jpg', 'https://images.unsplash.com/photo-1610057099431-d73a1c9d2f2f?w=800&auto=format&fit=crop&q=85') ?>" alt="Hotel Kamatchi Mess" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
                             </div>
                             <div class="py-1.5 px-1 bg-white border-t border-gray-100 text-center">
-                                <span class="text-[10px] sm:text-[11px] font-semibold text-[#182638] truncate block">Hotel Kamatchi Mess</span>
+                                <span class="text-[10px] sm:text-[11px] font-semibold text-[#084D28] truncate block">Hotel Kamatchi Mess</span>
                             </div>
                         </a>
                     </div>
@@ -1447,8 +1447,8 @@ if (!function_exists('getHighResImg')) {
     <div class="bg-white rounded-2xl max-w-2xl w-full max-h-[88vh] overflow-hidden shadow-2xl border border-[#ECE5D8] flex flex-col">
         <div class="flex items-center justify-between px-5 py-4 border-b border-gray-100 bg-[#FFFDF8]">
             <div>
-                <p id="localGuideModalSubtitle" class="text-[11px] font-bold uppercase tracking-widest text-[#9A6518] mb-0.5">Local Guide</p>
-                <h3 id="localGuideModalTitle" class="font-brand-serif text-xl sm:text-2xl font-bold text-[#14233C]">Place Details</h3>
+                <p id="localGuideModalSubtitle" class="text-[11px] font-bold uppercase tracking-widest text-[#A6680E] mb-0.5">Local Guide</p>
+                <h3 id="localGuideModalTitle" class="font-brand-serif text-xl sm:text-2xl font-bold text-[#084D28]">Place Details</h3>
             </div>
             <button type="button" id="closeLocalGuideModal" aria-label="Close Local Guide" class="w-9 h-9 rounded-full bg-gray-100 hover:bg-gray-200 text-gray-600 flex items-center justify-center transition-colors cursor-pointer border-0">
                 <i class="fa-solid fa-xmark"></i>
@@ -1532,7 +1532,7 @@ if (!function_exists('getHighResImg')) {
                 '</div>' +
                 '<p class="text-sm text-[#4A5568] leading-relaxed">' + place.desc + '</p>' +
                 '<div class="flex flex-wrap items-center gap-3 pt-1">' +
-                    '<a href="' + place.mapUrl + '" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-[#F5B438] hover:bg-[#E5A122] text-[#1E2530] text-xs font-bold no-underline shadow-xs transition-colors">' +
+                    '<a href="' + place.mapUrl + '" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-[#ECA520] hover:bg-[#D68E14] text-[#1E2530] text-xs font-bold no-underline shadow-xs transition-colors">' +
                         '<i class="fa-solid fa-map-location-dot"></i>' +
                         '<span>Open in Google Maps</span>' +
                     '</a>' +
@@ -1556,11 +1556,11 @@ if (!function_exists('getHighResImg')) {
                     '<img src="' + imgSrc + '" alt="' + p.name + '" class="w-full sm:w-28 h-32 sm:h-20 object-cover rounded-lg flex-shrink-0 bg-gray-100" />' +
                     '<div class="flex-1 min-w-0">' +
                         '<div class="flex items-center justify-between gap-2 mb-1">' +
-                            '<h4 class="font-brand-serif text-base font-bold text-[#14233C] m-0">' + p.name + '</h4>' +
-                            '<span class="text-[10px] font-semibold px-2 py-0.5 rounded-full bg-[#FEF4E0] text-[#9A6518] flex-shrink-0">' + p.category + '</span>' +
+                            '<h4 class="font-brand-serif text-base font-bold text-[#084D28] m-0">' + p.name + '</h4>' +
+                            '<span class="text-[10px] font-semibold px-2 py-0.5 rounded-full bg-[#FEF4E0] text-[#A6680E] flex-shrink-0">' + p.category + '</span>' +
                         '</div>' +
                         '<p class="text-xs text-[#5D6B78] leading-relaxed mb-2">' + p.desc + '</p>' +
-                        '<a href="' + p.mapUrl + '" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs font-semibold text-[#9A6518] hover:text-[#14233C] no-underline">' +
+                        '<a href="' + p.mapUrl + '" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs font-semibold text-[#A6680E] hover:text-[#084D28] no-underline">' +
                             '<i class="fa-solid fa-location-dot"></i>' +
                             '<span>View on Google Maps</span>' +
                         '</a>' +
@@ -1602,7 +1602,7 @@ if (!function_exists('getHighResImg')) {
         }
         #faq .faq-item.is-open .faq-chevron {
             transform: rotate(180deg);
-            color: #9A6518;
+            color: #A6680E;
         }
         #faq .faq-trigger:focus {
             outline: none;
@@ -1624,22 +1624,22 @@ if (!function_exists('getHighResImg')) {
     </style>
     <div class="max-w-3xl mx-auto px-5 sm:px-8">
         <div class="text-center max-w-xl mx-auto mb-10 sm:mb-12">
-            <p class="text-[#9A6518] text-xs sm:text-sm font-bold tracking-[0.24em] uppercase mb-2 select-none">
+            <p class="text-[#A6680E] text-xs sm:text-sm font-bold tracking-[0.24em] uppercase mb-2 select-none">
                 GUEST INFORMATION
             </p>
-            <h2 class="font-brand-serif text-3xl sm:text-4xl font-bold text-[#1A2839] leading-tight">
+            <h2 class="font-brand-serif text-3xl sm:text-4xl font-bold text-[#084D28] leading-tight">
                 Frequently Asked Questions
             </h2>
-            <div class="w-12 h-1 bg-[#DE9E36] rounded-full mx-auto mt-3.5"></div>
+            <div class="w-12 h-1 bg-[#DC961A] rounded-full mx-auto mt-3.5"></div>
         </div>
 
         <div class="space-y-3" id="faqAccordion">
-            <div class="faq-item is-open rounded-xl bg-white border border-[#ECE5D8] hover:border-[#DE9E36]/50 transition-colors duration-200">
+            <div class="faq-item is-open rounded-xl bg-white border border-[#ECE5D8] hover:border-[#DC961A]/50 transition-colors duration-200">
                 <button type="button" class="faq-trigger w-full flex items-center justify-between gap-4 px-5 py-4 sm:px-6 sm:py-5 text-left cursor-pointer" aria-expanded="true" aria-controls="faq-ans-1">
-                    <span class="font-brand-serif text-base sm:text-lg font-bold text-[#1A2839] leading-snug">
+                    <span class="font-brand-serif text-base sm:text-lg font-bold text-[#084D28] leading-snug">
                         What is Auro Moon Residency?
                     </span>
-                    <i class="faq-chevron fa-solid fa-chevron-down text-xs text-[#9A6518] flex-shrink-0 transition-transform duration-300"></i>
+                    <i class="faq-chevron fa-solid fa-chevron-down text-xs text-[#A6680E] flex-shrink-0 transition-transform duration-300"></i>
                 </button>
                 <div id="faq-ans-1" class="faq-panel">
                     <div class="overflow-hidden">
@@ -1650,12 +1650,12 @@ if (!function_exists('getHighResImg')) {
                 </div>
             </div>
 
-            <div class="faq-item rounded-xl bg-white border border-[#ECE5D8] hover:border-[#DE9E36]/50 transition-colors duration-200">
+            <div class="faq-item rounded-xl bg-white border border-[#ECE5D8] hover:border-[#DC961A]/50 transition-colors duration-200">
                 <button type="button" class="faq-trigger w-full flex items-center justify-between gap-4 px-5 py-4 sm:px-6 sm:py-5 text-left cursor-pointer" aria-expanded="false" aria-controls="faq-ans-2">
-                    <span class="font-brand-serif text-base sm:text-lg font-bold text-[#1A2839] leading-snug">
+                    <span class="font-brand-serif text-base sm:text-lg font-bold text-[#084D28] leading-snug">
                         Where is Auro Moon Residency located?
                     </span>
-                    <i class="faq-chevron fa-solid fa-chevron-down text-xs text-[#9A6518] flex-shrink-0 transition-transform duration-300"></i>
+                    <i class="faq-chevron fa-solid fa-chevron-down text-xs text-[#A6680E] flex-shrink-0 transition-transform duration-300"></i>
                 </button>
                 <div id="faq-ans-2" class="faq-panel">
                     <div class="overflow-hidden">
@@ -1666,60 +1666,60 @@ if (!function_exists('getHighResImg')) {
                 </div>
             </div>
 
-            <div class="faq-item rounded-xl bg-white border border-[#ECE5D8] hover:border-[#DE9E36]/50 transition-colors duration-200">
+            <div class="faq-item rounded-xl bg-white border border-[#ECE5D8] hover:border-[#DC961A]/50 transition-colors duration-200">
                 <button type="button" class="faq-trigger w-full flex items-center justify-between gap-4 px-5 py-4 sm:px-6 sm:py-5 text-left cursor-pointer" aria-expanded="false" aria-controls="faq-ans-3">
-                    <span class="font-brand-serif text-base sm:text-lg font-bold text-[#1A2839] leading-snug">
+                    <span class="font-brand-serif text-base sm:text-lg font-bold text-[#084D28] leading-snug">
                         How can I book a room at Auro Moon Residency?
                     </span>
-                    <i class="faq-chevron fa-solid fa-chevron-down text-xs text-[#9A6518] flex-shrink-0 transition-transform duration-300"></i>
+                    <i class="faq-chevron fa-solid fa-chevron-down text-xs text-[#A6680E] flex-shrink-0 transition-transform duration-300"></i>
                 </button>
                 <div id="faq-ans-3" class="faq-panel">
                     <div class="overflow-hidden">
                         <p class="px-5 sm:px-6 pb-5 text-sm text-[#556270] leading-relaxed m-0">
-                            You can reserve the entire property on our <a href="./BookingPage.php" class="text-[#9A6518] font-semibold underline hover:text-[#1A2839]">Booking Page</a> by selecting check-in and check-out dates, entering guest details, and uploading a valid government ID PDF.
+                            You can reserve the entire property on our <a href="./BookingPage.php" class="text-[#A6680E] font-semibold underline hover:text-[#084D28]">Booking Page</a> by selecting check-in and check-out dates, entering guest details, and uploading a valid government ID PDF.
                         </p>
                     </div>
                 </div>
             </div>
 
-            <div class="faq-item rounded-xl bg-white border border-[#ECE5D8] hover:border-[#DE9E36]/50 transition-colors duration-200">
+            <div class="faq-item rounded-xl bg-white border border-[#ECE5D8] hover:border-[#DC961A]/50 transition-colors duration-200">
                 <button type="button" class="faq-trigger w-full flex items-center justify-between gap-4 px-5 py-4 sm:px-6 sm:py-5 text-left cursor-pointer" aria-expanded="false" aria-controls="faq-ans-4">
-                    <span class="font-brand-serif text-base sm:text-lg font-bold text-[#1A2839] leading-snug">
+                    <span class="font-brand-serif text-base sm:text-lg font-bold text-[#084D28] leading-snug">
                         What types of accommodation are available?
                     </span>
-                    <i class="faq-chevron fa-solid fa-chevron-down text-xs text-[#9A6518] flex-shrink-0 transition-transform duration-300"></i>
+                    <i class="faq-chevron fa-solid fa-chevron-down text-xs text-[#A6680E] flex-shrink-0 transition-transform duration-300"></i>
                 </button>
                 <div id="faq-ans-4" class="faq-panel">
                     <div class="overflow-hidden">
                         <p class="px-5 sm:px-6 pb-5 text-sm text-[#556270] leading-relaxed m-0">
-                            The property features Ground Floor and First Floor 2BHK suites and a Second Floor 3BHK suite, booked exclusively as an entire private homestay for 6 to 12 guests. View spaces in our <a href="./Photos.php" class="text-[#9A6518] font-semibold underline hover:text-[#1A2839]">Photo Gallery</a>.
+                            The property features Ground Floor and First Floor 2BHK suites and a Second Floor 3BHK suite, booked exclusively as an entire private homestay for 6 to 12 guests. View spaces in our <a href="./Photos.php" class="text-[#A6680E] font-semibold underline hover:text-[#084D28]">Photo Gallery</a>.
                         </p>
                     </div>
                 </div>
             </div>
 
-            <div class="faq-item rounded-xl bg-white border border-[#ECE5D8] hover:border-[#DE9E36]/50 transition-colors duration-200">
+            <div class="faq-item rounded-xl bg-white border border-[#ECE5D8] hover:border-[#DC961A]/50 transition-colors duration-200">
                 <button type="button" class="faq-trigger w-full flex items-center justify-between gap-4 px-5 py-4 sm:px-6 sm:py-5 text-left cursor-pointer" aria-expanded="false" aria-controls="faq-ans-5">
-                    <span class="font-brand-serif text-base sm:text-lg font-bold text-[#1A2839] leading-snug">
+                    <span class="font-brand-serif text-base sm:text-lg font-bold text-[#084D28] leading-snug">
                         What are the room prices?
                     </span>
-                    <i class="faq-chevron fa-solid fa-chevron-down text-xs text-[#9A6518] flex-shrink-0 transition-transform duration-300"></i>
+                    <i class="faq-chevron fa-solid fa-chevron-down text-xs text-[#A6680E] flex-shrink-0 transition-transform duration-300"></i>
                 </button>
                 <div id="faq-ans-5" class="faq-panel">
                     <div class="overflow-hidden">
                         <p class="px-5 sm:px-6 pb-5 text-sm text-[#556270] leading-relaxed m-0">
-                            We charge for the entire property: ₹8,000 per night during Off-Peak months and ₹12,000 per night during Peak season (May 01 – June 05 and Dec 15 – Jan 05). See <a href="./OurPrices.php" class="text-[#9A6518] font-semibold underline hover:text-[#1A2839]">Tariff &amp; Plans</a>.
+                            We charge for the entire property: ₹8,000 per night during Off-Peak months and ₹12,000 per night during Peak season (May 01 – June 05 and Dec 15 – Jan 05). See <a href="./OurPrices.php" class="text-[#A6680E] font-semibold underline hover:text-[#084D28]">Tariff &amp; Plans</a>.
                         </p>
                     </div>
                 </div>
             </div>
 
-            <div class="faq-item rounded-xl bg-white border border-[#ECE5D8] hover:border-[#DE9E36]/50 transition-colors duration-200">
+            <div class="faq-item rounded-xl bg-white border border-[#ECE5D8] hover:border-[#DC961A]/50 transition-colors duration-200">
                 <button type="button" class="faq-trigger w-full flex items-center justify-between gap-4 px-5 py-4 sm:px-6 sm:py-5 text-left cursor-pointer" aria-expanded="false" aria-controls="faq-ans-6">
-                    <span class="font-brand-serif text-base sm:text-lg font-bold text-[#1A2839] leading-snug">
+                    <span class="font-brand-serif text-base sm:text-lg font-bold text-[#084D28] leading-snug">
                         What facilities are available?
                     </span>
-                    <i class="faq-chevron fa-solid fa-chevron-down text-xs text-[#9A6518] flex-shrink-0 transition-transform duration-300"></i>
+                    <i class="faq-chevron fa-solid fa-chevron-down text-xs text-[#A6680E] flex-shrink-0 transition-transform duration-300"></i>
                 </button>
                 <div id="faq-ans-6" class="faq-panel">
                     <div class="overflow-hidden">
@@ -1730,44 +1730,44 @@ if (!function_exists('getHighResImg')) {
                 </div>
             </div>
 
-            <div class="faq-item rounded-xl bg-white border border-[#ECE5D8] hover:border-[#DE9E36]/50 transition-colors duration-200">
+            <div class="faq-item rounded-xl bg-white border border-[#ECE5D8] hover:border-[#DC961A]/50 transition-colors duration-200">
                 <button type="button" class="faq-trigger w-full flex items-center justify-between gap-4 px-5 py-4 sm:px-6 sm:py-5 text-left cursor-pointer" aria-expanded="false" aria-controls="faq-ans-7">
-                    <span class="font-brand-serif text-base sm:text-lg font-bold text-[#1A2839] leading-snug">
+                    <span class="font-brand-serif text-base sm:text-lg font-bold text-[#084D28] leading-snug">
                         How can I contact Auro Moon Residency?
                     </span>
-                    <i class="faq-chevron fa-solid fa-chevron-down text-xs text-[#9A6518] flex-shrink-0 transition-transform duration-300"></i>
+                    <i class="faq-chevron fa-solid fa-chevron-down text-xs text-[#A6680E] flex-shrink-0 transition-transform duration-300"></i>
                 </button>
                 <div id="faq-ans-7" class="faq-panel">
                     <div class="overflow-hidden">
                         <p class="px-5 sm:px-6 pb-5 text-sm text-[#556270] leading-relaxed m-0">
-                            Call or WhatsApp us at <a href="tel:8098299921" class="text-[#9A6518] font-semibold underline hover:text-[#1A2839]">+91 80982 99921</a>, email <a href="mailto:info@auromoonresidency.com" class="text-[#9A6518] font-semibold underline hover:text-[#1A2839]">info@auromoonresidency.com</a>, or message us via <a href="./contact-us.php" class="text-[#9A6518] font-semibold underline hover:text-[#1A2839]">Contact Us</a>.
+                            Call or WhatsApp us at <a href="tel:8098299921" class="text-[#A6680E] font-semibold underline hover:text-[#084D28]">+91 80982 99921</a>, email <a href="mailto:info@auromoonresidency.com" class="text-[#A6680E] font-semibold underline hover:text-[#084D28]">info@auromoonresidency.com</a>, or message us via <a href="./contact-us.php" class="text-[#A6680E] font-semibold underline hover:text-[#084D28]">Contact Us</a>.
                         </p>
                     </div>
                 </div>
             </div>
 
-            <div class="faq-item rounded-xl bg-white border border-[#ECE5D8] hover:border-[#DE9E36]/50 transition-colors duration-200">
+            <div class="faq-item rounded-xl bg-white border border-[#ECE5D8] hover:border-[#DC961A]/50 transition-colors duration-200">
                 <button type="button" class="faq-trigger w-full flex items-center justify-between gap-4 px-5 py-4 sm:px-6 sm:py-5 text-left cursor-pointer" aria-expanded="false" aria-controls="faq-ans-8">
-                    <span class="font-brand-serif text-base sm:text-lg font-bold text-[#1A2839] leading-snug">
+                    <span class="font-brand-serif text-base sm:text-lg font-bold text-[#084D28] leading-snug">
                         How can I check room availability?
                     </span>
-                    <i class="faq-chevron fa-solid fa-chevron-down text-xs text-[#9A6518] flex-shrink-0 transition-transform duration-300"></i>
+                    <i class="faq-chevron fa-solid fa-chevron-down text-xs text-[#A6680E] flex-shrink-0 transition-transform duration-300"></i>
                 </button>
                 <div id="faq-ans-8" class="faq-panel">
                     <div class="overflow-hidden">
                         <p class="px-5 sm:px-6 pb-5 text-sm text-[#556270] leading-relaxed m-0">
-                            You can check live booked and open dates on our <a href="./Calendar.php" class="text-[#9A6518] font-semibold underline hover:text-[#1A2839]">Availability Calendar</a> or directly inside the date picker on the <a href="./BookingPage.php" class="text-[#9A6518] font-semibold underline hover:text-[#1A2839]">Booking Page</a>.
+                            You can check live booked and open dates on our <a href="./Calendar.php" class="text-[#A6680E] font-semibold underline hover:text-[#084D28]">Availability Calendar</a> or directly inside the date picker on the <a href="./BookingPage.php" class="text-[#A6680E] font-semibold underline hover:text-[#084D28]">Booking Page</a>.
                         </p>
                     </div>
                 </div>
             </div>
 
-            <div class="faq-item rounded-xl bg-white border border-[#ECE5D8] hover:border-[#DE9E36]/50 transition-colors duration-200">
+            <div class="faq-item rounded-xl bg-white border border-[#ECE5D8] hover:border-[#DC961A]/50 transition-colors duration-200">
                 <button type="button" class="faq-trigger w-full flex items-center justify-between gap-4 px-5 py-4 sm:px-6 sm:py-5 text-left cursor-pointer" aria-expanded="false" aria-controls="faq-ans-9">
-                    <span class="font-brand-serif text-base sm:text-lg font-bold text-[#1A2839] leading-snug">
+                    <span class="font-brand-serif text-base sm:text-lg font-bold text-[#084D28] leading-snug">
                         Is Auro Moon Residency suitable for visitors to Pondicherry?
                     </span>
-                    <i class="faq-chevron fa-solid fa-chevron-down text-xs text-[#9A6518] flex-shrink-0 transition-transform duration-300"></i>
+                    <i class="faq-chevron fa-solid fa-chevron-down text-xs text-[#A6680E] flex-shrink-0 transition-transform duration-300"></i>
                 </button>
                 <div id="faq-ans-9" class="faq-panel">
                     <div class="overflow-hidden">
@@ -1778,17 +1778,17 @@ if (!function_exists('getHighResImg')) {
                 </div>
             </div>
 
-            <div class="faq-item rounded-xl bg-white border border-[#ECE5D8] hover:border-[#DE9E36]/50 transition-colors duration-200">
+            <div class="faq-item rounded-xl bg-white border border-[#ECE5D8] hover:border-[#DC961A]/50 transition-colors duration-200">
                 <button type="button" class="faq-trigger w-full flex items-center justify-between gap-4 px-5 py-4 sm:px-6 sm:py-5 text-left cursor-pointer" aria-expanded="false" aria-controls="faq-ans-10">
-                    <span class="font-brand-serif text-base sm:text-lg font-bold text-[#1A2839] leading-snug">
+                    <span class="font-brand-serif text-base sm:text-lg font-bold text-[#084D28] leading-snug">
                         How can I reach Auro Moon Residency?
                     </span>
-                    <i class="faq-chevron fa-solid fa-chevron-down text-xs text-[#9A6518] flex-shrink-0 transition-transform duration-300"></i>
+                    <i class="faq-chevron fa-solid fa-chevron-down text-xs text-[#A6680E] flex-shrink-0 transition-transform duration-300"></i>
                 </button>
                 <div id="faq-ans-10" class="faq-panel">
                     <div class="overflow-hidden">
                         <p class="px-5 sm:px-6 pb-5 text-sm text-[#556270] leading-relaxed m-0">
-                            Navigate to 92, 12th Cross St, Anna Nagar, Pondicherry, 605013 using the <a href="https://www.google.com/maps/dir/?api=1&destination=92,+12th+Cross+St,+Anna+Nagar,+Pondicherry,+605013" target="_blank" rel="noopener noreferrer" class="text-[#9A6518] font-semibold underline hover:text-[#1A2839]">Google Maps directions link</a>, or reach out for cab and travel support.
+                            Navigate to 92, 12th Cross St, Anna Nagar, Pondicherry, 605013 using the <a href="https://www.google.com/maps/dir/?api=1&destination=92,+12th+Cross+St,+Anna+Nagar,+Pondicherry,+605013" target="_blank" rel="noopener noreferrer" class="text-[#A6680E] font-semibold underline hover:text-[#084D28]">Google Maps directions link</a>, or reach out for cab and travel support.
                         </p>
                     </div>
                 </div>
@@ -1802,8 +1802,8 @@ if (!function_exists('getHighResImg')) {
     <div class="bg-white rounded-2xl max-w-2xl w-full max-h-[88vh] overflow-hidden shadow-2xl border border-[#ECE5D8] flex flex-col">
         <div class="flex items-center justify-between px-5 py-4 border-b border-gray-100 bg-[#FFFDF8]">
             <div>
-                <p id="localGuideModalSubtitle" class="text-[11px] font-bold uppercase tracking-widest text-[#9A6518] mb-0.5">Local Guide</p>
-                <h3 id="localGuideModalTitle" class="font-brand-serif text-xl sm:text-2xl font-bold text-[#14233C]">Place Details</h3>
+                <p id="localGuideModalSubtitle" class="text-[11px] font-bold uppercase tracking-widest text-[#A6680E] mb-0.5">Local Guide</p>
+                <h3 id="localGuideModalTitle" class="font-brand-serif text-xl sm:text-2xl font-bold text-[#084D28]">Place Details</h3>
             </div>
             <button type="button" id="closeLocalGuideModal" aria-label="Close Local Guide" class="w-9 h-9 rounded-full bg-gray-100 hover:bg-gray-200 text-gray-600 flex items-center justify-center transition-colors cursor-pointer border-0">
                 <i class="fa-solid fa-xmark"></i>
@@ -1887,7 +1887,7 @@ if (!function_exists('getHighResImg')) {
                 '</div>' +
                 '<p class="text-sm text-[#4A5568] leading-relaxed">' + place.desc + '</p>' +
                 '<div class="flex flex-wrap items-center gap-3 pt-1">' +
-                    '<a href="' + place.mapUrl + '" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-[#F5B438] hover:bg-[#E5A122] text-[#1E2530] text-xs font-bold no-underline shadow-xs transition-colors">' +
+                    '<a href="' + place.mapUrl + '" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-[#ECA520] hover:bg-[#D68E14] text-[#1E2530] text-xs font-bold no-underline shadow-xs transition-colors">' +
                         '<i class="fa-solid fa-map-location-dot"></i>' +
                         '<span>Open in Google Maps</span>' +
                     '</a>' +
@@ -1911,11 +1911,11 @@ if (!function_exists('getHighResImg')) {
                     '<img src="' + imgSrc + '" alt="' + p.name + '" class="w-full sm:w-28 h-32 sm:h-20 object-cover rounded-lg flex-shrink-0 bg-gray-100" />' +
                     '<div class="flex-1 min-w-0">' +
                         '<div class="flex items-center justify-between gap-2 mb-1">' +
-                            '<h4 class="font-brand-serif text-base font-bold text-[#14233C] m-0">' + p.name + '</h4>' +
-                            '<span class="text-[10px] font-semibold px-2 py-0.5 rounded-full bg-[#FEF4E0] text-[#9A6518] flex-shrink-0">' + p.category + '</span>' +
+                            '<h4 class="font-brand-serif text-base font-bold text-[#084D28] m-0">' + p.name + '</h4>' +
+                            '<span class="text-[10px] font-semibold px-2 py-0.5 rounded-full bg-[#FEF4E0] text-[#A6680E] flex-shrink-0">' + p.category + '</span>' +
                         '</div>' +
                         '<p class="text-xs text-[#5D6B78] leading-relaxed mb-2">' + p.desc + '</p>' +
-                        '<a href="' + p.mapUrl + '" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs font-semibold text-[#9A6518] hover:text-[#14233C] no-underline">' +
+                        '<a href="' + p.mapUrl + '" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs font-semibold text-[#A6680E] hover:text-[#084D28] no-underline">' +
                             '<i class="fa-solid fa-location-dot"></i>' +
                             '<span>View on Google Maps</span>' +
                         '</a>' +
@@ -1942,7 +1942,7 @@ if (!function_exists('getHighResImg')) {
 </main>
 
 <!-- Back to Top Button -->
-<button id="backToTop" aria-label="Back to top" class="fixed bottom-6 right-6 w-11 h-11 flex items-center justify-center bg-[#E5A93C] hover:bg-[#d69829] text-[#1a140c] rounded-full shadow-lg opacity-0 invisible transition-all duration-300 z-50">
+<button id="backToTop" aria-label="Back to top" class="fixed bottom-6 right-6 w-11 h-11 flex items-center justify-center bg-[#E59F1E] hover:bg-[#d69829] text-[#1a140c] rounded-full shadow-lg opacity-0 invisible transition-all duration-300 z-50">
     <i class="fas fa-arrow-up"></i>
 </button>
 

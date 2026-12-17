@@ -165,7 +165,7 @@ if (isset($_POST['submit']) || isset($_POST['ajax'])) {
                 $mail->Subject = 'New Booking Request: ' . $name . ' (' . $dateformt1 . ' to ' . $dateformt2 . ')';
                 $mail->Body    = '
                     <div style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto; border: 1px solid #e5e7eb; border-radius: 12px; overflow: hidden;">
-                        <div style="background-color: #194643; color: #ffffff; padding: 20px 24px;">
+                        <div style="background-color: #084D28; color: #ffffff; padding: 20px 24px;">
                             <h2 style="margin: 0; font-size: 20px;">New Booking Request — Auro Moon Residency</h2>
                             <p style="margin: 4px 0 0; font-size: 13px; color: #d1fae5;">Submitted on ' . date('d M Y, h:i A') . ' IST</p>
                         </div>
@@ -272,7 +272,7 @@ if (isset($_POST['submit']) || isset($_POST['ajax'])) {
 
         /* Luxury Gold Gradient */
         .gold-gradient-text {
-            background: linear-gradient(135deg, #DEAA52 0%, #C59239 50%, #9C6619 100%);
+            background: linear-gradient(135deg, #DEAA52 0%, #C88212 50%, #9C6619 100%);
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
         }
@@ -281,7 +281,7 @@ if (isset($_POST['submit']) || isset($_POST['ajax'])) {
         .gold-btn,
         .gold-btn:link,
         .gold-btn:visited {
-            background-color: #E5A93C !important;
+            background-color: #E59F1E !important;
             color: #1e170d !important;
             text-decoration: none !important;
             transition: all 0.25s ease;
@@ -324,7 +324,7 @@ if (isset($_POST['submit']) || isset($_POST['ajax'])) {
             background: #FAF7F2 !important;
             border: none !important;
             border-radius: 10px !important;
-            color: #14233C !important;
+            color: #084D28 !important;
             font-weight: 700 !important;
             padding: 6px 0 !important;
         }
@@ -335,13 +335,13 @@ if (isset($_POST['submit']) || isset($_POST['ajax'])) {
         .ui-state-default, .ui-widget-content .ui-state-default {
             border: 1px solid transparent !important;
             background: #FAF8F5 !important;
-            color: #14233C !important;
+            color: #084D28 !important;
             text-align: center !important;
             border-radius: 8px !important;
             font-weight: 600 !important;
         }
         .ui-state-hover {
-            background: #16443C !important;
+            background: #084D28 !important;
             color: #ffffff !important;
         }
         .ui-state-active, .ui-widget-content .ui-state-active {
@@ -356,19 +356,19 @@ if (isset($_POST['submit']) || isset($_POST['ajax'])) {
         }
         .available a {
             background-color: #FAF8F5 !important;
-            color: #14233C !important;
+            color: #084D28 !important;
         }
 
         /* Focus rings */
         .booking-input:focus {
             outline: none;
-            border-color: #16443C;
+            border-color: #084D28;
             box-shadow: 0 0 0 3px rgba(22, 68, 60, 0.12);
         }
     </style>
 </head>
 
-<body class="bg-[#FAF6F1] font-brand-sans text-[#142132] antialiased min-h-screen flex flex-col">
+<body class="bg-[#FAF6F1] font-brand-sans text-[#0B3D22] antialiased min-h-screen flex flex-col">
     <?php $skipNavbarAssets = true; include('navbar.php') ?>
 
     <!-- Master Panoramic Booking Section (Exact Reference Mockup Layout) -->
@@ -398,16 +398,16 @@ if (isset($_POST['submit']) || isset($_POST['ajax'])) {
                     
                     <!-- Kicker: PLAN YOUR GETAWAY with gold bar -->
                     <div class="flex items-center gap-3 mb-3.5 sm:mb-4">
-                        <span class="text-[#9A6015] text-xs sm:text-[13px] font-bold tracking-[0.24em] uppercase select-none">
+                        <span class="text-[#A6680E] text-xs sm:text-[13px] font-bold tracking-[0.24em] uppercase select-none">
                             PLAN YOUR GETAWAY
                         </span>
-                        <span class="w-12 h-[1.5px] bg-[#9A6015] rounded-full"></span>
+                        <span class="w-12 h-[1.5px] bg-[#A6680E] rounded-full"></span>
                     </div>
 
                     <!-- Main Hero Title -->
-                    <h1 class="font-brand-serif text-4xl sm:text-5xl md:text-6xl lg:text-[60px] xl:text-[66px] font-bold text-[#112A24] leading-[1.08] mb-4 sm:mb-5 tracking-tight">
+                    <h1 class="font-brand-serif text-4xl sm:text-5xl md:text-6xl lg:text-[60px] xl:text-[66px] font-bold text-[#063A1E] leading-[1.08] mb-4 sm:mb-5 tracking-tight">
                         Reserve Your<br>
-                        <span class="text-[#9A6015]">Peaceful Stay</span>
+                        <span class="text-[#A6680E]">Peaceful Stay</span>
                     </h1>
 
                     <!-- Description -->
@@ -420,38 +420,38 @@ if (isset($_POST['submit']) || isset($_POST['ajax'])) {
                         
                         <!-- Badge 1: Calm Surroundings -->
                         <div class="flex items-center gap-3">
-                            <div class="w-11 h-11 rounded-full bg-[#F3ECE0] border border-[#E6DAC8] text-[#9A6015] flex items-center justify-center flex-shrink-0 shadow-xs">
+                            <div class="w-11 h-11 rounded-full bg-[#F3ECE0] border border-[#E6DAC8] text-[#A6680E] flex items-center justify-center flex-shrink-0 shadow-xs">
                                 <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
                                     <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/>
                                     <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/>
                                 </svg>
                             </div>
-                            <div class="text-[#112A24] text-xs sm:text-[13px] font-bold leading-tight font-brand-sans">
+                            <div class="text-[#063A1E] text-xs sm:text-[13px] font-bold leading-tight font-brand-sans">
                                 Calm<br>Surroundings
                             </div>
                         </div>
 
                         <!-- Badge 2: Clean & Comfortable -->
                         <div class="flex items-center gap-3">
-                            <div class="w-11 h-11 rounded-full bg-[#F3ECE0] border border-[#E6DAC8] text-[#9A6015] flex items-center justify-center flex-shrink-0 shadow-xs">
+                            <div class="w-11 h-11 rounded-full bg-[#F3ECE0] border border-[#E6DAC8] text-[#A6680E] flex items-center justify-center flex-shrink-0 shadow-xs">
                                 <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
                                     <path d="M12 3a9 9 0 0 0 0 18c4.97 0 9-4.03 9-9 0-4.97-4.03-9-9-9Z"/>
                                     <path d="M12 7c-2 2-3 4-3 5a3 3 0 0 0 6 0c0-1-1-3-3-5Z"/>
                                 </svg>
                             </div>
-                            <div class="text-[#112A24] text-xs sm:text-[13px] font-bold leading-tight font-brand-sans">
+                            <div class="text-[#063A1E] text-xs sm:text-[13px] font-bold leading-tight font-brand-sans">
                                 Clean &amp;<br>Comfortable
                             </div>
                         </div>
 
                         <!-- Badge 3: A Memorable Stay Experience -->
                         <div class="flex items-center gap-3">
-                            <div class="w-11 h-11 rounded-full bg-[#F3ECE0] border border-[#E6DAC8] text-[#9A6015] flex items-center justify-center flex-shrink-0 shadow-xs">
+                            <div class="w-11 h-11 rounded-full bg-[#F3ECE0] border border-[#E6DAC8] text-[#A6680E] flex items-center justify-center flex-shrink-0 shadow-xs">
                                 <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
                                     <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/>
                                 </svg>
                             </div>
-                            <div class="text-[#112A24] text-xs sm:text-[13px] font-bold leading-tight font-brand-sans">
+                            <div class="text-[#063A1E] text-xs sm:text-[13px] font-bold leading-tight font-brand-sans">
                                 A Memorable<br>Stay Experience
                             </div>
                         </div>
@@ -468,13 +468,13 @@ if (isset($_POST['submit']) || isset($_POST['ajax'])) {
                         <div class="flex items-center justify-between pb-5 mb-1 gap-4">
                             <!-- Left Title -->
                             <div>
-                                <h2 class="font-brand-serif text-3xl sm:text-[33px] font-bold text-[#112A24] leading-tight tracking-tight">
+                                <h2 class="font-brand-serif text-3xl sm:text-[33px] font-bold text-[#063A1E] leading-tight tracking-tight">
                                     Booking Form
                                 </h2>
                             </div>
                             <!-- Right Golden Leaf & Caption -->
                             <div class="flex items-center gap-2.5 text-right flex-shrink-0">
-                                <div class="text-[#AA6F21]">
+                                <div class="text-[#B87410]">
                                     <svg class="w-6 h-6 sm:w-7 sm:h-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
                                         <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/>
                                         <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/>
@@ -482,7 +482,7 @@ if (isset($_POST['submit']) || isset($_POST['ajax'])) {
                                 </div>
                                 <div class="text-[11px] sm:text-xs text-[#697887] leading-tight text-left">
                                     Your peaceful stay<br>
-                                    <span class="text-[#1B2A36] font-medium">is just a few details away</span>
+                                    <span class="text-[#0B3D22] font-medium">is just a few details away</span>
                                 </div>
                             </div>
                         </div>
@@ -498,24 +498,24 @@ if (isset($_POST['submit']) || isset($_POST['ajax'])) {
                             <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 mb-3.5">
                                 <!-- Full Name -->
                                 <div>
-                                    <label for="name" class="block text-xs font-bold text-[#1E2C3F] mb-1.5">
+                                    <label for="name" class="block text-xs font-bold text-[#084D28] mb-1.5">
                                         Full Name <span class="text-red-500">*</span>
                                     </label>
                                     <div class="relative">
                                         <i class="fa-regular fa-user absolute left-3.5 top-1/2 -translate-y-1/2 text-gray-400 text-xs pointer-events-none"></i>
-                                        <input type="text" id="name" name="name" required placeholder="Enter your full name" pattern="^[A-Za-z ]+$" class="booking-input w-full pl-9 pr-3.5 py-2.5 sm:py-3 rounded-xl border border-[#DFE4EA] bg-white text-xs sm:text-sm text-[#14233C] placeholder-gray-400 transition-all duration-200" />
+                                        <input type="text" id="name" name="name" required placeholder="Enter your full name" pattern="^[A-Za-z ]+$" class="booking-input w-full pl-9 pr-3.5 py-2.5 sm:py-3 rounded-xl border border-[#DFE4EA] bg-white text-xs sm:text-sm text-[#084D28] placeholder-gray-400 transition-all duration-200" />
                                     </div>
                                     <small class="invalid-feedback text-xs text-red-500 hidden mt-1">Please enter your Name correctly (letters only).</small>
                                 </div>
 
                                 <!-- Mobile Number -->
                                 <div>
-                                    <label for="mob" class="block text-xs font-bold text-[#1E2C3F] mb-1.5">
+                                    <label for="mob" class="block text-xs font-bold text-[#084D28] mb-1.5">
                                         Mobile Number <span class="text-red-500">*</span>
                                     </label>
                                     <div class="relative">
                                         <i class="fa-solid fa-phone absolute left-3.5 top-1/2 -translate-y-1/2 text-gray-400 text-xs pointer-events-none"></i>
-                                        <input type="tel" id="mob" name="mobnumber" required placeholder="Enter mobile number" pattern="[6-9]{1}[0-9]{9}" class="booking-input w-full pl-9 pr-3.5 py-2.5 sm:py-3 rounded-xl border border-[#DFE4EA] bg-white text-xs sm:text-sm text-[#14233C] placeholder-gray-400 transition-all duration-200" />
+                                        <input type="tel" id="mob" name="mobnumber" required placeholder="Enter mobile number" pattern="[6-9]{1}[0-9]{9}" class="booking-input w-full pl-9 pr-3.5 py-2.5 sm:py-3 rounded-xl border border-[#DFE4EA] bg-white text-xs sm:text-sm text-[#084D28] placeholder-gray-400 transition-all duration-200" />
                                     </div>
                                     <small class="invalid-feedback text-xs text-red-500 hidden mt-1">Please enter a valid 10-digit mobile number.</small>
                                 </div>
@@ -525,24 +525,24 @@ if (isset($_POST['submit']) || isset($_POST['ajax'])) {
                             <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 mb-3.5">
                                 <!-- Email Address -->
                                 <div>
-                                    <label for="email" class="block text-xs font-bold text-[#1E2C3F] mb-1.5">
+                                    <label for="email" class="block text-xs font-bold text-[#084D28] mb-1.5">
                                         Email Address <span class="text-red-500">*</span>
                                     </label>
                                     <div class="relative">
                                         <i class="fa-regular fa-envelope absolute left-3.5 top-1/2 -translate-y-1/2 text-gray-400 text-xs pointer-events-none"></i>
-                                        <input type="email" id="email" name="email" required placeholder="Enter your email address" class="booking-input w-full pl-9 pr-3.5 py-2.5 sm:py-3 rounded-xl border border-[#DFE4EA] bg-white text-xs sm:text-sm text-[#14233C] placeholder-gray-400 transition-all duration-200" />
+                                        <input type="email" id="email" name="email" required placeholder="Enter your email address" class="booking-input w-full pl-9 pr-3.5 py-2.5 sm:py-3 rounded-xl border border-[#DFE4EA] bg-white text-xs sm:text-sm text-[#084D28] placeholder-gray-400 transition-all duration-200" />
                                     </div>
                                     <small class="invalid-feedback text-xs text-red-500 hidden mt-1">Please enter a valid email address.</small>
                                 </div>
 
                                 <!-- Guests -->
                                 <div>
-                                    <label for="guests" class="block text-xs font-bold text-[#1E2C3F] mb-1.5">
+                                    <label for="guests" class="block text-xs font-bold text-[#084D28] mb-1.5">
                                         Guests <span class="text-red-500">*</span>
                                     </label>
                                     <div class="relative">
                                         <i class="fa-solid fa-users absolute left-3.5 top-1/2 -translate-y-1/2 text-gray-400 text-xs pointer-events-none"></i>
-                                        <select id="guests" name="guests" required class="booking-input w-full pl-9 pr-8 py-2.5 sm:py-3 rounded-xl border border-[#DFE4EA] bg-white text-xs sm:text-sm text-[#14233C] transition-all duration-200 appearance-none cursor-pointer">
+                                        <select id="guests" name="guests" required class="booking-input w-full pl-9 pr-8 py-2.5 sm:py-3 rounded-xl border border-[#DFE4EA] bg-white text-xs sm:text-sm text-[#084D28] transition-all duration-200 appearance-none cursor-pointer">
                                             <option value="" disabled selected>Select number of guests</option>
                                             <option value="1-2 Guests">1 - 2 Guests</option>
                                             <option value="3-4 Guests">3 - 4 Guests</option>
@@ -560,12 +560,12 @@ if (isset($_POST['submit']) || isset($_POST['ajax'])) {
                             <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 mb-3.5">
                                 <!-- Check-In -->
                                 <div>
-                                    <label for="check-in" class="block text-xs font-bold text-[#1E2C3F] mb-1.5">
+                                    <label for="check-in" class="block text-xs font-bold text-[#084D28] mb-1.5">
                                         Check - In <span class="text-red-500">*</span>
                                     </label>
                                     <div class="relative">
                                         <i class="fa-regular fa-calendar absolute left-3.5 top-1/2 -translate-y-1/2 text-gray-400 text-xs pointer-events-none"></i>
-                                        <input type="text" id="check-in" name="checkin" required placeholder="Select check-in date" autocomplete="off" class="checkInDate booking-input w-full pl-9 pr-9 py-2.5 sm:py-3 rounded-xl border border-[#DFE4EA] bg-white text-xs sm:text-sm text-[#14233C] placeholder-gray-400 transition-all duration-200 cursor-pointer" />
+                                        <input type="text" id="check-in" name="checkin" required placeholder="Select check-in date" autocomplete="off" class="checkInDate booking-input w-full pl-9 pr-9 py-2.5 sm:py-3 rounded-xl border border-[#DFE4EA] bg-white text-xs sm:text-sm text-[#084D28] placeholder-gray-400 transition-all duration-200 cursor-pointer" />
                                         <i class="fa-regular fa-calendar-days absolute right-3.5 top-1/2 -translate-y-1/2 text-gray-400 text-xs pointer-events-none"></i>
                                     </div>
                                     <small class="invalid-feedback text-xs text-red-500 hidden mt-1">Please select a Check-In date.</small>
@@ -573,12 +573,12 @@ if (isset($_POST['submit']) || isset($_POST['ajax'])) {
 
                                 <!-- Check-Out -->
                                 <div>
-                                    <label for="check-out" class="block text-xs font-bold text-[#1E2C3F] mb-1.5">
+                                    <label for="check-out" class="block text-xs font-bold text-[#084D28] mb-1.5">
                                         Check - Out <span class="text-red-500">*</span>
                                     </label>
                                     <div class="relative">
                                         <i class="fa-regular fa-calendar absolute left-3.5 top-1/2 -translate-y-1/2 text-gray-400 text-xs pointer-events-none"></i>
-                                        <input type="text" id="check-out" name="checkout" required placeholder="Select check-out date" autocomplete="off" class="checkOutDate booking-input w-full pl-9 pr-9 py-2.5 sm:py-3 rounded-xl border border-[#DFE4EA] bg-white text-xs sm:text-sm text-[#14233C] placeholder-gray-400 transition-all duration-200 cursor-pointer" />
+                                        <input type="text" id="check-out" name="checkout" required placeholder="Select check-out date" autocomplete="off" class="checkOutDate booking-input w-full pl-9 pr-9 py-2.5 sm:py-3 rounded-xl border border-[#DFE4EA] bg-white text-xs sm:text-sm text-[#084D28] placeholder-gray-400 transition-all duration-200 cursor-pointer" />
                                         <i class="fa-regular fa-calendar-days absolute right-3.5 top-1/2 -translate-y-1/2 text-gray-400 text-xs pointer-events-none"></i>
                                     </div>
                                     <small class="invalid-feedback text-xs text-red-500 hidden mt-1">Please select a Check-Out date.</small>
@@ -587,22 +587,22 @@ if (isset($_POST['submit']) || isset($_POST['ajax'])) {
 
                             <!-- Row 4: Identity Document Drag & Drop Zone -->
                             <div class="mb-3">
-                                <label class="block text-xs font-bold text-[#1E2C3F] mb-1.5">
+                                <label class="block text-xs font-bold text-[#084D28] mb-1.5">
                                     Identity Document <span class="text-red-500">*</span>
                                 </label>
                                 
-                                <div id="dropZone" class="relative border border-dashed border-[#D1D8E0] hover:border-[#194643] bg-[#FBFBFC] hover:bg-[#F4F8F6] rounded-2xl p-4 sm:p-5 text-center transition-all duration-200 cursor-pointer group">
+                                <div id="dropZone" class="relative border border-dashed border-[#D1D8E0] hover:border-[#084D28] bg-[#FBFBFC] hover:bg-[#F4F8F6] rounded-2xl p-4 sm:p-5 text-center transition-all duration-200 cursor-pointer group">
                                     <input type="file" id="aad_pdf" name="aad_pdf" required class="absolute inset-0 w-full h-full opacity-0 cursor-pointer z-10" />
                                     
                                     <!-- Default Upload Prompt -->
                                     <div id="dropZonePrompt" class="flex items-center justify-center gap-4 text-left pointer-events-none">
                                         <!-- Soft green circular badge with cloud upload icon -->
-                                        <div class="w-11 h-11 sm:w-12 sm:h-12 rounded-full bg-[#E3ECE7] text-[#194643] flex items-center justify-center text-lg sm:text-xl flex-shrink-0 group-hover:scale-105 transition-transform duration-200 shadow-2xs">
+                                        <div class="w-11 h-11 sm:w-12 sm:h-12 rounded-full bg-[#E3ECE7] text-[#084D28] flex items-center justify-center text-lg sm:text-xl flex-shrink-0 group-hover:scale-105 transition-transform duration-200 shadow-2xs">
                                             <i class="fa-solid fa-cloud-arrow-up"></i>
                                         </div>
                                         <div>
-                                            <div class="text-xs sm:text-[13px] text-[#14233C]">
-                                                <span class="font-bold text-[#14233C] underline underline-offset-2">Click to upload</span> <span class="font-semibold text-gray-500">or drag and drop</span>
+                                            <div class="text-xs sm:text-[13px] text-[#084D28]">
+                                                <span class="font-bold text-[#084D28] underline underline-offset-2">Click to upload</span> <span class="font-semibold text-gray-500">or drag and drop</span>
                                             </div>
                                             <div class="text-[11.5px] text-[#697887] mt-0.5">
                                                 Aadhaar, Driving Licence, Passport, PAN or Voter ID
@@ -616,14 +616,14 @@ if (isset($_POST['submit']) || isset($_POST['ajax'])) {
                                     <!-- Selected File Card with DELETE button -->
                                     <div id="fileSelectedView" class="hidden relative z-20 flex items-center justify-between gap-3 p-3 sm:p-3.5 bg-white rounded-xl border border-[#BCE2CD] shadow-xs text-left">
                                         <div class="flex items-center gap-3 min-w-0">
-                                            <div class="w-10 h-10 rounded-xl bg-emerald-50 text-[#194643] flex items-center justify-center text-lg flex-shrink-0">
+                                            <div class="w-10 h-10 rounded-xl bg-emerald-50 text-[#084D28] flex items-center justify-center text-lg flex-shrink-0">
                                                 <i id="fileTypeIcon" class="fa-solid fa-file-lines"></i>
                                             </div>
                                             <div class="min-w-0">
-                                                <p id="fileNameLabel" class="text-xs sm:text-[13px] font-bold text-[#14233C] truncate max-w-[170px] sm:max-w-[250px]">
+                                                <p id="fileNameLabel" class="text-xs sm:text-[13px] font-bold text-[#084D28] truncate max-w-[170px] sm:max-w-[250px]">
                                                     Document Selected
                                                 </p>
-                                                <p class="text-[11px] text-[#194643] font-semibold flex items-center gap-1.5 mt-0.5">
+                                                <p class="text-[11px] text-[#084D28] font-semibold flex items-center gap-1.5 mt-0.5">
                                                     <i class="fa-solid fa-circle-check text-green-600 text-xs"></i>
                                                     <span id="fileSizeText">Document Attached</span>
                                                 </p>
@@ -642,14 +642,14 @@ if (isset($_POST['submit']) || isset($_POST['ajax'])) {
 
                             <!-- Security Assurance Note -->
                             <div class="flex items-center gap-2 mb-5">
-                                <i class="fa-solid fa-circle-check text-[#194643] text-sm flex-shrink-0"></i>
+                                <i class="fa-solid fa-circle-check text-[#084D28] text-sm flex-shrink-0"></i>
                                 <span class="text-[11px] sm:text-[11.5px] text-[#556372] font-medium leading-tight">
                                     Your documents are secure and will only be used for booking verification.
                                 </span>
                             </div>
 
                             <!-- Submit Button -->
-                            <button type="submit" name="submit" id="confirmBookingBtn" class="w-full py-3.5 sm:py-4 rounded-xl bg-[#194643] hover:bg-[#123533] text-white font-bold text-sm sm:text-[15px] shadow-[0_8px_22px_rgba(25,70,67,0.3)] hover:shadow-[0_12px_28px_rgba(25,70,67,0.45)] hover:-translate-y-0.5 transition-all duration-200 cursor-pointer border-0 flex items-center justify-center gap-2.5 disabled:opacity-75 disabled:cursor-not-allowed">
+                            <button type="submit" name="submit" id="confirmBookingBtn" class="w-full py-3.5 sm:py-4 rounded-xl bg-[#084D28] hover:bg-[#123533] text-white font-bold text-sm sm:text-[15px] shadow-[0_8px_22px_rgba(25,70,67,0.3)] hover:shadow-[0_12px_28px_rgba(25,70,67,0.45)] hover:-translate-y-0.5 transition-all duration-200 cursor-pointer border-0 flex items-center justify-center gap-2.5 disabled:opacity-75 disabled:cursor-not-allowed">
                                 <span id="confirmBtnText">Confirm Booking Request</span>
                                 <i id="confirmBtnIcon" class="fa-solid fa-arrow-right text-xs"></i>
                             </button>
@@ -661,25 +661,25 @@ if (isset($_POST['submit']) || isset($_POST['ajax'])) {
                             <div class="w-16 h-16 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-600 flex items-center justify-center text-3xl mx-auto mb-4 shadow-xs">
                                 <i class="fa-solid fa-circle-check"></i>
                             </div>
-                            <h3 class="font-brand-serif text-2xl sm:text-3xl font-bold text-[#112A24] mb-2">
+                            <h3 class="font-brand-serif text-2xl sm:text-3xl font-bold text-[#063A1E] mb-2">
                                 Booking Request Sent!
                             </h3>
                             <p class="text-xs sm:text-sm text-[#556370] max-w-md mx-auto leading-relaxed mb-6">
-                                Thank you, <strong id="successGuestName" class="text-[#112A24]"><?php echo htmlspecialchars($bookingSummary['name'] ?? 'Guest'); ?></strong>. Your booking request has been placed successfully and sent to our team. We will contact you shortly!
+                                Thank you, <strong id="successGuestName" class="text-[#063A1E]"><?php echo htmlspecialchars($bookingSummary['name'] ?? 'Guest'); ?></strong>. Your booking request has been placed successfully and sent to our team. We will contact you shortly!
                             </p>
 
                             <div class="bg-[#FAF7F2] border border-[#ECE5D8] rounded-2xl p-4 sm:p-5 text-left max-w-md mx-auto mb-6 space-y-2.5 text-xs sm:text-sm">
                                 <div class="flex justify-between gap-3">
                                     <span class="text-[#697887] font-medium">Check-In</span>
-                                    <span id="successCheckIn" class="font-bold text-[#14233C]"><?php echo htmlspecialchars($bookingSummary['checkin'] ?? ''); ?></span>
+                                    <span id="successCheckIn" class="font-bold text-[#084D28]"><?php echo htmlspecialchars($bookingSummary['checkin'] ?? ''); ?></span>
                                 </div>
                                 <div class="flex justify-between gap-3">
                                     <span class="text-[#697887] font-medium">Check-Out</span>
-                                    <span id="successCheckOut" class="font-bold text-[#14233C]"><?php echo htmlspecialchars($bookingSummary['checkout'] ?? ''); ?></span>
+                                    <span id="successCheckOut" class="font-bold text-[#084D28]"><?php echo htmlspecialchars($bookingSummary['checkout'] ?? ''); ?></span>
                                 </div>
                                 <div class="flex justify-between gap-3">
                                     <span class="text-[#697887] font-medium">Guests</span>
-                                    <span id="successGuests" class="font-bold text-[#14233C]"><?php echo htmlspecialchars($bookingSummary['guests'] ?? ''); ?></span>
+                                    <span id="successGuests" class="font-bold text-[#084D28]"><?php echo htmlspecialchars($bookingSummary['guests'] ?? ''); ?></span>
                                 </div>
                             </div>
 
@@ -688,7 +688,7 @@ if (isset($_POST['submit']) || isset($_POST['ajax'])) {
                                     <i class="fa-solid fa-house"></i>
                                     <span>Back to Home</span>
                                 </a>
-                                <button type="button" id="newBookingBtn" class="w-full sm:w-auto px-6 py-3 rounded-xl border-2 border-[#DE9E36] bg-transparent hover:bg-[#FAF3E7] text-[#1A2839] font-semibold text-sm cursor-pointer transition-colors">
+                                <button type="button" id="newBookingBtn" class="w-full sm:w-auto px-6 py-3 rounded-xl border-2 border-[#DC961A] bg-transparent hover:bg-[#FAF3E7] text-[#084D28] font-semibold text-sm cursor-pointer transition-colors">
                                     Make Another Request
                                 </button>
                             </div>
@@ -703,9 +703,9 @@ if (isset($_POST['submit']) || isset($_POST['ajax'])) {
         <!-- Delicate Botanical Foliage Illustration Watermark (Bottom Right) -->
         <div class="absolute bottom-16 right-0 w-64 sm:w-80 pointer-events-none z-0 opacity-25 select-none hidden sm:block">
             <svg viewBox="0 0 300 300" fill="none" class="w-full h-auto" xmlns="http://www.w3.org/2000/svg">
-                <path d="M 300 300 C 240 220 180 160 80 140 C 130 180 200 240 300 300 Z" fill="#AA6F21" />
-                <path d="M 280 230 C 230 170 170 120 70 100 C 120 140 190 200 280 230 Z" fill="#AA6F21" opacity="0.7" />
-                <path d="M 240 180 C 200 130 150 90 60 70 C 110 110 170 160 240 180 Z" fill="#AA6F21" opacity="0.5" />
+                <path d="M 300 300 C 240 220 180 160 80 140 C 130 180 200 240 300 300 Z" fill="#B87410" />
+                <path d="M 280 230 C 230 170 170 120 70 100 C 120 140 190 200 280 230 Z" fill="#B87410" opacity="0.7" />
+                <path d="M 240 180 C 200 130 150 90 60 70 C 110 110 170 160 240 180 Z" fill="#B87410" opacity="0.5" />
             </svg>
         </div>
 
@@ -715,33 +715,33 @@ if (isset($_POST['submit']) || isset($_POST['ajax'])) {
                 
                 <!-- Trust 1: Secure details -->
                 <div class="flex items-center gap-3.5 justify-start md:justify-center md:px-6">
-                    <div class="w-10 h-10 rounded-full bg-[#EAE3D5] text-[#AA6F21] flex items-center justify-center text-base flex-shrink-0">
+                    <div class="w-10 h-10 rounded-full bg-[#EAE3D5] text-[#B87410] flex items-center justify-center text-base flex-shrink-0">
                         <i class="fa-solid fa-shield-halved"></i>
                     </div>
                     <div>
-                        <h4 class="font-brand-serif text-sm sm:text-[15px] font-bold text-[#14233C] leading-snug">Secure details</h4>
+                        <h4 class="font-brand-serif text-sm sm:text-[15px] font-bold text-[#084D28] leading-snug">Secure details</h4>
                         <p class="text-[11px] sm:text-xs text-[#697887]">Your information is safe with us</p>
                     </div>
                 </div>
 
                 <!-- Trust 2: Personal assistance -->
                 <div class="flex items-center gap-3.5 justify-start md:justify-center md:px-6 pt-4 md:pt-0">
-                    <div class="w-10 h-10 rounded-full bg-[#EAE3D5] text-[#AA6F21] flex items-center justify-center text-base flex-shrink-0">
+                    <div class="w-10 h-10 rounded-full bg-[#EAE3D5] text-[#B87410] flex items-center justify-center text-base flex-shrink-0">
                         <i class="fa-solid fa-headphones"></i>
                     </div>
                     <div>
-                        <h4 class="font-brand-serif text-sm sm:text-[15px] font-bold text-[#14233C] leading-snug">Personal assistance</h4>
+                        <h4 class="font-brand-serif text-sm sm:text-[15px] font-bold text-[#084D28] leading-snug">Personal assistance</h4>
                         <p class="text-[11px] sm:text-xs text-[#697887]">We're here to help you</p>
                     </div>
                 </div>
 
                 <!-- Trust 3: Peaceful stay -->
                 <div class="flex items-center gap-3.5 justify-start md:justify-center md:px-6 pt-4 md:pt-0">
-                    <div class="w-10 h-10 rounded-full bg-[#EAE3D5] text-[#AA6F21] flex items-center justify-center text-base flex-shrink-0">
+                    <div class="w-10 h-10 rounded-full bg-[#EAE3D5] text-[#B87410] flex items-center justify-center text-base flex-shrink-0">
                         <i class="fa-solid fa-spa"></i>
                     </div>
                     <div>
-                        <h4 class="font-brand-serif text-sm sm:text-[15px] font-bold text-[#14233C] leading-snug">Peaceful stay</h4>
+                        <h4 class="font-brand-serif text-sm sm:text-[15px] font-bold text-[#084D28] leading-snug">Peaceful stay</h4>
                         <p class="text-[11px] sm:text-xs text-[#697887]">A calm and memorable experience</p>
                     </div>
                 </div>
@@ -934,7 +934,7 @@ if (isset($_POST['submit']) || isset($_POST['ajax'])) {
                 if (dropZonePrompt) dropZonePrompt.classList.add('hidden');
                 if (fileSelectedView) fileSelectedView.classList.remove('hidden');
                 if (dropZone) {
-                    dropZone.classList.add('border-[#194643]', 'bg-[#F4F9F6]');
+                    dropZone.classList.add('border-[#084D28]', 'bg-[#F4F9F6]');
                     dropZone.classList.remove('border-red-400');
                     const err = $(dropZone).next('.invalid-feedback');
                     if (err.length) err.addClass('hidden');
@@ -946,7 +946,7 @@ if (isset($_POST['submit']) || isset($_POST['ajax'])) {
                 if (fileSelectedView) fileSelectedView.classList.add('hidden');
                 if (dropZonePrompt) dropZonePrompt.classList.remove('hidden');
                 if (dropZone) {
-                    dropZone.classList.remove('border-[#194643]', 'bg-[#F4F9F6]', 'border-[#16443C]');
+                    dropZone.classList.remove('border-[#084D28]', 'bg-[#F4F9F6]', 'border-[#084D28]');
                 }
             }
 
@@ -971,7 +971,7 @@ if (isset($_POST['submit']) || isset($_POST['ajax'])) {
                     dropZone.addEventListener(eventName, (e) => {
                         e.preventDefault();
                         e.stopPropagation();
-                        dropZone.classList.add('border-[#194643]', 'bg-[#EBF5F0]');
+                        dropZone.classList.add('border-[#084D28]', 'bg-[#EBF5F0]');
                     }, false);
                 });
 
@@ -979,7 +979,7 @@ if (isset($_POST['submit']) || isset($_POST['ajax'])) {
                     dropZone.addEventListener(eventName, (e) => {
                         e.preventDefault();
                         e.stopPropagation();
-                        dropZone.classList.remove('border-[#194643]', 'bg-[#EBF5F0]');
+                        dropZone.classList.remove('border-[#084D28]', 'bg-[#EBF5F0]');
                     }, false);
                 });
 

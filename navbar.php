@@ -28,12 +28,12 @@ $isCalendar = ($currentPage === 'Calendar.php');
         transition: color 0.25s ease;
     }
     .nav-link-hover:hover {
-        color: #C98B22;
+        color: #C88212;
     }
     .gold-btn,
     .gold-btn:link,
     .gold-btn:visited {
-        background-color: #E5A93C !important;
+        background-color: #E59F1E !important;
         color: #1e170d !important;
         text-decoration: none !important;
         transition: all 0.25s ease;
@@ -68,55 +68,55 @@ $isCalendar = ($currentPage === 'Calendar.php');
             <nav class="hidden lg:flex items-center space-x-7 xl:space-x-9">
                 <!-- Home Link -->
                 <div class="relative py-2 flex flex-col items-center">
-                    <a href="./" class="text-[15px] font-medium transition-colors no-underline <?php echo $isHome ? 'text-[#1A2839] font-semibold' : 'text-gray-700 hover:text-[#C98B22]'; ?>">
+                    <a href="./" class="text-[15px] font-medium transition-colors no-underline <?php echo $isHome ? 'text-[#084D28] font-semibold' : 'text-gray-700 hover:text-[#C88212]'; ?>">
                         Home
                     </a>
                     <?php if ($isHome): ?>
-                        <span class="block w-6 h-[3px] bg-[#E5A93C] rounded-full absolute bottom-0"></span>
+                        <span class="block w-6 h-[3px] bg-[#E59F1E] rounded-full absolute bottom-0"></span>
                     <?php endif; ?>
                 </div>
 
                 <!-- About Link -->
                 <div class="relative py-2 flex flex-col items-center">
-                    <a href="<?php echo $isHome ? '#about' : './#about'; ?>" class="text-[15px] font-medium text-gray-700 hover:text-[#C98B22] transition-colors no-underline">
+                    <a href="<?php echo $isHome ? '#about' : './#about'; ?>" class="text-[15px] font-medium text-gray-700 hover:text-[#C88212] transition-colors no-underline">
                         About
                     </a>
                 </div>
 
                 <!-- Amenities Link -->
                 <div class="relative py-2 flex flex-col items-center">
-                    <a href="<?php echo $isHome ? '#amenities' : './#amenities'; ?>" class="text-[15px] font-medium text-gray-700 hover:text-[#C98B22] transition-colors no-underline">
+                    <a href="<?php echo $isHome ? '#amenities' : './#amenities'; ?>" class="text-[15px] font-medium text-gray-700 hover:text-[#C88212] transition-colors no-underline">
                         Amenities
                     </a>
                 </div>
 
                 <!-- Gallery Link -->
                 <div class="relative py-2 flex flex-col items-center">
-                    <a href="./Photos.php" class="text-[15px] font-medium transition-colors no-underline <?php echo $isGallery ? 'text-[#1A2839] font-semibold' : 'text-gray-700 hover:text-[#C98B22]'; ?>">
+                    <a href="./Photos.php" class="text-[15px] font-medium transition-colors no-underline <?php echo $isGallery ? 'text-[#084D28] font-semibold' : 'text-gray-700 hover:text-[#C88212]'; ?>">
                         Gallery
                     </a>
                     <?php if ($isGallery): ?>
-                        <span class="block w-6 h-[3px] bg-[#E5A93C] rounded-full absolute bottom-0"></span>
+                        <span class="block w-6 h-[3px] bg-[#E59F1E] rounded-full absolute bottom-0"></span>
                     <?php endif; ?>
                 </div>
 
                 <!-- Pricing Link -->
                 <div class="relative py-2 flex flex-col items-center">
-                    <a href="./OurPrices.php" class="text-[15px] font-medium transition-colors no-underline <?php echo $isPrices ? 'text-[#1A2839] font-semibold' : 'text-gray-700 hover:text-[#C98B22]'; ?>">
+                    <a href="./OurPrices.php" class="text-[15px] font-medium transition-colors no-underline <?php echo $isPrices ? 'text-[#084D28] font-semibold' : 'text-gray-700 hover:text-[#C88212]'; ?>">
                         Tariff
                     </a>
                     <?php if ($isPrices): ?>
-                        <span class="block w-6 h-[3px] bg-[#E5A93C] rounded-full absolute bottom-0"></span>
+                        <span class="block w-6 h-[3px] bg-[#E59F1E] rounded-full absolute bottom-0"></span>
                     <?php endif; ?>
                 </div>
 
                 <!-- Contact Link -->
                 <div class="relative py-2 flex flex-col items-center">
-                    <a href="./contact-us.php" class="text-[15px] font-medium transition-colors no-underline <?php echo $isContact ? 'text-[#1A2839] font-semibold' : 'text-gray-700 hover:text-[#C98B22]'; ?>">
+                    <a href="./contact-us.php" class="text-[15px] font-medium transition-colors no-underline <?php echo $isContact ? 'text-[#084D28] font-semibold' : 'text-gray-700 hover:text-[#C88212]'; ?>">
                         Contact
                     </a>
                     <?php if ($isContact): ?>
-                        <span class="block w-6 h-[3px] bg-[#E5A93C] rounded-full absolute bottom-0"></span>
+                        <span class="block w-6 h-[3px] bg-[#E59F1E] rounded-full absolute bottom-0"></span>
                     <?php endif; ?>
                 </div>
             </nav>
@@ -131,7 +131,7 @@ $isCalendar = ($currentPage === 'Calendar.php');
 
             <!-- Mobile & Tablet Hamburger Button -->
             <div class="flex items-center lg:hidden">
-                <button id="mobileMenuBtn" aria-label="Open Navigation Menu" class="p-2 text-gray-800 hover:text-[#C98B22] focus:outline-none">
+                <button id="mobileMenuBtn" aria-label="Open Navigation Menu" class="p-2 text-gray-800 hover:text-[#C88212] focus:outline-none">
                     <i class="fas fa-bars text-2xl"></i>
                 </button>
             </div>
@@ -157,34 +157,34 @@ $isCalendar = ($currentPage === 'Calendar.php');
 
             <!-- Nav Links -->
             <div class="flex flex-col space-y-4 pt-6">
-                <a href="./" class="flex items-center justify-between text-base font-medium text-gray-800 hover:text-[#C98B22] no-underline">
+                <a href="./" class="flex items-center justify-between text-base font-medium text-gray-800 hover:text-[#C88212] no-underline">
                     <span>Home</span>
                     <?php if ($isHome): ?>
-                        <span class="w-2 h-2 rounded-full bg-[#E5A93C]"></span>
+                        <span class="w-2 h-2 rounded-full bg-[#E59F1E]"></span>
                     <?php endif; ?>
                 </a>
-                <a href="<?php echo $isHome ? '#about' : './#about'; ?>" class="text-base font-medium text-gray-800 hover:text-[#C98B22] no-underline">
+                <a href="<?php echo $isHome ? '#about' : './#about'; ?>" class="text-base font-medium text-gray-800 hover:text-[#C88212] no-underline">
                     About
                 </a>
-                <a href="<?php echo $isHome ? '#amenities' : './#amenities'; ?>" class="text-base font-medium text-gray-800 hover:text-[#C98B22] no-underline">
+                <a href="<?php echo $isHome ? '#amenities' : './#amenities'; ?>" class="text-base font-medium text-gray-800 hover:text-[#C88212] no-underline">
                     Amenities
                 </a>
-                <a href="./Photos.php" class="flex items-center justify-between text-base font-medium text-gray-800 hover:text-[#C98B22] no-underline">
+                <a href="./Photos.php" class="flex items-center justify-between text-base font-medium text-gray-800 hover:text-[#C88212] no-underline">
                     <span>Gallery</span>
                     <?php if ($isGallery): ?>
-                        <span class="w-2 h-2 rounded-full bg-[#E5A93C]"></span>
+                        <span class="w-2 h-2 rounded-full bg-[#E59F1E]"></span>
                     <?php endif; ?>
                 </a>
-                <a href="./OurPrices.php" class="flex items-center justify-between text-base font-medium text-gray-800 hover:text-[#C98B22] no-underline">
+                <a href="./OurPrices.php" class="flex items-center justify-between text-base font-medium text-gray-800 hover:text-[#C88212] no-underline">
                     <span>Tariff &amp; Plans</span>
                     <?php if ($isPrices): ?>
-                        <span class="w-2 h-2 rounded-full bg-[#E5A93C]"></span>
+                        <span class="w-2 h-2 rounded-full bg-[#E59F1E]"></span>
                     <?php endif; ?>
                 </a>
-                <a href="./contact-us.php" class="flex items-center justify-between text-base font-medium text-gray-800 hover:text-[#C98B22] no-underline">
+                <a href="./contact-us.php" class="flex items-center justify-between text-base font-medium text-gray-800 hover:text-[#C88212] no-underline">
                     <span>Contact</span>
                     <?php if ($isContact): ?>
-                        <span class="w-2 h-2 rounded-full bg-[#E5A93C]"></span>
+                        <span class="w-2 h-2 rounded-full bg-[#E59F1E]"></span>
                     <?php endif; ?>
                 </a>
             </div>
@@ -197,8 +197,8 @@ $isCalendar = ($currentPage === 'Calendar.php');
                 <span>Book Your Stay</span>
             </a>
             <div class="text-center text-xs text-gray-500 mt-2">
-                <i class="fa-solid fa-phone text-xs mr-1 text-[#E5A93C]"></i>
-                <a href="tel:8098299921" class="text-gray-600 no-underline hover:text-[#C98B22]">+91 80982 99921</a>
+                <i class="fa-solid fa-phone text-xs mr-1 text-[#E59F1E]"></i>
+                <a href="tel:8098299921" class="text-gray-600 no-underline hover:text-[#C88212]">+91 80982 99921</a>
             </div>
         </div>
     </div>

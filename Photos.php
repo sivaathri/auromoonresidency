@@ -72,7 +72,7 @@
     </style>
 </head>
 
-<body class="bg-[#FAF7F2] font-brand-sans text-[#142132] antialiased min-h-screen flex flex-col">
+<body class="bg-[#FAF7F2] font-brand-sans text-[#0B3D22] antialiased min-h-screen flex flex-col">
     <?php $skipNavbarAssets = true; include('navbar.php') ?>
 
     <!-- Fullscreen Lightbox Modal -->
@@ -91,10 +91,10 @@
             <p class="text-[#B88028] text-xs sm:text-sm font-bold tracking-[0.24em] uppercase mb-2 select-none">
                 PHOTO GALLERY
             </p>
-            <h1 class="font-brand-serif text-3xl sm:text-4xl md:text-5xl font-bold text-[#1A2839] leading-tight">
+            <h1 class="font-brand-serif text-3xl sm:text-4xl md:text-5xl font-bold text-[#084D28] leading-tight">
                 Take a Look Inside
             </h1>
-            <div class="w-12 h-1 bg-[#DE9E36] rounded-full mx-auto mt-3 mb-4"></div>
+            <div class="w-12 h-1 bg-[#DC961A] rounded-full mx-auto mt-3 mb-4"></div>
             <p class="text-sm sm:text-base text-[#556270] leading-relaxed">
                 Explore our fully furnished suites, spacious living halls, comfortable bedrooms, and serene surroundings.
             </p>
@@ -105,7 +105,7 @@
             <div class="w-16 h-16 rounded-full bg-[#FAF3E7] border border-[#ECE5D8] text-[#B88028] flex items-center justify-center mx-auto mb-5">
                 <i class="fa-regular fa-images text-2xl"></i>
             </div>
-            <h2 class="font-brand-serif text-2xl sm:text-3xl font-bold text-[#1A2839] mb-2">
+            <h2 class="font-brand-serif text-2xl sm:text-3xl font-bold text-[#084D28] mb-2">
                 Photos Coming Soon
             </h2>
             <p class="text-sm sm:text-base text-[#556270] leading-relaxed max-w-md mx-auto">
@@ -115,7 +115,7 @@
 
         <!-- Book Your Stay CTA Button -->
         <div class="flex justify-center my-8">
-            <a href="./BookingPage.php" class="w-full max-w-[320px] py-4 px-8 bg-[#E5A93C] hover:bg-[#d69829] text-[#1a140c] font-semibold text-base sm:text-lg rounded-xl shadow-[0_4px_20px_rgba(229,169,60,0.4)] hover:shadow-[0_6px_25px_rgba(229,169,60,0.55)] hover:-translate-y-0.5 transition-all duration-200 no-underline inline-flex items-center justify-center gap-3">
+            <a href="./BookingPage.php" class="w-full max-w-[320px] py-4 px-8 bg-[#E59F1E] hover:bg-[#d69829] text-[#1a140c] font-semibold text-base sm:text-lg rounded-xl shadow-[0_4px_20px_rgba(229,169,60,0.4)] hover:shadow-[0_6px_25px_rgba(229,169,60,0.55)] hover:-translate-y-0.5 transition-all duration-200 no-underline inline-flex items-center justify-center gap-3">
                 <i class="fa-regular fa-calendar-days text-lg"></i>
                 <span>Book Your Stay</span>
                 <i class="fa-solid fa-arrow-right-long text-base"></i>

@@ -16,56 +16,10 @@
             
             <!-- Column 1: Brand & Identity (4 Cols on LG) -->
             <div class="lg:col-span-4 flex flex-col items-start">
-                <!-- Golden Crescent Moon & Lotus Logo -->
-                <a href="./" class="inline-flex flex-col items-center group no-underline mb-4">
-                    <svg class="w-20 h-20 transition-transform duration-300 group-hover:scale-105" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <defs>
-                            <linearGradient id="auroGoldGrad" x1="15%" y1="10%" x2="85%" y2="90%">
-                                <stop offset="0%" stop-color="#E9B958" />
-                                <stop offset="45%" stop-color="#D49938" />
-                                <stop offset="100%" stop-color="#9C6619" />
-                            </linearGradient>
-                            <linearGradient id="lotusStrokeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-                                <stop offset="0%" stop-color="#F2CA6D" />
-                                <stop offset="60%" stop-color="#C78E2C" />
-                                <stop offset="100%" stop-color="#8F5A13" />
-                            </linearGradient>
-                            <linearGradient id="lotusPetalFill" x1="0%" y1="0%" x2="0%" y2="100%">
-                                <stop offset="0%" stop-color="#FDF7EA" stop-opacity="0.9" />
-                                <stop offset="100%" stop-color="#F9E8C5" stop-opacity="0.8" />
-                            </linearGradient>
-                        </defs>
-                        <!-- Crescent Moon Cradle -->
-                        <path d="M 28 22 C 16 38 18 68 38 84 C 54 96 74 95 86 86 C 64 92 42 84 34 68 C 26 52 30 36 38 22 C 34 22 30 22 28 22 Z" fill="url(#auroGoldGrad)" />
-                        
-                        <!-- Lotus Blossom inside Crescent -->
-                        <!-- Center Tall Petal -->
-                        <path d="M 55 36 C 55 36 47 48 47 58 C 47 64 50 69 55 71 C 60 69 63 64 63 58 C 63 48 55 36 55 36 Z" fill="url(#lotusPetalFill)" stroke="url(#lotusStrokeGrad)" stroke-width="2" stroke-linejoin="round" />
-                        
-                        <!-- Inner Left Petal -->
-                        <path d="M 52 42 C 43 49 39 57 42 65 C 44 69 49 71 53 71 C 49 66 49 57 52 42 Z" fill="url(#lotusPetalFill)" stroke="url(#lotusStrokeGrad)" stroke-width="1.8" stroke-linejoin="round" />
-                        
-                        <!-- Inner Right Petal -->
-                        <path d="M 58 42 C 67 49 71 57 68 65 C 66 69 61 71 57 71 C 61 66 61 57 58 42 Z" fill="url(#lotusPetalFill)" stroke="url(#lotusStrokeGrad)" stroke-width="1.8" stroke-linejoin="round" />
-                        
-                        <!-- Outer Flared Left Petal -->
-                        <path d="M 43 54 C 34 60 31 67 35 72 C 38 74 44 74 50 71 C 42 70 38 64 43 54 Z" fill="url(#lotusPetalFill)" stroke="url(#lotusStrokeGrad)" stroke-width="1.8" stroke-linejoin="round" />
-                        
-                        <!-- Outer Flared Right Petal -->
-                        <path d="M 67 54 C 76 60 79 67 75 72 C 72 74 66 74 60 71 C 68 70 72 64 67 54 Z" fill="url(#lotusPetalFill)" stroke="url(#lotusStrokeGrad)" stroke-width="1.8" stroke-linejoin="round" />
-                        
-                        <!-- Base Arc -->
-                        <path d="M 38 68 C 46 73 64 73 72 68" stroke="url(#lotusStrokeGrad)" stroke-width="2" stroke-linecap="round" fill="none" />
-                    </svg>
-                    
-                    <div class="flex flex-col items-center mt-2">
-                        <span class="font-brand-serif text-2xl sm:text-[28px] font-bold text-[#182333] tracking-tight leading-none group-hover:text-[#C59239] transition-colors">
-                            Auro Moon
-                        </span>
-                        <span class="text-[10.5px] uppercase font-semibold text-[#182333] tracking-[0.32em] mt-1.5 leading-none">
-                            RESIDENCY
-                        </span>
-                    </div>
+                <!-- Auro Moon Residency Combined Logo -->
+                <a href="./" class="inline-flex flex-col items-center group no-underline mb-5">
+                    <img src="./assect/logo/auro_moon_logo_sm.png?v=4" alt="Auro Moon Residency Emblem" width="140" height="88" class="h-20 w-auto object-contain transition-transform duration-300 group-hover:scale-105" />
+                    <img src="./assect/logo/auro_moon_wordmark.png?v=1" alt="Auro Moon Residency" width="218" height="40" class="h-8 w-auto object-contain mt-1.5" />
                 </a>
 
                 <!-- Bio description -->
@@ -85,27 +39,27 @@
 
             <!-- Column 2: Quick Links (2.5 Cols on LG) -->
             <div class="lg:col-span-2 sm:pl-2 lg:pl-4 xl:pl-8">
-                <h4 class="font-brand-serif text-xl sm:text-[22px] font-bold text-[#182333]">
+                <h4 class="font-brand-serif text-xl sm:text-[22px] font-bold text-[#084D28]">
                     Quick Links
                 </h4>
-                <div class="w-8 h-[2.5px] bg-[#C59239] rounded-full mt-2 mb-6"></div>
+                <div class="w-8 h-[2.5px] bg-[#C88212] rounded-full mt-2 mb-6"></div>
                 
                 <ul class="space-y-2 list-none p-0 m-0">
-                    <li><a href="./" class="inline-block py-1 text-sm text-[#4B5768] hover:text-[#9A6518] transition-colors no-underline">Home</a></li>
-                    <li><a href="./#about" class="inline-block py-1 text-sm text-[#4B5768] hover:text-[#9A6518] transition-colors no-underline">About Us</a></li>
-                    <li><a href="./#amenities" class="inline-block py-1 text-sm text-[#4B5768] hover:text-[#9A6518] transition-colors no-underline">Amenities</a></li>
-                    <li><a href="./Photos.php" class="inline-block py-1 text-sm text-[#4B5768] hover:text-[#9A6518] transition-colors no-underline">Gallery</a></li>
-                    <li><a href="./#explore" class="inline-block py-1 text-sm text-[#4B5768] hover:text-[#9A6518] transition-colors no-underline">Location</a></li>
-                    <li><a href="./contact-us.php" class="inline-block py-1 text-sm text-[#4B5768] hover:text-[#9A6518] transition-colors no-underline">Contact</a></li>
+                    <li><a href="./" class="inline-block py-1 text-sm text-[#4B5768] hover:text-[#A6680E] transition-colors no-underline">Home</a></li>
+                    <li><a href="./#about" class="inline-block py-1 text-sm text-[#4B5768] hover:text-[#A6680E] transition-colors no-underline">About Us</a></li>
+                    <li><a href="./#amenities" class="inline-block py-1 text-sm text-[#4B5768] hover:text-[#A6680E] transition-colors no-underline">Amenities</a></li>
+                    <li><a href="./Photos.php" class="inline-block py-1 text-sm text-[#4B5768] hover:text-[#A6680E] transition-colors no-underline">Gallery</a></li>
+                    <li><a href="./#explore" class="inline-block py-1 text-sm text-[#4B5768] hover:text-[#A6680E] transition-colors no-underline">Location</a></li>
+                    <li><a href="./contact-us.php" class="inline-block py-1 text-sm text-[#4B5768] hover:text-[#A6680E] transition-colors no-underline">Contact</a></li>
                 </ul>
             </div>
 
             <!-- Column 3: Our Amenities (2.8 Cols on LG) -->
             <div class="lg:col-span-3">
-                <h4 class="font-brand-serif text-xl sm:text-[22px] font-bold text-[#182333]">
+                <h4 class="font-brand-serif text-xl sm:text-[22px] font-bold text-[#084D28]">
                     Our Amenities
                 </h4>
-                <div class="w-8 h-[2.5px] bg-[#C59239] rounded-full mt-2 mb-6"></div>
+                <div class="w-8 h-[2.5px] bg-[#C88212] rounded-full mt-2 mb-6"></div>
                 
                 <ul class="space-y-3.5 list-none p-0 m-0">
                     <li class="flex items-center gap-3.5 text-sm text-[#4B5768]">
@@ -145,16 +99,16 @@
 
             <!-- Column 4: Contact Us (3 Cols on LG) -->
             <div class="lg:col-span-3">
-                <h4 class="font-brand-serif text-xl sm:text-[22px] font-bold text-[#182333]">
+                <h4 class="font-brand-serif text-xl sm:text-[22px] font-bold text-[#084D28]">
                     Contact Us
                 </h4>
-                <div class="w-8 h-[2.5px] bg-[#C59239] rounded-full mt-2 mb-6"></div>
+                <div class="w-8 h-[2.5px] bg-[#C88212] rounded-full mt-2 mb-6"></div>
                 
                 <div class="space-y-4">
                     <!-- Phone -->
                     <div class="flex items-center gap-3.5">
                         <i class="fa-solid fa-phone text-[#232F3E] text-sm w-4 text-center"></i>
-                        <a href="tel:8098299921" class="text-sm font-medium text-[#232F3E] hover:text-[#C59239] transition-colors no-underline">
+                        <a href="tel:8098299921" class="text-sm font-medium text-[#232F3E] hover:text-[#C88212] transition-colors no-underline">
                             +91 80982 99921
                         </a>
                     </div>
@@ -162,7 +116,7 @@
                     <!-- Email -->
                     <div class="flex items-center gap-3.5">
                         <i class="fa-regular fa-envelope text-[#232F3E] text-base w-4 text-center"></i>
-                        <a href="mailto:info@auromoonresidency.com" class="text-sm font-medium text-[#232F3E] hover:text-[#C59239] transition-colors no-underline break-all">
+                        <a href="mailto:info@auromoonresidency.com" class="text-sm font-medium text-[#232F3E] hover:text-[#C88212] transition-colors no-underline break-all">
                             info@auromoonresidency.com
                         </a>
                     </div>
