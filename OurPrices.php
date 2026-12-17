@@ -6,7 +6,7 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Tariff &amp; Plans | Pondicherry &amp; Auroville Stay | Auro Moon Residency</title>
-    <meta name="description" content="View transparent entire-property tariffs at Auro Moon Residency in Pondicherry: ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¹8,000/night Off-Peak and ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¹12,000/night Peak season for 6 to 12 guests.">
+    <meta name="description" content="View transparent entire-property tariffs at Auro Moon Residency in Pondicherry: ₹8,000/night Off-Peak and ₹12,000/night Peak season for 6 to 12 guests.">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://www.auromoonresidency.com/OurPrices.php" />
     <meta property="og:type" content="website" />
@@ -85,7 +85,7 @@
                     </p>
 
                     <div class="flex items-baseline gap-1.5 mb-6 pb-6 border-b border-[#ECE5D8]">
-                        <span class="text-3xl sm:text-4xl font-extrabold text-[#1A2839]">ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¹8,000</span>
+                        <span class="text-3xl sm:text-4xl font-extrabold text-[#1A2839]">₹8,000</span>
                         <span class="text-xs sm:text-sm text-[#707D8B] font-medium">/ per night</span>
                     </div>
 
@@ -138,7 +138,7 @@
                     </p>
 
                     <div class="flex items-baseline gap-1.5 mb-6 pb-6 border-b border-[#ECE5D8]">
-                        <span class="text-3xl sm:text-4xl font-extrabold text-[#DE9E36]">ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¹12,000</span>
+                        <span class="text-3xl sm:text-4xl font-extrabold text-[#DE9E36]">₹12,000</span>
                         <span class="text-xs sm:text-sm text-[#707D8B] font-medium">/ per night</span>
                     </div>
 
