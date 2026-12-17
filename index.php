@@ -47,7 +47,7 @@
           "url": "https://www.auromoonresidency.com/",
           "telephone": "+91-8098299921",
           "email": "info@auromoonresidency.com",
-          "priceRange": "Ã¢â€šÂ¹8,000 - Ã¢â€šÂ¹12,000",
+          "priceRange": "ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¹8,000 - ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¹12,000",
           "hasMap": "https://www.google.com/maps/dir/?api=1&destination=92,+12th+Cross+St,+Anna+Nagar,+Pondicherry,+605013",
           "image": [
             {
@@ -139,7 +139,7 @@
               "name": "What are the room prices?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Auro Moon Residency charges for the entire property: Ã¢â€šÂ¹8,000 per night during Off-Peak season and Ã¢â€šÂ¹12,000 per night during Peak season (May 01 Ã¢â‚¬â€œ June 05 and December 15 Ã¢â‚¬â€œ January 05)."
+                "text": "Auro Moon Residency charges for the entire property: ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¹8,000 per night during Off-Peak season and ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¹12,000 per night during Peak season (May 01 ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Å“ June 05 and December 15 ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Å“ January 05)."
               }
             },
             {
@@ -188,7 +188,7 @@
     }
     </script>
 
-    <link rel="shortcut icon" href="./assect/logo/auro_moon_logo_sm.png?v=3" type="image/png">
+    <link rel="shortcut icon" href="./assect/logo/auro_moon_logo_sm.png?v=4" type="image/png">
     <link rel="preload" as="image" href="./assect/images/herobg3.jpg" imagesrcset="./assect/images/herobg3-sm.jpg 768w, ./assect/images/herobg3.jpg 1440w" imagesizes="100vw" fetchpriority="high">
     
     <!-- Google Fonts -->
@@ -743,7 +743,7 @@
 
                     <!-- Description -->
                     <p class="text-[#556270] text-base md:text-lg leading-relaxed mb-8 font-normal font-brand-sans">
-                        Auro Moon Residency is a single-property private homestay located in Anna Nagar, Pondicherry, offering convenient access to both Pondicherry attractions and Auroville. We provide a peaceful, clean, and comfortable stay with modern amenities and a swimming poolÃ¢â‚¬â€ideal for families, couples, and group travelers.
+                        Auro Moon Residency is a single-property private homestay located in Anna Nagar, Pondicherry, offering convenient access to both Pondicherry attractions and Auroville. We provide a peaceful, clean, and comfortable stay with modern amenities and a swimming poolÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Âideal for families, couples, and group travelers.
                     </p>
 
                     <!-- CTA Button -->
@@ -1220,13 +1220,13 @@ if (!function_exists('getHighResImg')) {
                             </div>
                         </a>
 
-                        <!-- Marc's CafÃƒÂ© -->
+                        <!-- Marc's CafÃƒÆ’Ã‚Â© -->
                         <a href="https://www.google.com/maps/search/?api=1&query=Marcs+Cafe+Auroville" target="_blank" rel="noopener noreferrer" data-guide-place="marcs-cafe" class="group flex flex-col rounded-xl overflow-hidden border border-gray-200/90 bg-white shadow-2xs hover:shadow-md hover:-translate-y-0.5 transition-all duration-300 no-underline">
                             <div class="w-full aspect-[16/10] overflow-hidden bg-gray-100">
-                                <img src="<?= getHighResImg('cafe_marcs.jpg', 'https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=800&auto=format&fit=crop&q=85') ?>" alt="Marc's CafÃƒÂ©" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
+                                <img src="<?= getHighResImg('cafe_marcs.jpg', 'https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=800&auto=format&fit=crop&q=85') ?>" alt="Marc's CafÃƒÆ’Ã‚Â©" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
                             </div>
                             <div class="py-1.5 px-1 bg-white border-t border-gray-100 text-center">
-                                <span class="text-[10px] sm:text-[11px] font-semibold text-[#182638] truncate block">Marc's CafÃƒÂ©</span>
+                                <span class="text-[10px] sm:text-[11px] font-semibold text-[#182638] truncate block">Marc's CafÃƒÆ’Ã‚Â©</span>
                             </div>
                         </a>
 
@@ -1240,13 +1240,13 @@ if (!function_exists('getHighResImg')) {
                             </div>
                         </a>
 
-                        <!-- CafÃƒÂ© 73 -->
+                        <!-- CafÃƒÆ’Ã‚Â© 73 -->
                         <a href="https://www.google.com/maps/search/?api=1&query=Cafe+73+Auroville" target="_blank" rel="noopener noreferrer" data-guide-place="cafe-73" class="group flex flex-col rounded-xl overflow-hidden border border-gray-200/90 bg-white shadow-2xs hover:shadow-md hover:-translate-y-0.5 transition-all duration-300 no-underline">
                             <div class="w-full aspect-[16/10] overflow-hidden bg-gray-100">
-                                <img src="<?= getHighResImg('cafe_73.jpg', 'https://images.unsplash.com/photo-1517256064527-09c73fc73e38?w=800&auto=format&fit=crop&q=85') ?>" alt="CafÃƒÂ© 73" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
+                                <img src="<?= getHighResImg('cafe_73.jpg', 'https://images.unsplash.com/photo-1517256064527-09c73fc73e38?w=800&auto=format&fit=crop&q=85') ?>" alt="CafÃƒÆ’Ã‚Â© 73" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
                             </div>
                             <div class="py-1.5 px-1 bg-white border-t border-gray-100 text-center">
-                                <span class="text-[10px] sm:text-[11px] font-semibold text-[#182638] truncate block">CafÃƒÂ© 73</span>
+                                <span class="text-[10px] sm:text-[11px] font-semibold text-[#182638] truncate block">CafÃƒÆ’Ã‚Â© 73</span>
                             </div>
                         </a>
                     </div>
@@ -1416,13 +1416,13 @@ if (!function_exists('getHighResImg')) {
                             </div>
                         </a>
 
-                        <!-- Coromandel CafÃƒÂ© -->
+                        <!-- Coromandel CafÃƒÆ’Ã‚Â© -->
                         <a href="https://www.google.com/maps/search/?api=1&query=Coromandel+Cafe+Pondicherry" target="_blank" rel="noopener noreferrer" data-guide-place="coromandel-cafe" class="group flex flex-col rounded-xl overflow-hidden border border-gray-200/90 bg-white shadow-2xs hover:shadow-md hover:-translate-y-0.5 transition-all duration-300 no-underline">
                             <div class="w-full aspect-[16/10] overflow-hidden bg-gray-100">
-                                <img src="<?= getHighResImg('cafe_coromandel.jpg', 'https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=85') ?>" alt="Coromandel CafÃƒÂ©" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
+                                <img src="<?= getHighResImg('cafe_coromandel.jpg', 'https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&auto=format&fit=crop&q=85') ?>" alt="Coromandel CafÃƒÆ’Ã‚Â©" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
                             </div>
                             <div class="py-1.5 px-1 bg-white border-t border-gray-100 text-center">
-                                <span class="text-[10px] sm:text-[11px] font-semibold text-[#182638] truncate block">Coromandel CafÃƒÂ©</span>
+                                <span class="text-[10px] sm:text-[11px] font-semibold text-[#182638] truncate block">Coromandel CafÃƒÆ’Ã‚Â©</span>
                             </div>
                         </a>
 
@@ -1468,9 +1468,9 @@ if (!function_exists('getHighResImg')) {
         'serenity-beach': { name: 'Serenity Beach', region: 'Auroville', category: 'Beach', desc: 'Quiet coastal stretch near Auroville known for sunrise views, gentle waves, and surf schools.', mapUrl: 'https://www.google.com/maps/search/?api=1&query=Serenity+Beach+Pondicherry' },
         'auroville-bakery': { name: 'Auroville Bakery', region: 'Auroville', category: 'Cafe & Bakery', desc: 'Long-running community bakery serving sourdough breads, croissants, tarts, and organic coffee.', mapUrl: 'https://www.google.com/maps/search/?api=1&query=Auroville+Bakery+Auroville' },
         'bread-chocolate': { name: 'Bread and Chocolate', region: 'Auroville', category: 'Cafe & Dining', desc: 'Popular artisan cafe known for bean-to-bar chocolate, smoothie bowls, and sourdough sandwiches.', mapUrl: 'https://www.google.com/maps/search/?api=1&query=Bread+and+Chocolate+Auroville' },
-        'marcs-cafe': { name: "Marc's CafÃƒÂ©", region: 'Auroville', category: 'Specialty Coffee', desc: 'Roastery and cafe offering single-origin Indian coffees, light breakfasts, and relaxed garden seating.', mapUrl: 'https://www.google.com/maps/search/?api=1&query=Marcs+Cafe+Auroville' },
+        'marcs-cafe': { name: "Marc's CafÃƒÆ’Ã‚Â©", region: 'Auroville', category: 'Specialty Coffee', desc: 'Roastery and cafe offering single-origin Indian coffees, light breakfasts, and relaxed garden seating.', mapUrl: 'https://www.google.com/maps/search/?api=1&query=Marcs+Cafe+Auroville' },
         'tanto': { name: 'Tanto', region: 'Auroville', category: 'Italian Dining', desc: 'Wood-fired Neapolitan pizzeria and trattoria set in a lush garden atmosphere in Auroville.', mapUrl: 'https://www.google.com/maps/search/?api=1&query=Tanto+Pizzeria+Auroville' },
-        'cafe-73': { name: 'CafÃƒÂ© 73', region: 'Auroville', category: 'Cafe & Dining', desc: 'Cozy neighborhood cafe serving freshly brewed coffee, desserts, and continental plates.', mapUrl: 'https://www.google.com/maps/search/?api=1&query=Cafe+73+Auroville' },
+        'cafe-73': { name: 'CafÃƒÆ’Ã‚Â© 73', region: 'Auroville', category: 'Cafe & Dining', desc: 'Cozy neighborhood cafe serving freshly brewed coffee, desserts, and continental plates.', mapUrl: 'https://www.google.com/maps/search/?api=1&query=Cafe+73+Auroville' },
         'promenade-beach': { name: 'Promenade Beach', region: 'Pondicherry', category: 'Coastal Promenade', desc: 'Scenic beachfront boulevard lined with heritage landmarks, statues, and evening sea breezes.', mapUrl: 'https://www.google.com/maps/search/?api=1&query=Promenade+Beach+Pondicherry' },
         'white-town': { name: 'White & French Town', region: 'Pondicherry', category: 'Heritage Quarter', desc: 'Tree-lined streets with mustard-yellow French colonial villas, galleries, and boutique cafes.', mapUrl: 'https://www.google.com/maps/search/?api=1&query=White+Town+Pondicherry' },
         'lady-angels-church': { name: 'Lady of Angels Church', region: 'Pondicherry', category: 'Heritage Church', desc: 'Historic Greco-Roman style church in White Town facing the Bay of Bengal.', mapUrl: 'https://www.google.com/maps/search/?api=1&query=Our+Lady+of+Angels+Church+Pondicherry' },
@@ -1479,7 +1479,7 @@ if (!function_exists('getHighResImg')) {
         'indian-coffee-house': { name: 'Indian Coffee House', region: 'Pondicherry', category: 'Classic Cafe', desc: 'Iconic heritage coffee house on Nehru Street serving filter coffee and classic South Indian snacks.', mapUrl: 'https://www.google.com/maps/search/?api=1&query=Indian+Coffee+House+Pondicherry' },
         'surguru': { name: 'Surguru', region: 'Pondicherry', category: 'South Indian Dining', desc: 'Well-known vegetarian restaurant famous for dosas, idlis, and traditional South Indian thalis.', mapUrl: 'https://www.google.com/maps/search/?api=1&query=Hotel+Surguru+Pondicherry' },
         'bakers-street': { name: "Baker's Street", region: 'Pondicherry', category: 'French Patisserie', desc: 'French-style boulangerie offering baguettes, pastries, quiches, and artisanal breads.', mapUrl: 'https://www.google.com/maps/search/?api=1&query=Bakers+Street+Pondicherry' },
-        'coromandel-cafe': { name: 'Coromandel CafÃƒÂ©', region: 'Pondicherry', category: 'Heritage Cafe', desc: 'Restored colonial mansion cafe in White Town serving global cuisine and craft beverages.', mapUrl: 'https://www.google.com/maps/search/?api=1&query=Coromandel+Cafe+Pondicherry' },
+        'coromandel-cafe': { name: 'Coromandel CafÃƒÆ’Ã‚Â©', region: 'Pondicherry', category: 'Heritage Cafe', desc: 'Restored colonial mansion cafe in White Town serving global cuisine and craft beverages.', mapUrl: 'https://www.google.com/maps/search/?api=1&query=Coromandel+Cafe+Pondicherry' },
         'kamatchi-mess': { name: 'Hotel Kamatchi Mess', region: 'Pondicherry', category: 'Local Mess', desc: 'Popular local dining spot known for homestyle Tamil non-veg and coastal meals.', mapUrl: 'https://www.google.com/maps/search/?api=1&query=Hotel+Kamatchi+Mess+Pondicherry' }
     };
 
@@ -1524,7 +1524,7 @@ if (!function_exists('getHighResImg')) {
             const place = GUIDE_PLACES[key];
             if (!place || !modalBody) return;
             const imgSrc = getImgSrcForKey(key);
-            modalSubtitle.textContent = place.region + ' Ã¢â‚¬Â¢ ' + place.category;
+            modalSubtitle.textContent = place.region + ' ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â¢ ' + place.category;
             modalTitle.textContent = place.name;
             modalBody.innerHTML =
                 '<div class="rounded-xl overflow-hidden border border-gray-200 aspect-[16/9] bg-gray-100">' +
@@ -1660,7 +1660,7 @@ if (!function_exists('getHighResImg')) {
                 <div id="faq-ans-2" class="faq-panel">
                     <div class="overflow-hidden">
                         <p class="px-5 sm:px-6 pb-5 text-sm text-[#556270] leading-relaxed m-0">
-                            We are located at 92, 12th Cross St, Anna Nagar, Pondicherry, 605013, IndiaÃ¢â‚¬â€close to Pondicherry attractions and within driving distance of Auroville.
+                            We are located at 92, 12th Cross St, Anna Nagar, Pondicherry, 605013, IndiaÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Âclose to Pondicherry attractions and within driving distance of Auroville.
                         </p>
                     </div>
                 </div>
@@ -1708,7 +1708,7 @@ if (!function_exists('getHighResImg')) {
                 <div id="faq-ans-5" class="faq-panel">
                     <div class="overflow-hidden">
                         <p class="px-5 sm:px-6 pb-5 text-sm text-[#556270] leading-relaxed m-0">
-                            We charge for the entire property: Ã¢â€šÂ¹8,000 per night during Off-Peak months and Ã¢â€šÂ¹12,000 per night during Peak season (May 01 Ã¢â‚¬â€œ June 05 and Dec 15 Ã¢â‚¬â€œ Jan 05). See <a href="./OurPrices.php" class="text-[#9A6518] font-semibold underline hover:text-[#1A2839]">Tariff &amp; Plans</a>.
+                            We charge for the entire property: ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¹8,000 per night during Off-Peak months and ÃƒÂ¢Ã¢â‚¬Å¡Ã‚Â¹12,000 per night during Peak season (May 01 ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Å“ June 05 and Dec 15 ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Å“ Jan 05). See <a href="./OurPrices.php" class="text-[#9A6518] font-semibold underline hover:text-[#1A2839]">Tariff &amp; Plans</a>.
                         </p>
                     </div>
                 </div>
@@ -1823,9 +1823,9 @@ if (!function_exists('getHighResImg')) {
         'serenity-beach': { name: 'Serenity Beach', region: 'Auroville', category: 'Beach', desc: 'Quiet coastal stretch near Auroville known for sunrise views, gentle waves, and surf schools.', mapUrl: 'https://www.google.com/maps/search/?api=1&query=Serenity+Beach+Pondicherry' },
         'auroville-bakery': { name: 'Auroville Bakery', region: 'Auroville', category: 'Cafe & Bakery', desc: 'Long-running community bakery serving sourdough breads, croissants, tarts, and organic coffee.', mapUrl: 'https://www.google.com/maps/search/?api=1&query=Auroville+Bakery+Auroville' },
         'bread-chocolate': { name: 'Bread and Chocolate', region: 'Auroville', category: 'Cafe & Dining', desc: 'Popular artisan cafe known for bean-to-bar chocolate, smoothie bowls, and sourdough sandwiches.', mapUrl: 'https://www.google.com/maps/search/?api=1&query=Bread+and+Chocolate+Auroville' },
-        'marcs-cafe': { name: "Marc's CafÃƒÂ©", region: 'Auroville', category: 'Specialty Coffee', desc: 'Roastery and cafe offering single-origin Indian coffees, light breakfasts, and relaxed garden seating.', mapUrl: 'https://www.google.com/maps/search/?api=1&query=Marcs+Cafe+Auroville' },
+        'marcs-cafe': { name: "Marc's CafÃƒÆ’Ã‚Â©", region: 'Auroville', category: 'Specialty Coffee', desc: 'Roastery and cafe offering single-origin Indian coffees, light breakfasts, and relaxed garden seating.', mapUrl: 'https://www.google.com/maps/search/?api=1&query=Marcs+Cafe+Auroville' },
         'tanto': { name: 'Tanto', region: 'Auroville', category: 'Italian Dining', desc: 'Wood-fired Neapolitan pizzeria and trattoria set in a lush garden atmosphere in Auroville.', mapUrl: 'https://www.google.com/maps/search/?api=1&query=Tanto+Pizzeria+Auroville' },
-        'cafe-73': { name: 'CafÃƒÂ© 73', region: 'Auroville', category: 'Cafe & Dining', desc: 'Cozy neighborhood cafe serving freshly brewed coffee, desserts, and continental plates.', mapUrl: 'https://www.google.com/maps/search/?api=1&query=Cafe+73+Auroville' },
+        'cafe-73': { name: 'CafÃƒÆ’Ã‚Â© 73', region: 'Auroville', category: 'Cafe & Dining', desc: 'Cozy neighborhood cafe serving freshly brewed coffee, desserts, and continental plates.', mapUrl: 'https://www.google.com/maps/search/?api=1&query=Cafe+73+Auroville' },
         'promenade-beach': { name: 'Promenade Beach', region: 'Pondicherry', category: 'Coastal Promenade', desc: 'Scenic beachfront boulevard lined with heritage landmarks, statues, and evening sea breezes.', mapUrl: 'https://www.google.com/maps/search/?api=1&query=Promenade+Beach+Pondicherry' },
         'white-town': { name: 'White & French Town', region: 'Pondicherry', category: 'Heritage Quarter', desc: 'Tree-lined streets with mustard-yellow French colonial villas, galleries, and boutique cafes.', mapUrl: 'https://www.google.com/maps/search/?api=1&query=White+Town+Pondicherry' },
         'lady-angels-church': { name: 'Lady of Angels Church', region: 'Pondicherry', category: 'Heritage Church', desc: 'Historic Greco-Roman style church in White Town facing the Bay of Bengal.', mapUrl: 'https://www.google.com/maps/search/?api=1&query=Our+Lady+of+Angels+Church+Pondicherry' },
@@ -1834,7 +1834,7 @@ if (!function_exists('getHighResImg')) {
         'indian-coffee-house': { name: 'Indian Coffee House', region: 'Pondicherry', category: 'Classic Cafe', desc: 'Iconic heritage coffee house on Nehru Street serving filter coffee and classic South Indian snacks.', mapUrl: 'https://www.google.com/maps/search/?api=1&query=Indian+Coffee+House+Pondicherry' },
         'surguru': { name: 'Surguru', region: 'Pondicherry', category: 'South Indian Dining', desc: 'Well-known vegetarian restaurant famous for dosas, idlis, and traditional South Indian thalis.', mapUrl: 'https://www.google.com/maps/search/?api=1&query=Hotel+Surguru+Pondicherry' },
         'bakers-street': { name: "Baker's Street", region: 'Pondicherry', category: 'French Patisserie', desc: 'French-style boulangerie offering baguettes, pastries, quiches, and artisanal breads.', mapUrl: 'https://www.google.com/maps/search/?api=1&query=Bakers+Street+Pondicherry' },
-        'coromandel-cafe': { name: 'Coromandel CafÃƒÂ©', region: 'Pondicherry', category: 'Heritage Cafe', desc: 'Restored colonial mansion cafe in White Town serving global cuisine and craft beverages.', mapUrl: 'https://www.google.com/maps/search/?api=1&query=Coromandel+Cafe+Pondicherry' },
+        'coromandel-cafe': { name: 'Coromandel CafÃƒÆ’Ã‚Â©', region: 'Pondicherry', category: 'Heritage Cafe', desc: 'Restored colonial mansion cafe in White Town serving global cuisine and craft beverages.', mapUrl: 'https://www.google.com/maps/search/?api=1&query=Coromandel+Cafe+Pondicherry' },
         'kamatchi-mess': { name: 'Hotel Kamatchi Mess', region: 'Pondicherry', category: 'Local Mess', desc: 'Popular local dining spot known for homestyle Tamil non-veg and coastal meals.', mapUrl: 'https://www.google.com/maps/search/?api=1&query=Hotel+Kamatchi+Mess+Pondicherry' }
     };
 
@@ -1879,7 +1879,7 @@ if (!function_exists('getHighResImg')) {
             const place = GUIDE_PLACES[key];
             if (!place || !modalBody) return;
             const imgSrc = getImgSrcForKey(key);
-            modalSubtitle.textContent = place.region + ' Ã¢â‚¬Â¢ ' + place.category;
+            modalSubtitle.textContent = place.region + ' ÃƒÂ¢Ã¢â€šÂ¬Ã‚Â¢ ' + place.category;
             modalTitle.textContent = place.name;
             modalBody.innerHTML =
                 '<div class="rounded-xl overflow-hidden border border-gray-200 aspect-[16/9] bg-gray-100">' +
