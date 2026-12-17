@@ -61,7 +61,7 @@ $isCalendar = ($currentPage === 'Calendar.php');
             <!-- Brand Logo -->
             <a href="./" class="flex items-center gap-2 sm:gap-2.5 group no-underline flex-shrink-0">
                 <img src="./assect/logo/auro_moon_logo_sm.png?v=4" alt="Auro Moon Logo" width="88" height="56" class="h-11 sm:h-12 md:h-14 w-auto object-contain flex-shrink-0 transition-transform duration-300 group-hover:scale-105" />
-                <img src="./assect/logo/auro_moon_wordmark.png?v=1" alt="Auro Moon Residency" width="175" height="32" class="h-6 sm:h-7 md:h-8 w-auto object-contain flex-shrink-0" />
+                <img src="./assect/logo/auro_moon_wordmark.png?v=1" alt="Auro Moon Residency" width="175" height="32" class="h-6 sm:h-7 md:h-8 w-auto object-contain flex-shrink-0 mt-1.5 sm:mt-2" />
             </a>
 
             <!-- Desktop Navigation -->
@@ -148,7 +148,7 @@ $isCalendar = ($currentPage === 'Calendar.php');
             <div class="flex items-center justify-between pb-5 border-b border-gray-100">
                 <div class="flex items-center gap-2">
                     <img src="./assect/logo/auro_moon_logo_sm.png?v=4" alt="Auro Moon Logo" width="63" height="40" class="h-10 w-auto object-contain flex-shrink-0" />
-                    <img src="./assect/logo/auro_moon_wordmark.png?v=1" alt="Auro Moon Residency" width="131" height="24" class="h-6 w-auto object-contain flex-shrink-0" />
+                    <img src="./assect/logo/auro_moon_wordmark.png?v=1" alt="Auro Moon Residency" width="131" height="24" class="h-6 w-auto object-contain flex-shrink-0 mt-1" />
                 </div>
                 <button id="closeMobileMenu" aria-label="Close Navigation Menu" class="text-gray-500 hover:text-gray-800 text-2xl focus:outline-none p-1">
                     <i class="fas fa-times"></i>
