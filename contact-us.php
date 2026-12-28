@@ -239,7 +239,7 @@
                         </p>
                         <div class="w-10 h-[2.5px] bg-[#DC961A] rounded-full mb-6"></div>
 
-                        <form method="POST" action="contactBackend.php" class="space-y-4 m-0" id="contactUsForm">
+                        <form method="POST" action="contactBackend.php" class="space-y-4 m-0" id="contactUsForm" novalidate>
                             
                             <!-- Row 1: Name and Email -->
                             <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
@@ -249,8 +249,9 @@
                                     </label>
                                     <div class="relative">
                                         <i class="fa-regular fa-user absolute left-3.5 top-1/2 -translate-y-1/2 text-gray-400 text-xs pointer-events-none"></i>
-                                        <input type="text" id="contactName" name="userName" required placeholder="Enter your full name" class="w-full pl-9 pr-3.5 py-3 bg-[#FAF8F5] border border-stone-200/90 rounded-xl text-xs sm:text-sm text-[#0B3D22] placeholder-gray-400 outline-none focus:bg-white focus:border-[#DC961A] focus:ring-2 focus:ring-[#DC961A]/20 transition-all duration-200" />
+                                        <input type="text" id="contactName" name="userName" required pattern="^[A-Za-z ]+$" placeholder="Enter your full name" class="w-full pl-9 pr-3.5 py-3 bg-[#FAF8F5] border border-stone-200/90 rounded-xl text-xs sm:text-sm text-[#0B3D22] placeholder-gray-400 outline-none focus:bg-white focus:border-[#DC961A] focus:ring-2 focus:ring-[#DC961A]/20 transition-all duration-200" />
                                     </div>
+                                    <small id="contactNameError" class="text-xs text-red-500 hidden mt-1 block">Please enter a valid name (letters only).</small>
                                 </div>
                                 <div>
                                     <label for="contactEmail" class="block text-xs font-bold text-[#0B3D22] mb-1.5">
@@ -260,6 +261,7 @@
                                         <i class="fa-regular fa-envelope absolute left-3.5 top-1/2 -translate-y-1/2 text-gray-400 text-xs pointer-events-none"></i>
                                         <input type="email" id="contactEmail" name="userEmail" required placeholder="Enter your email address" class="w-full pl-9 pr-3.5 py-3 bg-[#FAF8F5] border border-stone-200/90 rounded-xl text-xs sm:text-sm text-[#0B3D22] placeholder-gray-400 outline-none focus:bg-white focus:border-[#DC961A] focus:ring-2 focus:ring-[#DC961A]/20 transition-all duration-200" />
                                     </div>
+                                    <small id="contactEmailError" class="text-xs text-red-500 hidden mt-1 block">Please enter a valid email address.</small>
                                 </div>
                             </div>
 
@@ -270,8 +272,9 @@
                                 </label>
                                 <div class="relative">
                                     <i class="fa-solid fa-phone absolute left-3.5 top-1/2 -translate-y-1/2 text-gray-400 text-xs pointer-events-none"></i>
-                                    <input type="tel" id="contactPhone" name="userPhnumber" required placeholder="Enter your phone number" class="w-full pl-9 pr-3.5 py-3 bg-[#FAF8F5] border border-stone-200/90 rounded-xl text-xs sm:text-sm text-[#0B3D22] placeholder-gray-400 outline-none focus:bg-white focus:border-[#DC961A] focus:ring-2 focus:ring-[#DC961A]/20 transition-all duration-200" />
+                                    <input type="tel" id="contactPhone" name="userPhnumber" required maxlength="10" inputmode="numeric" pattern="^[6-9][0-9]{9}$" placeholder="Enter 10-digit mobile number" class="w-full pl-9 pr-3.5 py-3 bg-[#FAF8F5] border border-stone-200/90 rounded-xl text-xs sm:text-sm text-[#0B3D22] placeholder-gray-400 outline-none focus:bg-white focus:border-[#DC961A] focus:ring-2 focus:ring-[#DC961A]/20 transition-all duration-200" />
                                 </div>
+                                <small id="contactPhoneError" class="text-xs text-red-500 hidden mt-1 block">Please enter a valid 10-digit mobile number.</small>
                             </div>
 
                             <!-- Row 3: Message Textarea -->
@@ -335,9 +338,77 @@
                 successCard.classList.remove('hidden');
             }
 
+            const nameEl = document.getElementById('contactName');
+            const emailEl = document.getElementById('contactEmail');
+            const phoneEl = document.getElementById('contactPhone');
+            const nameErr = document.getElementById('contactNameError');
+            const emailErr = document.getElementById('contactEmailError');
+            const phoneErr = document.getElementById('contactPhoneError');
+
+            function setFieldError(inputEl, errEl, show) {
+                if (!inputEl || !errEl) return;
+                if (show) {
+                    inputEl.classList.add('border-red-500');
+                    inputEl.classList.remove('border-stone-200/90');
+                    errEl.classList.remove('hidden');
+                } else {
+                    inputEl.classList.remove('border-red-500');
+                    inputEl.classList.add('border-stone-200/90');
+                    errEl.classList.add('hidden');
+                }
+            }
+
+            function validateName() {
+                const v = nameEl ? nameEl.value.trim() : '';
+                const ok = v.length >= 2 && /^[A-Za-z ]+$/.test(v);
+                setFieldError(nameEl, nameErr, !ok);
+                return ok;
+            }
+
+            function validateEmail() {
+                const v = emailEl ? emailEl.value.trim() : '';
+                const ok = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);
+                setFieldError(emailEl, emailErr, !ok);
+                return ok;
+            }
+
+            function validatePhone() {
+                const v = phoneEl ? phoneEl.value.trim() : '';
+                const ok = /^[6-9][0-9]{9}$/.test(v);
+                setFieldError(phoneEl, phoneErr, !ok);
+                return ok;
+            }
+
+            if (nameEl) {
+                nameEl.addEventListener('input', function() {
+                    this.value = this.value.replace(/[^A-Za-z ]/g, '');
+                    if (!nameErr.classList.contains('hidden')) validateName();
+                });
+                nameEl.addEventListener('blur', validateName);
+            }
+            if (emailEl) {
+                emailEl.addEventListener('input', function() {
+                    if (!emailErr.classList.contains('hidden')) validateEmail();
+                });
+                emailEl.addEventListener('blur', validateEmail);
+            }
+            if (phoneEl) {
+                phoneEl.addEventListener('input', function() {
+                    this.value = this.value.replace(/[^0-9]/g, '').slice(0, 10);
+                    if (!phoneErr.classList.contains('hidden')) validatePhone();
+                });
+                phoneEl.addEventListener('blur', validatePhone);
+            }
+
             if (form) {
                 form.addEventListener('submit', function(e) {
                     e.preventDefault();
+                    const okName = validateName();
+                    const okEmail = validateEmail();
+                    const okPhone = validatePhone();
+                    if (!okName || !okEmail || !okPhone) {
+                        return;
+                    }
                     if (submitBtn) submitBtn.disabled = true;
                     if (btnText) btnText.textContent = 'Sending Message...';
                     if (btnIcon) btnIcon.className = 'fa-solid fa-spinner fa-spin text-xs';
