@@ -718,7 +718,7 @@
                 <div class="lg:col-span-6">
                     <div class="relative w-full rounded-2xl md:rounded-3xl overflow-hidden shadow-2xl bg-white border border-[#E8DFC8]">
                         <img 
-                            src="./assect/images/auro_about_bedroom_opt.jpg" 
+                            src="./assect/images/auro_about_bedroom_opt.jpg?v=2" 
                             alt="A Comfortable Home at Auro Moon Residency" 
                             class="w-full h-auto object-cover transform hover:scale-105 transition-transform duration-700 ease-out"
                             loading="lazy"
