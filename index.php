@@ -45,7 +45,7 @@
           "name": "Auro Moon Residency",
           "description": "Private entire-property homestay in Irumbai Village, Auroville, Tamil Nadu near Pondicherry for families, couples, and groups of 6 to 12 guests, featuring 2BHK and 3BHK suites.",
           "url": "https://www.auromoonresidency.com/",
-          "telephone": "+91-8098299921",
+          "telephone": "+91-9787579796",
           "email": "auromoonresidency@gmail.com",
           "priceRange": "₹8,000 - ₹12,000",
           "hasMap": "https://www.google.com/maps/dir/?api=1&destination=No.+89,+6th+Cross,+Universal+Farm+House,+Irumbai+Village,+Auroville,+Tamil+Nadu+605111",
@@ -155,7 +155,7 @@
               "name": "How can I contact Auro Moon Residency?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "You can contact us by phone or WhatsApp at +91 80982 99921, email auromoonresidency@gmail.com, or submit a message on our Contact Us page."
+                "text": "You can contact us by phone or WhatsApp at 097875 79796 | 097876 76749, email auromoonresidency@gmail.com, or submit a message on our Contact Us page."
               }
             },
             {
@@ -1740,7 +1740,7 @@ if (!function_exists('getHighResImg')) {
                 <div id="faq-ans-7" class="faq-panel">
                     <div class="overflow-hidden">
                         <p class="px-5 sm:px-6 pb-5 text-sm text-[#556270] leading-relaxed m-0">
-                            Call or WhatsApp us at <a href="tel:8098299921" class="text-[#A6680E] font-semibold underline hover:text-[#084D28]">+91 80982 99921</a>, email <a href="mailto:auromoonresidency@gmail.com" class="text-[#A6680E] font-semibold underline hover:text-[#084D28]">auromoonresidency@gmail.com</a>, or message us via <a href="./contact-us.php" class="text-[#A6680E] font-semibold underline hover:text-[#084D28]">Contact Us</a>.
+                            Call or WhatsApp us at <a href="tel:09787579796" class="text-[#A6680E] font-semibold underline hover:text-[#084D28]">097875 79796</a> <span class="text-gray-400 mx-1">|</span> <a href="tel:09787676749" class="text-[#A6680E] font-semibold underline hover:text-[#084D28]">097876 76749</a>, email <a href="mailto:auromoonresidency@gmail.com" class="text-[#A6680E] font-semibold underline hover:text-[#084D28]">auromoonresidency@gmail.com</a>, or message us via <a href="./contact-us.php" class="text-[#A6680E] font-semibold underline hover:text-[#084D28]">Contact Us</a>.
                         </p>
                     </div>
                 </div>

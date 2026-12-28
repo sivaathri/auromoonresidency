@@ -198,7 +198,7 @@ $isCalendar = ($currentPage === 'Calendar.php');
             </a>
             <div class="text-center text-xs text-gray-500 mt-2">
                 <i class="fa-solid fa-phone text-xs mr-1 text-[#E59F1E]"></i>
-                <a href="tel:8098299921" class="text-gray-600 no-underline hover:text-[#C88212]">+91 80982 99921</a>
+                <a href="tel:09787579796" class="text-gray-600 no-underline hover:text-[#C88212]">097875 79796</a> <span class="text-gray-400 mx-1">|</span> <a href="tel:09787676749" class="text-gray-600 no-underline hover:text-[#C88212]">097876 76749</a>
             </div>
         </div>
     </div>

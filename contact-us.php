@@ -162,9 +162,11 @@
                         </div>
                         <div class="min-w-0 flex-1">
                             <span class="text-[11px] font-bold text-gray-500 block uppercase tracking-wide leading-tight">Call Us</span>
-                            <a href="tel:8098299921" class="text-sm sm:text-[15px] font-bold text-[#0B3D22] hover:text-[#C88212] transition-colors leading-snug block mt-0.5 no-underline">
-                                +91 80982 99921
-                            </a>
+                            <div class="mt-0.5 flex flex-wrap items-center gap-x-1.5 gap-y-0.5">
+                                <a href="tel:09787579796" class="text-sm sm:text-[15px] font-bold text-[#0B3D22] hover:text-[#C88212] transition-colors leading-snug no-underline">097875 79796</a>
+                                <span class="text-gray-400">|</span>
+                                <a href="tel:09787676749" class="text-sm sm:text-[15px] font-bold text-[#0B3D22] hover:text-[#C88212] transition-colors leading-snug no-underline">097876 76749</a>
+                            </div>
                             <span class="text-[11px] text-gray-400 block mt-0.5 leading-tight">Mon - Sun, 9:00 AM - 9:00 PM</span>
                         </div>
                     </div>
@@ -203,8 +205,8 @@
                         </div>
                         <div class="min-w-0 flex-1">
                             <span class="text-[11px] font-bold text-gray-500 block uppercase tracking-wide leading-tight">Chat on WhatsApp</span>
-                            <a href="https://wa.me/918098299921?text=Hello%20Auro%20Moon%20Residency%2C%20I%20would%20like%20to%20enquire%20about%20room%20availability%20and%20rates." target="_blank" rel="noopener noreferrer" class="text-sm sm:text-[15px] font-bold text-[#0B3D22] hover:text-[#C88212] transition-colors leading-snug block mt-0.5 no-underline">
-                                +91 80982 99921
+                            <a href="https://wa.me/919787579796?text=Hello%20Auro%20Moon%20Residency%2C%20I%20would%20like%20to%20enquire%20about%20room%20availability%20and%20rates." target="_blank" rel="noopener noreferrer" class="text-sm sm:text-[15px] font-bold text-[#0B3D22] hover:text-[#C88212] transition-colors leading-snug block mt-0.5 no-underline">
+                                097875 79796 | 097876 76749
                             </a>
                             <span class="text-[11px] text-gray-400 block mt-0.5 leading-tight">Quick response</span>
                         </div>
@@ -220,7 +222,7 @@
                             <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="w-8 h-8 rounded-full bg-[#F6ECD8] hover:bg-[#EBDBC8] text-[#8C5D19] flex items-center justify-center text-xs transition-all shadow-sm no-underline" title="Facebook">
                                 <i class="fa-brands fa-facebook-f"></i>
                             </a>
-                            <a href="https://wa.me/918098299921" target="_blank" rel="noopener noreferrer" class="w-8 h-8 rounded-full bg-[#F6ECD8] hover:bg-[#EBDBC8] text-[#8C5D19] flex items-center justify-center text-xs transition-all shadow-sm no-underline" title="WhatsApp">
+                            <a href="https://wa.me/919787579796" target="_blank" rel="noopener noreferrer" class="w-8 h-8 rounded-full bg-[#F6ECD8] hover:bg-[#EBDBC8] text-[#8C5D19] flex items-center justify-center text-xs transition-all shadow-sm no-underline" title="WhatsApp">
                                 <i class="fa-brands fa-whatsapp"></i>
                             </a>
                             <a href="https://www.google.com/maps/dir/?api=1&destination=No.+89,+6th+Cross,+Universal+Farm+House,+Irumbai+Village,+Auroville,+Tamil+Nadu+605111" target="_blank" rel="noopener noreferrer" class="w-8 h-8 rounded-full bg-[#F6ECD8] hover:bg-[#EBDBC8] text-[#8C5D19] flex items-center justify-center text-xs transition-all shadow-sm no-underline" title="Directions on Google Maps">

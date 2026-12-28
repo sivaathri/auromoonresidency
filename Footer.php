@@ -108,9 +108,7 @@
                     <!-- Phone -->
                     <div class="flex items-center gap-3.5">
                         <i class="fa-solid fa-phone text-[#232F3E] text-sm w-4 text-center"></i>
-                        <a href="tel:8098299921" class="text-sm font-medium text-[#232F3E] hover:text-[#C88212] transition-colors no-underline">
-                            +91 80982 99921
-                        </a>
+                        <a href="tel:09787579796" class="text-sm font-medium text-[#232F3E] hover:text-[#C88212] transition-colors no-underline">097875 79796</a> <span class="text-gray-400 mx-1">|</span> <a href="tel:09787676749" class="text-sm font-medium text-[#232F3E] hover:text-[#C88212] transition-colors no-underline">097876 76749</a>
                     </div>
 
                     <!-- Email -->
@@ -141,7 +139,7 @@
                             <i class="fa-brands fa-facebook-f text-sm"></i>
                         </a>
                         <!-- WhatsApp -->
-                        <a href="https://wa.me/918098299921?text=Hello%20Auro%20Moon%20Residency%2C%20I%20would%20like%20to%20enquire%20about%20room%20availability%20and%20rates." target="_blank" rel="noopener noreferrer" class="w-10 h-10 rounded-full bg-[#F5ECE0] hover:bg-[#EBDBC8] text-[#4A3B2C] hover:text-[#1E2530] flex items-center justify-center transition-all duration-200 no-underline shadow-sm" title="Chat on WhatsApp">
+                        <a href="https://wa.me/919787579796?text=Hello%20Auro%20Moon%20Residency%2C%20I%20would%20like%20to%20enquire%20about%20room%20availability%20and%20rates." target="_blank" rel="noopener noreferrer" class="w-10 h-10 rounded-full bg-[#F5ECE0] hover:bg-[#EBDBC8] text-[#4A3B2C] hover:text-[#1E2530] flex items-center justify-center transition-all duration-200 no-underline shadow-sm" title="Chat on WhatsApp">
                             <i class="fa-brands fa-whatsapp text-base"></i>
                         </a>
                         <!-- Location Map -->
