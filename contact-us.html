@@ -636,20 +636,51 @@
                     if (btnText) btnText.textContent = 'Sending Message...';
                     if (btnIcon) btnIcon.className = 'fa-solid fa-spinner fa-spin text-xs';
 
-                    const formData = new FormData(form);
-                    fetch('/', {
-                        method: 'POST',
-                        headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
-                        body: new URLSearchParams(formData).toString()
-                    })
-                    .catch(() => {})
-                    .finally(() => {
-                        if (successName) successName.textContent = (nameEl && nameEl.value.trim()) ? nameEl.value.trim() : 'Guest';
-                        form.classList.add('hidden');
-                        if (successCard) {
-                            successCard.classList.remove('hidden');
-                            successCard.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                    const msgEl = document.getElementById('contactMsg');
+                    const payload = {
+                        userName: nameEl ? nameEl.value.trim() : '',
+                        userEmail: emailEl ? emailEl.value.trim() : '',
+                        userPhnumber: phoneEl ? phoneEl.value.trim() : '',
+                        userMsg: msgEl ? msgEl.value.trim() : ''
+                    };
+
+                    const showContactErr = (msg) => {
+                        if (submitBtn) submitBtn.disabled = false;
+                        if (btnText) btnText.textContent = 'Send Message';
+                        if (btnIcon) btnIcon.className = 'fa-regular fa-paper-plane text-xs';
+                        let errBox = document.getElementById('contactErrorBanner');
+                        if (!errBox && submitBtn) {
+                            errBox = document.createElement('div');
+                            errBox.id = 'contactErrorBanner';
+                            errBox.className = 'mt-3 p-3 rounded-xl bg-red-50 border border-red-200 text-red-700 text-xs font-medium';
+                            submitBtn.parentNode.insertBefore(errBox, submitBtn.nextSibling);
                         }
+                        if (errBox) {
+                            errBox.textContent = msg;
+                            errBox.classList.remove('hidden');
+                        }
+                    };
+
+                    fetch('/.netlify/functions/contact', {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify(payload)
+                    })
+                    .then(res => res.json().then(data => ({ ok: res.ok, data })))
+                    .then(({ ok, data }) => {
+                        if (ok && data && data.status === 'success') {
+                            if (successName) successName.textContent = payload.userName || 'Guest';
+                            form.classList.add('hidden');
+                            if (successCard) {
+                                successCard.classList.remove('hidden');
+                                successCard.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                            }
+                        } else {
+                            showContactErr((data && data.message) ? data.message : 'Unable to send message. Please try again.');
+                        }
+                    })
+                    .catch(() => {
+                        showContactErr('Network error while sending message. Please try again.');
                     });
                 });
             }
