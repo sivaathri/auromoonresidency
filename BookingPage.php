@@ -790,55 +790,98 @@ if (isset($_POST['submit']) || isset($_POST['ajax'])) {
 
             // Real-time client-side validation
             const form = document.getElementById('bookingForm');
+            const nameInput = document.getElementById('name');
+            const mobInput = document.getElementById('mob');
+            const emailInput = document.getElementById('email');
+            const guestsInput = document.getElementById('guests');
+
+            function validateBookingName() {
+                if (!nameInput) return true;
+                const val = nameInput.value.trim();
+                const ok = val.length >= 2 && /^[A-Za-z ]+$/.test(val);
+                if (!ok) {
+                    nameInput.classList.add('border-red-500');
+                    $(nameInput).closest('div').next('.invalid-feedback').removeClass('hidden');
+                } else {
+                    nameInput.classList.remove('border-red-500');
+                    $(nameInput).closest('div').next('.invalid-feedback').addClass('hidden');
+                }
+                return ok;
+            }
+
+            function validateBookingMob() {
+                if (!mobInput) return true;
+                const ok = /^[6-9]{1}[0-9]{9}$/.test(mobInput.value.trim());
+                if (!ok) {
+                    mobInput.classList.add('border-red-500');
+                    $(mobInput).closest('div').next('.invalid-feedback').removeClass('hidden');
+                } else {
+                    mobInput.classList.remove('border-red-500');
+                    $(mobInput).closest('div').next('.invalid-feedback').addClass('hidden');
+                }
+                return ok;
+            }
+
+            function validateBookingEmail() {
+                if (!emailInput) return true;
+                const ok = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(emailInput.value.trim());
+                if (!ok) {
+                    emailInput.classList.add('border-red-500');
+                    $(emailInput).closest('div').next('.invalid-feedback').removeClass('hidden');
+                } else {
+                    emailInput.classList.remove('border-red-500');
+                    $(emailInput).closest('div').next('.invalid-feedback').addClass('hidden');
+                }
+                return ok;
+            }
+
+            function validateBookingGuests() {
+                if (!guestsInput) return true;
+                const ok = !!guestsInput.value.trim();
+                if (!ok) {
+                    guestsInput.classList.add('border-red-500');
+                    $(guestsInput).closest('div').next('.invalid-feedback').removeClass('hidden');
+                } else {
+                    guestsInput.classList.remove('border-red-500');
+                    $(guestsInput).closest('div').next('.invalid-feedback').addClass('hidden');
+                }
+                return ok;
+            }
+
+            if (nameInput) {
+                nameInput.addEventListener('input', function() {
+                    this.value = this.value.replace(/[^A-Za-z ]/g, '');
+                    if (!$(this).closest('div').next('.invalid-feedback').hasClass('hidden')) validateBookingName();
+                });
+                nameInput.addEventListener('blur', validateBookingName);
+            }
+            if (mobInput) {
+                mobInput.maxLength = 10;
+                mobInput.setAttribute('inputmode', 'numeric');
+                mobInput.addEventListener('input', function() {
+                    this.value = this.value.replace(/[^0-9]/g, '').slice(0, 10);
+                    if (!$(this).closest('div').next('.invalid-feedback').hasClass('hidden')) validateBookingMob();
+                });
+                mobInput.addEventListener('blur', validateBookingMob);
+            }
+            if (emailInput) {
+                emailInput.addEventListener('input', function() {
+                    if (!$(this).closest('div').next('.invalid-feedback').hasClass('hidden')) validateBookingEmail();
+                });
+                emailInput.addEventListener('blur', validateBookingEmail);
+            }
+            if (guestsInput) {
+                guestsInput.addEventListener('change', validateBookingGuests);
+                guestsInput.addEventListener('blur', validateBookingGuests);
+            }
+
             if (form) {
                 form.addEventListener('submit', function(event) {
                     let isValid = true;
-
-                    // Name validation
-                    const name = document.getElementById('name');
-                    if (!name.value.trim() || !/^[A-Za-z ]+$/.test(name.value.trim())) {
-                        name.classList.add('border-red-500');
-                        $(name).closest('div').next('.invalid-feedback').removeClass('hidden');
-                        isValid = false;
-                    } else {
-                        name.classList.remove('border-red-500');
-                        $(name).closest('div').next('.invalid-feedback').addClass('hidden');
-                    }
-
-                    // Mobile validation
-                    const mob = document.getElementById('mob');
-                    if (!mob.value.trim() || !/^[6-9]{1}[0-9]{9}$/.test(mob.value.trim())) {
-                        mob.classList.add('border-red-500');
-                        $(mob).closest('div').next('.invalid-feedback').removeClass('hidden');
-                        isValid = false;
-                    } else {
-                        mob.classList.remove('border-red-500');
-                        $(mob).closest('div').next('.invalid-feedback').addClass('hidden');
-                    }
-
-                    // Email validation
-                    const email = document.getElementById('email');
-                    if (!email.value.trim() || !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email.value.trim())) {
-                        email.classList.add('border-red-500');
-                        $(email).closest('div').next('.invalid-feedback').removeClass('hidden');
-                        isValid = false;
-                    } else {
-                        email.classList.remove('border-red-500');
-                        $(email).closest('div').next('.invalid-feedback').addClass('hidden');
-                    }
-
-                    // Guests validation
-                    const guests = document.getElementById('guests');
-                    if (!guests || !guests.value.trim()) {
-                        if (guests) {
-                            guests.classList.add('border-red-500');
-                            $(guests).closest('div').next('.invalid-feedback').removeClass('hidden');
-                        }
-                        isValid = false;
-                    } else {
-                        guests.classList.remove('border-red-500');
-                        $(guests).closest('div').next('.invalid-feedback').addClass('hidden');
-                    }
+                    if (!validateBookingName()) isValid = false;
+                    if (!validateBookingMob()) isValid = false;
+                    if (!validateBookingEmail()) isValid = false;
+                    if (!validateBookingGuests()) isValid = false;
 
                     // Dates validation
                     if (!validateCheckInField(true)) {
