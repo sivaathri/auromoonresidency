@@ -106,53 +106,66 @@ if (isset($_POST['submit']) || isset($_POST['ajax'])) {
         // Continue to email delivery even if DB is unavailable
     }
 
-    // Send response immediately for AJAX requests, then send email in the background
+    // Flush AJAX JSON response immediately (disable gzip buffering so browser gets it in <100ms)
     if (!empty($_POST['ajax']) && (!empty($email) || !empty($name))) {
         ignore_user_abort(true);
-        if (ob_get_level() > 0) {
+        @set_time_limit(30);
+        @ini_set('zlib.output_compression', 'Off');
+        if (function_exists('apache_setenv')) {
+            @apache_setenv('no-gzip', '1');
+        }
+        while (ob_get_level() > 0) {
             ob_end_clean();
         }
         $jsonResp = json_encode([
             'status'   => 'success',
             'name'     => $name,
             'guests'   => $guests,
-            'checkin'  => $dateformt1,
-            'checkout' => $dateformt2,
+            'checkin'  => $fromdate ?: $dateformt1,
+            'checkout' => $tilldate ?: $dateformt2,
             'email'    => $email
         ]);
         header('Content-Type: application/json');
+        header('Content-Encoding: none');
+        header('Cache-Control: no-cache, no-store, must-revalidate');
         header('Connection: close');
         header('Content-Length: ' . strlen($jsonResp));
         echo $jsonResp;
-        if (ob_get_level() > 0) {
-            ob_end_flush();
-        }
         flush();
         if (function_exists('fastcgi_finish_request')) {
             fastcgi_finish_request();
         }
     }
 
-    // Send ALL booking request data + PDF attachment directly to owner email
+    // Send ALL booking request data + uploaded ID document directly to owner email
     $emailSent = false;
+    $mailError = '';
     if (!empty($email) || !empty($name)) {
-        if (file_exists('mailsent/class.phpmailer.php')) {
-            require_once 'mailsent/PHPMailerAutoload.php';
-            require_once 'mailsent/class.phpmailer.php';
-            require_once 'mailsent/class.smtp.php';
+        if (file_exists(__DIR__ . '/mailsent/class.phpmailer.php')) {
+            require_once __DIR__ . '/mailsent/PHPMailerAutoload.php';
+            require_once __DIR__ . '/mailsent/class.phpmailer.php';
+            require_once __DIR__ . '/mailsent/class.smtp.php';
+
             $mail = new PHPMailer(true);
             try {
                 $mail->isSMTP();
                 $mail->Host       = 'smtp.gmail.com';
                 $mail->SMTPAuth   = true;
-                $mail->Username   = 'chrisgafney928@gmail.com';
-                $mail->Password   = 'suhf xldr jpkf yhlp';
+                $mail->Username   = 'auromoonresidency@gmail.com';
+                $mail->Password   = 'bvro tgrw dttd vfra';
                 $mail->SMTPSecure = 'tls';
                 $mail->Port       = 587;
-                $mail->Timeout    = 10;
+                $mail->Timeout    = 8;
                 $mail->CharSet    = 'UTF-8';
+                $mail->SMTPOptions = array(
+                    'ssl' => array(
+                        'verify_peer'       => false,
+                        'verify_peer_name'  => false,
+                        'allow_self_signed' => true
+                    )
+                );
 
-                $mail->setFrom('chrisgafney928@gmail.com', 'Auro Moon Residency');
+                $mail->setFrom('auromoonresidency@gmail.com', 'Auro Moon Residency');
                 $mail->addAddress('auromoonresidency@gmail.com', 'Auro Moon Residency');
                 if (!empty($email)) {
                     $mail->addReplyTo($email, $name ?: 'Guest');
@@ -186,19 +199,23 @@ if (isset($_POST['submit']) || isset($_POST['ajax'])) {
                 $mail->AltBody = "New Booking Request\nName: $name\nPhone: $mobnumber\nEmail: $email\nGuests: $guests\nCheck-In: $dateformt1\nCheck-Out: $dateformt2 ($nights nights)\nID Document: " . (!empty($uploadedPdfData) ? ($uploadedOrigName ?: 'Attached') : 'None');
                 $mail->send();
                 $emailSent = true;
-            } catch (Exception $e) {
-                // Ignore mail sending error
+            } catch (Throwable $e) {
+                $mailError = $e->getMessage();
+                error_log('BookingPage email error: ' . $mailError);
             }
         }
-        if (!empty($_POST['ajax'])) {
-            exit();
-        }
+    }
+
+    if (!empty($_POST['ajax'])) {
+        exit();
+    }
+    if ($emailSent) {
         $bookingSuccess = true;
         $bookingSummary = [
             'name'     => $name,
             'guests'   => $guests,
-            'checkin'  => $dateformt1,
-            'checkout' => $dateformt2,
+            'checkin'  => $fromdate ?: $dateformt1,
+            'checkout' => $tilldate ?: $dateformt2,
             'email'    => $email
         ];
     }
@@ -1095,12 +1112,30 @@ if (isset($_POST['submit']) || isset($_POST['ajax'])) {
                             if (confirmBtn) confirmBtn.disabled = false;
                             if (confirmBtnText) confirmBtnText.textContent = 'Confirm Booking Request';
                             if (confirmBtnIcon) confirmBtnIcon.className = 'fa-solid fa-arrow-right text-xs';
+                            let errBox = document.getElementById('bookingErrorBanner');
+                            if (!errBox) {
+                                errBox = document.createElement('div');
+                                errBox.id = 'bookingErrorBanner';
+                                errBox.className = 'mt-3 p-3 rounded-xl bg-red-50 border border-red-200 text-red-700 text-xs font-medium';
+                                confirmBtn.parentNode.insertBefore(errBox, confirmBtn.nextSibling);
+                            }
+                            errBox.textContent = (data && data.message) ? data.message : 'Unable to send booking request right now. Please try again.';
+                            errBox.classList.remove('hidden');
                         }
                     })
                     .catch(() => {
                         if (confirmBtn) confirmBtn.disabled = false;
                         if (confirmBtnText) confirmBtnText.textContent = 'Confirm Booking Request';
                         if (confirmBtnIcon) confirmBtnIcon.className = 'fa-solid fa-arrow-right text-xs';
+                        let errBox = document.getElementById('bookingErrorBanner');
+                        if (!errBox) {
+                            errBox = document.createElement('div');
+                            errBox.id = 'bookingErrorBanner';
+                            errBox.className = 'mt-3 p-3 rounded-xl bg-red-50 border border-red-200 text-red-700 text-xs font-medium';
+                            confirmBtn.parentNode.insertBefore(errBox, confirmBtn.nextSibling);
+                        }
+                        errBox.textContent = 'Network error while sending your booking request. Please try again.';
+                        errBox.classList.remove('hidden');
                     });
                 });
             }
