@@ -783,67 +783,33 @@
                 </div>
             </div>
 
-            <!-- 5-Column Photo Preview Strip -->
-            <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3.5 sm:gap-4 md:gap-5">
-                <!-- Photo 1: Cozy Bedroom -->
-                <a href="./Photos.php" class="group block relative rounded-2xl overflow-hidden shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 bg-white aspect-[4/3] focus:outline-none" title="Bedroom - Auro Moon Residency">
+            <!-- 5-Column Random Room Preview Strip -->
+            <div id="takeALookGrid" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3.5 sm:gap-4 md:gap-5">
+                <?php
+                $poolFile = __DIR__ . '/assect/Rooms/web/room_02.jpg';
+                $roomPreviewFiles = glob(__DIR__ . '/assect/Rooms/web/room_*.jpg');
+                $otherFiles = array_values(array_filter($roomPreviewFiles ?: [], function($f) {
+                    $base = basename($f);
+                    return $base !== 'room_01.jpg' && $base !== 'room_02.jpg';
+                }));
+                shuffle($otherFiles);
+                $selectedFiles = array_merge(file_exists($poolFile) ? [$poolFile] : [], array_slice($otherFiles, 0, 4));
+                shuffle($selectedFiles);
+                foreach ($selectedFiles as $idx => $filePath):
+                    $relPath = './assect/Rooms/web/' . basename($filePath);
+                    $spanClass = ($idx === 4) ? ' col-span-2 sm:col-span-1' : '';
+                ?>
+                <a href="./Photos.php" class="group block relative rounded-2xl overflow-hidden shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 bg-white aspect-[4/3]<?= $spanClass ?> focus:outline-none" title="Auro Moon Residency Room &amp; Interior">
                     <img 
-                        src="./assect/images/auro_about_bedroom_opt.jpg" 
-                        alt="Bedroom at Auro Moon Residency" 
+                        src="<?= htmlspecialchars($relPath) ?>" 
+                        alt="Auro Moon Residency Room &amp; Interior" 
                         width="700" height="525"
                         class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-500 ease-out"
                         loading="lazy"
                     />
                     <div class="absolute inset-0 bg-black/5 group-hover:bg-transparent transition-colors duration-300"></div>
                 </a>
-
-                <!-- Photo 2: Living Room -->
-                <a href="./Photos.php" class="group block relative rounded-2xl overflow-hidden shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 bg-white aspect-[4/3] focus:outline-none" title="Living Room - Auro Moon Residency">
-                    <img 
-                        src="./assect/images/auro_gallery_living.jpg" 
-                        alt="Living Room at Auro Moon Residency" 
-                        width="700" height="525"
-                        class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-500 ease-out"
-                        loading="lazy"
-                    />
-                    <div class="absolute inset-0 bg-black/5 group-hover:bg-transparent transition-colors duration-300"></div>
-                </a>
-
-                <!-- Photo 3: Dining Area -->
-                <a href="./Photos.php" class="group block relative rounded-2xl overflow-hidden shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 bg-white aspect-[4/3] focus:outline-none" title="Dining Area - Auro Moon Residency">
-                    <img 
-                        src="./assect/images/auro_gallery_dining.jpg" 
-                        alt="Dining Area at Auro Moon Residency" 
-                        width="700" height="525"
-                        class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-500 ease-out"
-                        loading="lazy"
-                    />
-                    <div class="absolute inset-0 bg-black/5 group-hover:bg-transparent transition-colors duration-300"></div>
-                </a>
-
-                <!-- Photo 4: Equipped Kitchen -->
-                <a href="./Photos.php" class="group block relative rounded-2xl overflow-hidden shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 bg-white aspect-[4/3] focus:outline-none" title="Kitchen - Auro Moon Residency">
-                    <img 
-                        src="./assect/images/auro_gallery_kitchen.jpg" 
-                        alt="Kitchen at Auro Moon Residency" 
-                        width="700" height="525"
-                        class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-500 ease-out"
-                        loading="lazy"
-                    />
-                    <div class="absolute inset-0 bg-black/5 group-hover:bg-transparent transition-colors duration-300"></div>
-                </a>
-
-                <!-- Photo 5: Corridor / Hallway -->
-                <a href="./Photos.php" class="group block relative rounded-2xl overflow-hidden shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 bg-white aspect-[4/3] col-span-2 sm:col-span-1 focus:outline-none" title="Veranda & Hallway - Auro Moon Residency">
-                    <img 
-                        src="./assect/images/auro_gallery_hallway.jpg" 
-                        alt="Veranda and Hallway at Auro Moon Residency" 
-                        width="700" height="525"
-                        class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-500 ease-out"
-                        loading="lazy"
-                    />
-                    <div class="absolute inset-0 bg-black/5 group-hover:bg-transparent transition-colors duration-300"></div>
-                </a>
+                <?php endforeach; ?>
             </div>
         </div>
     </section>
