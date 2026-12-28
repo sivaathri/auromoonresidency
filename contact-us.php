@@ -270,28 +270,28 @@
                             <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
                                 <div>
                                     <label for="contactPhone" class="block text-xs font-bold text-[#0B3D22] mb-1.5">
-                                        Phone Number
+                                        Phone Number <span class="text-red-500">*</span>
                                     </label>
                                     <div class="relative">
                                         <i class="fa-solid fa-phone absolute left-3.5 top-1/2 -translate-y-1/2 text-gray-400 text-xs pointer-events-none"></i>
-                                        <input type="tel" id="contactPhone" name="userPhnumber" placeholder="Enter your phone number" class="w-full pl-9 pr-3.5 py-3 bg-[#FAF8F5] border border-stone-200/90 rounded-xl text-xs sm:text-sm text-[#0B3D22] placeholder-gray-400 outline-none focus:bg-white focus:border-[#DC961A] focus:ring-2 focus:ring-[#DC961A]/20 transition-all duration-200" />
+                                        <input type="tel" id="contactPhone" name="userPhnumber" required placeholder="Enter your phone number" class="w-full pl-9 pr-3.5 py-3 bg-[#FAF8F5] border border-stone-200/90 rounded-xl text-xs sm:text-sm text-[#0B3D22] placeholder-gray-400 outline-none focus:bg-white focus:border-[#DC961A] focus:ring-2 focus:ring-[#DC961A]/20 transition-all duration-200" />
                                     </div>
                                 </div>
                                 <div>
                                     <input type="hidden" id="contactStayDates" name="stayDates" value="" />
                                     <div class="grid grid-cols-2 gap-2">
                                         <div>
-                                            <label for="contactCheckIn" class="block text-xs font-bold text-[#0B3D22] mb-1.5">Check-In</label>
+                                            <label for="contactCheckIn" class="block text-xs font-bold text-[#0B3D22] mb-1.5">Check-In <span class="text-red-500">*</span></label>
                                             <div class="relative">
                                                 <i class="fa-regular fa-calendar absolute left-2.5 top-1/2 -translate-y-1/2 text-gray-400 text-[11px] pointer-events-none"></i>
-                                                <input type="text" id="contactCheckIn" placeholder="dd/mm/yyyy" autocomplete="off" title="Check-In Date (dd/mm/yyyy)" class="w-full pl-7 pr-2 py-3 bg-[#FAF8F5] border border-stone-200/90 rounded-xl text-xs text-[#0B3D22] placeholder-gray-400 outline-none focus:bg-white focus:border-[#DC961A] focus:ring-2 focus:ring-[#DC961A]/20 transition-all duration-200 cursor-pointer" />
+                                                <input type="text" id="contactCheckIn" required placeholder="dd/mm/yyyy" autocomplete="off" title="Check-In Date (dd/mm/yyyy)" class="w-full pl-7 pr-2 py-3 bg-[#FAF8F5] border border-stone-200/90 rounded-xl text-xs text-[#0B3D22] placeholder-gray-400 outline-none focus:bg-white focus:border-[#DC961A] focus:ring-2 focus:ring-[#DC961A]/20 transition-all duration-200 cursor-pointer" />
                                             </div>
                                         </div>
                                         <div>
-                                            <label for="contactCheckOut" class="block text-xs font-bold text-[#0B3D22] mb-1.5">Check-Out</label>
+                                            <label for="contactCheckOut" class="block text-xs font-bold text-[#0B3D22] mb-1.5">Check-Out <span class="text-red-500">*</span></label>
                                             <div class="relative">
                                                 <i class="fa-regular fa-calendar absolute left-2.5 top-1/2 -translate-y-1/2 text-gray-400 text-[11px] pointer-events-none"></i>
-                                                <input type="text" id="contactCheckOut" placeholder="dd/mm/yyyy" autocomplete="off" title="Check-Out Date (dd/mm/yyyy)" class="w-full pl-7 pr-2 py-3 bg-[#FAF8F5] border border-stone-200/90 rounded-xl text-xs text-[#0B3D22] placeholder-gray-400 outline-none focus:bg-white focus:border-[#DC961A] focus:ring-2 focus:ring-[#DC961A]/20 transition-all duration-200 cursor-pointer" />
+                                                <input type="text" id="contactCheckOut" required placeholder="dd/mm/yyyy" autocomplete="off" title="Check-Out Date (dd/mm/yyyy)" class="w-full pl-7 pr-2 py-3 bg-[#FAF8F5] border border-stone-200/90 rounded-xl text-xs text-[#0B3D22] placeholder-gray-400 outline-none focus:bg-white focus:border-[#DC961A] focus:ring-2 focus:ring-[#DC961A]/20 transition-all duration-200 cursor-pointer" />
                                             </div>
                                         </div>
                                     </div>
@@ -301,11 +301,11 @@
                             <!-- Row 3: Message Textarea -->
                             <div>
                                 <label for="contactMsg" class="block text-xs font-bold text-[#0B3D22] mb-1.5">
-                                    Message <span class="text-red-500">*</span>
+                                    Message <span class="text-gray-400 font-normal">(Optional)</span>
                                 </label>
                                 <div class="relative">
                                     <i class="fa-regular fa-comment-dots absolute left-3.5 top-3.5 text-gray-400 text-xs pointer-events-none"></i>
-                                    <textarea id="contactMsg" name="userMsg" rows="4" required placeholder="Let us know how we can help you..." class="w-full pl-9 pr-3.5 py-3 bg-[#FAF8F5] border border-stone-200/90 rounded-xl text-xs sm:text-sm text-[#0B3D22] placeholder-gray-400 outline-none focus:bg-white focus:border-[#DC961A] focus:ring-2 focus:ring-[#DC961A]/20 transition-all duration-200 resize-none"></textarea>
+                                    <textarea id="contactMsg" name="userMsg" rows="4" placeholder="Let us know how we can help you..." class="w-full pl-9 pr-3.5 py-3 bg-[#FAF8F5] border border-stone-200/90 rounded-xl text-xs sm:text-sm text-[#0B3D22] placeholder-gray-400 outline-none focus:bg-white focus:border-[#DC961A] focus:ring-2 focus:ring-[#DC961A]/20 transition-all duration-200 resize-none"></textarea>
                                 </div>
                             </div>
 
