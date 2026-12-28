@@ -59,9 +59,11 @@ if (isset($_POST['submit']) || isset($_POST['ajax'])) {
     $guests = trim($_POST['guests'] ?? 'Entire Property (6-12 Guests)');
     $aadhrno = trim($_POST['aadhrno'] ?? ($guests ?: 'ID Document Attached'));
     $fromdate = trim($_POST['checkin'] ?? '');
-    $dateformt1 = !empty($fromdate) ? date("Y-m-d", strtotime($fromdate)) : date("Y-m-d");
+    $parsedIn = !empty($fromdate) ? DateTime::createFromFormat('d/m/Y', $fromdate) : false;
+    $dateformt1 = $parsedIn ? $parsedIn->format('Y-m-d') : (!empty($fromdate) ? date("Y-m-d", strtotime(str_replace('/', '-', $fromdate))) : date("Y-m-d"));
     $tilldate = trim($_POST['checkout'] ?? '');
-    $dateformt2 = !empty($tilldate) ? date("Y-m-d", strtotime($tilldate)) : date("Y-m-d", strtotime("+1 day"));
+    $parsedOut = !empty($tilldate) ? DateTime::createFromFormat('d/m/Y', $tilldate) : false;
+    $dateformt2 = $parsedOut ? $parsedOut->format('Y-m-d') : (!empty($tilldate) ? date("Y-m-d", strtotime(str_replace('/', '-', $tilldate))) : date("Y-m-d", strtotime("+1 day")));
     $notes = trim($_POST['notes'] ?? ('Booking request for ' . $guests));
 
     $nights = max(1, (int) round((strtotime($dateformt2) - strtotime($dateformt1)) / 86400));
@@ -565,7 +567,7 @@ if (isset($_POST['submit']) || isset($_POST['ajax'])) {
                                     </label>
                                     <div class="relative">
                                         <i class="fa-regular fa-calendar absolute left-3.5 top-1/2 -translate-y-1/2 text-gray-400 text-xs pointer-events-none"></i>
-                                        <input type="text" id="check-in" name="checkin" required placeholder="Select check-in date" autocomplete="off" class="checkInDate booking-input w-full pl-9 pr-9 py-2.5 sm:py-3 rounded-xl border border-[#DFE4EA] bg-white text-xs sm:text-sm text-[#084D28] placeholder-gray-400 transition-all duration-200 cursor-pointer" />
+                                        <input type="text" id="check-in" name="checkin" required placeholder="dd/mm/yyyy" autocomplete="off" class="checkInDate booking-input w-full pl-9 pr-9 py-2.5 sm:py-3 rounded-xl border border-[#DFE4EA] bg-white text-xs sm:text-sm text-[#084D28] placeholder-gray-400 transition-all duration-200 cursor-pointer" />
                                         <i class="fa-regular fa-calendar-days absolute right-3.5 top-1/2 -translate-y-1/2 text-gray-400 text-xs pointer-events-none"></i>
                                     </div>
                                     <small class="invalid-feedback text-xs text-red-500 hidden mt-1">Please select a Check-In date.</small>
@@ -578,7 +580,7 @@ if (isset($_POST['submit']) || isset($_POST['ajax'])) {
                                     </label>
                                     <div class="relative">
                                         <i class="fa-regular fa-calendar absolute left-3.5 top-1/2 -translate-y-1/2 text-gray-400 text-xs pointer-events-none"></i>
-                                        <input type="text" id="check-out" name="checkout" required placeholder="Select check-out date" autocomplete="off" class="checkOutDate booking-input w-full pl-9 pr-9 py-2.5 sm:py-3 rounded-xl border border-[#DFE4EA] bg-white text-xs sm:text-sm text-[#084D28] placeholder-gray-400 transition-all duration-200 cursor-pointer" />
+                                        <input type="text" id="check-out" name="checkout" required placeholder="dd/mm/yyyy" autocomplete="off" class="checkOutDate booking-input w-full pl-9 pr-9 py-2.5 sm:py-3 rounded-xl border border-[#DFE4EA] bg-white text-xs sm:text-sm text-[#084D28] placeholder-gray-400 transition-all duration-200 cursor-pointer" />
                                         <i class="fa-regular fa-calendar-days absolute right-3.5 top-1/2 -translate-y-1/2 text-gray-400 text-xs pointer-events-none"></i>
                                     </div>
                                     <small class="invalid-feedback text-xs text-red-500 hidden mt-1">Please select a Check-Out date.</small>
@@ -772,19 +774,23 @@ if (isset($_POST['submit']) || isset($_POST['ajax'])) {
                 return [valreturn, returnclass];
             }
 
-            function parseStrictISODate(str) {
+            function parseStrictDMYDate(str) {
                 var trimmed = $.trim(str || '');
-                var match = /^(\d{4})-(\d{2})-(\d{2})$/.exec(trimmed);
+                var match = /^(\d{2})\/(\d{2})\/(\d{4})$/.exec(trimmed);
                 if (!match) return null;
-                var y = parseInt(match[1], 10);
+                var d = parseInt(match[1], 10);
                 var m = parseInt(match[2], 10);
-                var d = parseInt(match[3], 10);
+                var y = parseInt(match[3], 10);
                 var dt = new Date(y, m - 1, d);
                 if (dt.getFullYear() !== y || dt.getMonth() !== m - 1 || dt.getDate() !== d) {
                     return null;
                 }
                 dt.setHours(0, 0, 0, 0);
                 return dt;
+            }
+
+            function toISODateStr(dt) {
+                return $.datepicker.formatDate('yy-mm-dd', dt);
             }
 
             function setDateFieldError(inputEl, message) {
@@ -813,9 +819,9 @@ if (isset($_POST['submit']) || isset($_POST['ajax'])) {
                     setDateFieldError(checkinEl, showEmptyError ? 'Please select a Check-In date.' : '');
                     return !showEmptyError;
                 }
-                var parsed = parseStrictISODate(val);
+                var parsed = parseStrictDMYDate(val);
                 if (!parsed) {
-                    setDateFieldError(checkinEl, 'Please enter a valid Check-In date (YYYY-MM-DD).');
+                    setDateFieldError(checkinEl, 'Please enter a valid Check-In date (dd/mm/yyyy).');
                     return false;
                 }
                 var today = new Date();
@@ -824,7 +830,7 @@ if (isset($_POST['submit']) || isset($_POST['ajax'])) {
                     setDateFieldError(checkinEl, 'Check-In date cannot be in the past.');
                     return false;
                 }
-                if (disabledDates.indexOf(val) !== -1) {
+                if (disabledDates.indexOf(toISODateStr(parsed)) !== -1) {
                     setDateFieldError(checkinEl, 'Selected Check-In date is unavailable.');
                     return false;
                 }
@@ -844,9 +850,9 @@ if (isset($_POST['submit']) || isset($_POST['ajax'])) {
                     setDateFieldError(checkoutEl, showEmptyError ? 'Please select a Check-Out date.' : '');
                     return !showEmptyError;
                 }
-                var parsedOut = parseStrictISODate(val);
+                var parsedOut = parseStrictDMYDate(val);
                 if (!parsedOut) {
-                    setDateFieldError(checkoutEl, 'Please enter a valid Check-Out date (YYYY-MM-DD).');
+                    setDateFieldError(checkoutEl, 'Please enter a valid Check-Out date (dd/mm/yyyy).');
                     return false;
                 }
                 var today = new Date();
@@ -854,7 +860,7 @@ if (isset($_POST['submit']) || isset($_POST['ajax'])) {
                 var tomorrow = new Date(today.getTime());
                 tomorrow.setDate(tomorrow.getDate() + 1);
 
-                var parsedIn = checkinEl ? parseStrictISODate(checkinEl.value) : null;
+                var parsedIn = checkinEl ? parseStrictDMYDate(checkinEl.value) : null;
                 if (parsedIn) {
                     if (parsedOut <= parsedIn) {
                         setDateFieldError(checkoutEl, 'Check-Out date must be after Check-In date.');
@@ -864,7 +870,7 @@ if (isset($_POST['submit']) || isset($_POST['ajax'])) {
                     setDateFieldError(checkoutEl, 'Check-Out date must be after today.');
                     return false;
                 }
-                if (disabledDates.indexOf(val) !== -1) {
+                if (disabledDates.indexOf(toISODateStr(parsedOut)) !== -1) {
                     setDateFieldError(checkoutEl, 'Selected Check-Out date is unavailable.');
                     return false;
                 }
@@ -873,7 +879,7 @@ if (isset($_POST['submit']) || isset($_POST['ajax'])) {
             }
 
             $('.checkInDate').datepicker({
-                dateFormat: 'yy-mm-dd',
+                dateFormat: 'dd/mm/yy',
                 minDate: 0,
                 autoclose: true,
                 beforeShowDay: checkAvailability,
@@ -886,7 +892,7 @@ if (isset($_POST['submit']) || isset($_POST['ajax'])) {
             });
 
             $('.checkOutDate').datepicker({
-                dateFormat: 'yy-mm-dd',
+                dateFormat: 'dd/mm/yy',
                 minDate: 1,
                 autoclose: true,
                 beforeShowDay: checkAvailability,
