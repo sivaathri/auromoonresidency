@@ -827,6 +827,19 @@ if (isset($_POST['submit']) || isset($_POST['ajax'])) {
                         $(email).closest('div').next('.invalid-feedback').addClass('hidden');
                     }
 
+                    // Guests validation
+                    const guests = document.getElementById('guests');
+                    if (!guests || !guests.value.trim()) {
+                        if (guests) {
+                            guests.classList.add('border-red-500');
+                            $(guests).closest('div').next('.invalid-feedback').removeClass('hidden');
+                        }
+                        isValid = false;
+                    } else {
+                        guests.classList.remove('border-red-500');
+                        $(guests).closest('div').next('.invalid-feedback').addClass('hidden');
+                    }
+
                     // Dates validation
                     if (!validateCheckInField(true)) {
                         isValid = false;

@@ -780,6 +780,13 @@
                         emailEl.classList.remove('border-red-500'); $(emailEl).closest('div').next('.invalid-feedback').addClass('hidden');
                     }
 
+                    if (!guestsEl || !guestsEl.value.trim()) {
+                        if (guestsEl) { guestsEl.classList.add('border-red-500'); $(guestsEl).closest('div').next('.invalid-feedback').removeClass('hidden'); }
+                        isValid = false;
+                    } else {
+                        guestsEl.classList.remove('border-red-500'); $(guestsEl).closest('div').next('.invalid-feedback').addClass('hidden');
+                    }
+
                     if (!validateCheckInField(true)) isValid = false;
                     if (!validateCheckOutField(true)) isValid = false;
 
@@ -805,7 +812,7 @@
                         mobnumber: mobEl ? mobEl.value.trim() : '',
                         email: emailEl ? emailEl.value.trim() : '',
                         reply_to: emailEl ? emailEl.value.trim() : '',
-                        guests: guestsEl ? guestsEl.value : 'Entire Property',
+                        guests: (guestsEl && guestsEl.value.trim()) ? guestsEl.value.trim() : 'Entire Property',
                         checkin: document.getElementById('check-in').value || '',
                         checkout: document.getElementById('check-out').value || '',
                         document_name: 'Not Required'
