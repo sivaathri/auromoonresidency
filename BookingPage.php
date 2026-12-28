@@ -2,51 +2,7 @@
 ob_start();
 date_default_timezone_set('Asia/Kolkata');
 
-$dbconn = null;
-try {
-    if (file_exists(__DIR__ . '/dbconfig.php')) {
-        @include(__DIR__ . '/dbconfig.php');
-    }
-} catch (Throwable $e) {
-    $dbconn = null;
-}
-
-function daterange($first, $last, $step = '+1 day', $output_format = 'Y-m-d')
-{
-    $dates = array();
-    $current = strtotime($first);
-    $last = strtotime($last);
-
-    while ($current <= $last) {
-        $dates[] = date($output_format, $current);
-        $current = strtotime($step, $current);
-    }
-    return $dates;
-}
-
 $individual_dates = array();
-try {
-    if (isset($dbconn) && $dbconn instanceof PDO) {
-        $select = "SELECT checkin,checkout FROM users WHERE request_status=1";
-        $statement = $dbconn->prepare($select);
-        $statement->execute();
-        if ($statement->rowCount() > 0) {
-            $i = 0;
-            $range = array();
-            while ($result = $statement->fetchObject()) {
-                $range[$i] = daterange($result->checkin, $result->checkout);
-                $i++;
-            }
-            foreach ($range as $ranges) {
-                foreach ($ranges as $many_ranges) {
-                    $individual_dates[] = $many_ranges;
-                }
-            }
-        }
-    }
-} catch (Throwable $e) {
-    // Graceful fallback if database connection is pending
-}
 $json_array = json_encode($individual_dates);
 
 $bookingSuccess = false;
@@ -82,28 +38,6 @@ if (isset($_POST['submit']) || isset($_POST['ajax'])) {
         } elseif (!empty($_FILES['aad_pdf']['type'])) {
             $uploadedMimeType = $_FILES['aad_pdf']['type'];
         }
-    }
-
-    // Optional DB save (non-blocking if admin/DB is not used)
-    $lastInsertId = null;
-    try {
-        if (isset($dbconn) && $dbconn instanceof PDO) {
-            $sql = "INSERT INTO users (name,mobnumber,email,aadhrno,checkin,checkout,notes,aadhaar_pdf) 
-                    VALUES (:name,:mobnumber,:email,:aadhrno,:dateformt1,:dateformt2,:notes,:aadhaar_pdf)";
-            $insert = $dbconn->prepare($sql);
-            $insert->bindParam(':name', $name, PDO::PARAM_STR);
-            $insert->bindParam(':mobnumber', $mobnumber, PDO::PARAM_STR);
-            $insert->bindParam(':aadhrno', $aadhrno, PDO::PARAM_STR);
-            $insert->bindParam(':dateformt1', $dateformt1, PDO::PARAM_STR);
-            $insert->bindParam(':dateformt2', $dateformt2, PDO::PARAM_STR);
-            $insert->bindParam(':notes', $notes, PDO::PARAM_STR);
-            $insert->bindParam(':email', $email, PDO::PARAM_STR);
-            $insert->bindParam(':aadhaar_pdf', $aadhaar_pdf, PDO::PARAM_STR);
-            $insert->execute();
-            $lastInsertId = $dbconn->lastInsertId();
-        }
-    } catch (Throwable $e) {
-        // Continue to email delivery even if DB is unavailable
     }
 
     // Flush AJAX JSON response immediately (disable gzip buffering so browser gets it in <100ms)

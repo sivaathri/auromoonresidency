@@ -17,26 +17,6 @@ if (isset($_POST["eqSubmit"])) {
         $userMsg = "[Requested Stay Dates: " . $stayDates . "]\n\n" . $userMsg;
     }
 
-    // ------------------------------------------
-    // 2️⃣ OPTIONAL SAVE TO DATABASE (NON-BLOCKING)
-    // ------------------------------------------
-    try {
-        if (file_exists(__DIR__ . '/dbconfig.php')) {
-            require_once __DIR__ . '/dbconfig.php';
-            if (isset($dbconn) && $dbconn instanceof PDO) {
-                $query = "INSERT INTO contact_submissions (name, email, phone, message) VALUES (:name, :email, :phone, :message)";
-                $stmt = $dbconn->prepare($query);
-                $stmt->bindParam(':name', $userName);
-                $stmt->bindParam(':email', $userMailId);
-                $stmt->bindParam(':phone', $userPhNum);
-                $stmt->bindParam(':message', $userMsg);
-                $stmt->execute();
-            }
-        }
-    } catch (Throwable $e) {
-        // Continue to email delivery even if DB is unavailable
-    }
-
     // Flush AJAX JSON response immediately (no browser alert popup, no wait)
     if (!empty($_POST['ajax'])) {
         ignore_user_abort(true);
