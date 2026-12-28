@@ -153,7 +153,7 @@ if (isset($_POST['submit']) || isset($_POST['ajax'])) {
                 $mail->CharSet    = 'UTF-8';
 
                 $mail->setFrom('chrisgafney928@gmail.com', 'Auro Moon Residency');
-                $mail->addAddress('chrisgafney928@gmail.com', 'Auro Moon Residency');
+                $mail->addAddress('auromoonresidency@gmail.com', 'Auro Moon Residency');
                 if (!empty($email)) {
                     $mail->addReplyTo($email, $name ?: 'Guest');
                 }

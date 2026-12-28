@@ -43,12 +43,12 @@
           "@type": "LodgingBusiness",
           "@id": "https://www.auromoonresidency.com/#lodging",
           "name": "Auro Moon Residency",
-          "description": "Private entire-property homestay in Anna Nagar, Pondicherry near Auroville for families, couples, and groups of 6 to 12 guests, featuring 2BHK and 3BHK suites.",
+          "description": "Private entire-property homestay in Irumbai Village, Auroville, Tamil Nadu near Pondicherry for families, couples, and groups of 6 to 12 guests, featuring 2BHK and 3BHK suites.",
           "url": "https://www.auromoonresidency.com/",
           "telephone": "+91-8098299921",
-          "email": "info@auromoonresidency.com",
+          "email": "auromoonresidency@gmail.com",
           "priceRange": "₹8,000 - ₹12,000",
-          "hasMap": "https://www.google.com/maps/dir/?api=1&destination=92,+12th+Cross+St,+Anna+Nagar,+Pondicherry,+605013",
+          "hasMap": "https://www.google.com/maps/dir/?api=1&destination=No.+89,+6th+Cross,+Universal+Farm+House,+Irumbai+Village,+Auroville,+Tamil+Nadu+605111",
           "image": [
             {
               "@type": "ImageObject",
@@ -64,10 +64,10 @@
           ],
           "address": {
             "@type": "PostalAddress",
-            "streetAddress": "92, 12th Cross St, Anna Nagar",
-            "addressLocality": "Pondicherry",
-            "addressRegion": "Puducherry",
-            "postalCode": "605013",
+            "streetAddress": "No. 89, 6th Cross, Universal Farm House, Irumbai Village",
+            "addressLocality": "Auroville",
+            "addressRegion": "Tamil Nadu",
+            "postalCode": "605111",
             "addressCountry": "IN"
           },
           "areaServed": [
@@ -115,7 +115,7 @@
               "name": "Where is Auro Moon Residency located?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Auro Moon Residency is located at 92, 12th Cross St, Anna Nagar, Pondicherry, 605013, India, close to Pondicherry attractions and within driving distance of Auroville."
+                "text": "Auro Moon Residency is located at No. 89, 6th Cross, Universal Farm House, Irumbai Village, Auroville, Tamil Nadu 605111, India, close to Pondicherry attractions and within driving distance of Auroville."
               }
             },
             {
@@ -155,7 +155,7 @@
               "name": "How can I contact Auro Moon Residency?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "You can contact us by phone or WhatsApp at +91 80982 99921, email info@auromoonresidency.com, or submit a message on our Contact Us page."
+                "text": "You can contact us by phone or WhatsApp at +91 80982 99921, email auromoonresidency@gmail.com, or submit a message on our Contact Us page."
               }
             },
             {
@@ -171,7 +171,7 @@
               "name": "Is Auro Moon Residency suitable for visitors to Pondicherry?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Yes. Its private entire-property layout, equipped kitchen, and Anna Nagar location make it well suited for families, couples, and group travelers visiting Pondicherry and nearby Auroville."
+                "text": "Yes. Its private entire-property layout, equipped kitchen, and Irumbai Village, Auroville location make it well suited for families, couples, and group travelers visiting Pondicherry and nearby Auroville."
               }
             },
             {
@@ -179,7 +179,7 @@
               "name": "How can I reach Auro Moon Residency?",
               "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Navigate to 92, 12th Cross St, Anna Nagar, Pondicherry, 605013 using the Google Maps directions link on our Contact page or footer, or contact us for cab and travel support."
+                "text": "Navigate to No. 89, 6th Cross, Universal Farm House, Irumbai Village, Auroville, Tamil Nadu 605111 using the Google Maps directions link on our Contact page or footer, or contact us for cab and travel support."
               }
             }
           ]
@@ -743,7 +743,7 @@
 
                     <!-- Description -->
                     <p class="text-[#556270] text-base md:text-lg leading-relaxed mb-8 font-normal font-brand-sans">
-                        Auro Moon Residency is a single-property private homestay located in Anna Nagar, Pondicherry, offering convenient access to both Pondicherry attractions and Auroville. We provide a peaceful, clean, and comfortable stay with modern amenities and a swimming pool—ideal for families, couples, and group travelers.
+                        Auro Moon Residency is a single-property private homestay located in Irumbai Village, Auroville, Tamil Nadu, offering convenient access to both Pondicherry attractions and Auroville. We provide a peaceful, clean, and comfortable stay with modern amenities and a swimming pool—ideal for families, couples, and group travelers.
                     </p>
 
                     <!-- CTA Button -->
@@ -1660,7 +1660,7 @@ if (!function_exists('getHighResImg')) {
                 <div id="faq-ans-2" class="faq-panel">
                     <div class="overflow-hidden">
                         <p class="px-5 sm:px-6 pb-5 text-sm text-[#556270] leading-relaxed m-0">
-                            We are located at 92, 12th Cross St, Anna Nagar, Pondicherry, 605013, India—close to Pondicherry attractions and within driving distance of Auroville.
+                            We are located at No. 89, 6th Cross, Universal Farm House, Irumbai Village, Auroville, Tamil Nadu 605111, India—close to Pondicherry attractions and within driving distance of Auroville.
                         </p>
                     </div>
                 </div>
@@ -1740,7 +1740,7 @@ if (!function_exists('getHighResImg')) {
                 <div id="faq-ans-7" class="faq-panel">
                     <div class="overflow-hidden">
                         <p class="px-5 sm:px-6 pb-5 text-sm text-[#556270] leading-relaxed m-0">
-                            Call or WhatsApp us at <a href="tel:8098299921" class="text-[#A6680E] font-semibold underline hover:text-[#084D28]">+91 80982 99921</a>, email <a href="mailto:info@auromoonresidency.com" class="text-[#A6680E] font-semibold underline hover:text-[#084D28]">info@auromoonresidency.com</a>, or message us via <a href="./contact-us.php" class="text-[#A6680E] font-semibold underline hover:text-[#084D28]">Contact Us</a>.
+                            Call or WhatsApp us at <a href="tel:8098299921" class="text-[#A6680E] font-semibold underline hover:text-[#084D28]">+91 80982 99921</a>, email <a href="mailto:auromoonresidency@gmail.com" class="text-[#A6680E] font-semibold underline hover:text-[#084D28]">auromoonresidency@gmail.com</a>, or message us via <a href="./contact-us.php" class="text-[#A6680E] font-semibold underline hover:text-[#084D28]">Contact Us</a>.
                         </p>
                     </div>
                 </div>
@@ -1772,7 +1772,7 @@ if (!function_exists('getHighResImg')) {
                 <div id="faq-ans-9" class="faq-panel">
                     <div class="overflow-hidden">
                         <p class="px-5 sm:px-6 pb-5 text-sm text-[#556270] leading-relaxed m-0">
-                            Yes. Its private entire-property layout, equipped kitchen, and Anna Nagar location make it well suited for families, couples, and groups exploring Pondicherry and nearby Auroville.
+                            Yes. Its private entire-property layout, equipped kitchen, and Irumbai Village, Auroville location make it well suited for families, couples, and groups exploring Pondicherry and nearby Auroville.
                         </p>
                     </div>
                 </div>
@@ -1788,7 +1788,7 @@ if (!function_exists('getHighResImg')) {
                 <div id="faq-ans-10" class="faq-panel">
                     <div class="overflow-hidden">
                         <p class="px-5 sm:px-6 pb-5 text-sm text-[#556270] leading-relaxed m-0">
-                            Navigate to 92, 12th Cross St, Anna Nagar, Pondicherry, 605013 using the <a href="https://www.google.com/maps/dir/?api=1&destination=92,+12th+Cross+St,+Anna+Nagar,+Pondicherry,+605013" target="_blank" rel="noopener noreferrer" class="text-[#A6680E] font-semibold underline hover:text-[#084D28]">Google Maps directions link</a>, or reach out for cab and travel support.
+                            Navigate to No. 89, 6th Cross, Universal Farm House, Irumbai Village, Auroville, Tamil Nadu 605111 using the <a href="https://www.google.com/maps/dir/?api=1&destination=No.+89,+6th+Cross,+Universal+Farm+House,+Irumbai+Village,+Auroville,+Tamil+Nadu+605111" target="_blank" rel="noopener noreferrer" class="text-[#A6680E] font-semibold underline hover:text-[#084D28]">Google Maps directions link</a>, or reach out for cab and travel support.
                         </p>
                     </div>
                 </div>
@@ -1987,7 +1987,7 @@ document.addEventListener('DOMContentLoaded', function() {
             DIRECTIONS
         </h2>
         <div class="pb-3">
-            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d243.97254453737554!2d79.80971806108442!3d11.93562946751948!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a536174f703e3bd%3A0xc201ded8a0aaae5a!2s92%2C%2012th%20Cross%20St%2C%20Anna%20Nagar%2C%20Pondicherry%2C%20605013!5e0!3m2!1sen!2sin!4v1660889513828!5m2!1sen!2sin" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            <iframe src="https://maps.google.com/maps?q=No.+89,+6th+Cross,+Universal+Farm+House,+Irumbai+Village,+Auroville,+Tamil+Nadu+605111&t=&z=15&ie=UTF8&iwloc=&output=embed" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
         </div>
     </div>
    </div> -->

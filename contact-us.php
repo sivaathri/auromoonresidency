@@ -176,8 +176,8 @@
                         </div>
                         <div class="min-w-0 flex-1">
                             <span class="text-[11px] font-bold text-gray-500 block uppercase tracking-wide leading-tight">Email Us</span>
-                            <a href="mailto:info@auromoonresidency.com" class="text-sm sm:text-[15px] font-bold text-[#0B3D22] hover:text-[#C88212] transition-colors leading-snug block mt-0.5 no-underline break-all">
-                                info@auromoonresidency.com
+                            <a href="mailto:auromoonresidency@gmail.com" class="text-sm sm:text-[15px] font-bold text-[#0B3D22] hover:text-[#C88212] transition-colors leading-snug block mt-0.5 no-underline break-all">
+                                auromoonresidency@gmail.com
                             </a>
                             <span class="text-[11px] text-gray-400 block mt-0.5 leading-tight">We'll respond within 24 hours</span>
                         </div>
@@ -191,8 +191,8 @@
                         <div class="min-w-0 flex-1">
                             <span class="text-[11px] font-bold text-gray-500 block uppercase tracking-wide leading-tight">Our Location</span>
                             <span class="text-sm sm:text-[15px] font-bold text-[#0B3D22] block leading-snug mt-0.5">Auro Moon Residency</span>
-                            <span class="text-xs text-[#525D6C] block mt-0.5 leading-tight">92, 12th Cross St, Anna Nagar</span>
-                            <span class="text-[11px] text-gray-400 block mt-0.5 leading-tight">Pondicherry, 605013, India</span>
+                            <span class="text-xs text-[#525D6C] block mt-0.5 leading-tight">No. 89, 6th Cross, Universal Farm House, Irumbai Village</span>
+                            <span class="text-[11px] text-gray-400 block mt-0.5 leading-tight">Auroville, Tamil Nadu 605111, India</span>
                         </div>
                     </div>
 
@@ -223,7 +223,7 @@
                             <a href="https://wa.me/918098299921" target="_blank" rel="noopener noreferrer" class="w-8 h-8 rounded-full bg-[#F6ECD8] hover:bg-[#EBDBC8] text-[#8C5D19] flex items-center justify-center text-xs transition-all shadow-sm no-underline" title="WhatsApp">
                                 <i class="fa-brands fa-whatsapp"></i>
                             </a>
-                            <a href="https://www.google.com/maps/dir/?api=1&destination=92,+12th+Cross+St,+Anna+Nagar,+Pondicherry,+605013" target="_blank" rel="noopener noreferrer" class="w-8 h-8 rounded-full bg-[#F6ECD8] hover:bg-[#EBDBC8] text-[#8C5D19] flex items-center justify-center text-xs transition-all shadow-sm no-underline" title="Directions on Google Maps">
+                            <a href="https://www.google.com/maps/dir/?api=1&destination=No.+89,+6th+Cross,+Universal+Farm+House,+Irumbai+Village,+Auroville,+Tamil+Nadu+605111" target="_blank" rel="noopener noreferrer" class="w-8 h-8 rounded-full bg-[#F6ECD8] hover:bg-[#EBDBC8] text-[#8C5D19] flex items-center justify-center text-xs transition-all shadow-sm no-underline" title="Directions on Google Maps">
                                 <i class="fa-solid fa-map-location-dot"></i>
                             </a>
                         </div>

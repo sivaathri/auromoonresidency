@@ -31,7 +31,7 @@
                 <div class="flex items-start gap-3">
                     <i class="fa-solid fa-location-dot text-[#1F2937] text-base mt-0.5"></i>
                     <div>
-                        <div class="text-sm font-bold text-[#1F2937]">92, 12th Cross St, Anna Nagar, Pondicherry 605013</div>
+                        <div class="text-sm font-bold text-[#1F2937]">No. 89, 6th Cross, Universal Farm House, Irumbai Village, Auroville, Tamil Nadu 605111</div>
                         <div class="text-xs text-[#6B7788] mt-0.5">Close to Pondicherry attractions &amp; Auroville</div>
                     </div>
                 </div>
@@ -116,8 +116,8 @@
                     <!-- Email -->
                     <div class="flex items-center gap-3.5">
                         <i class="fa-regular fa-envelope text-[#232F3E] text-base w-4 text-center"></i>
-                        <a href="mailto:info@auromoonresidency.com" class="text-sm font-medium text-[#232F3E] hover:text-[#C88212] transition-colors no-underline break-all">
-                            info@auromoonresidency.com
+                        <a href="mailto:auromoonresidency@gmail.com" class="text-sm font-medium text-[#232F3E] hover:text-[#C88212] transition-colors no-underline break-all">
+                            auromoonresidency@gmail.com
                         </a>
                     </div>
 
@@ -125,8 +125,8 @@
                     <div class="flex items-start gap-3.5">
                         <i class="fa-solid fa-location-dot text-[#232F3E] text-base w-4 text-center mt-0.5"></i>
                         <div>
-                            <span class="text-sm font-bold text-[#1F2937] block">92, 12th Cross St, Anna Nagar</span>
-                            <span class="text-xs text-[#6B7788] block mt-0.5">Pondicherry, 605013, India</span>
+                            <span class="text-sm font-bold text-[#1F2937] block">No. 89, 6th Cross, Universal Farm House, Irumbai Village</span>
+                            <span class="text-xs text-[#6B7788] block mt-0.5">Auroville, Tamil Nadu 605111, India</span>
                         </div>
                     </div>
 
@@ -145,7 +145,7 @@
                             <i class="fa-brands fa-whatsapp text-base"></i>
                         </a>
                         <!-- Location Map -->
-                        <a href="https://www.google.com/maps/dir/?api=1&destination=92,+12th+Cross+St,+Anna+Nagar,+Pondicherry,+605013" target="_blank" rel="noopener noreferrer" class="w-10 h-10 rounded-full bg-[#F5ECE0] hover:bg-[#EBDBC8] text-[#4A3B2C] hover:text-[#1E2530] flex items-center justify-center transition-all duration-200 no-underline shadow-sm" title="Directions on Google Maps">
+                        <a href="https://www.google.com/maps/dir/?api=1&destination=No.+89,+6th+Cross,+Universal+Farm+House,+Irumbai+Village,+Auroville,+Tamil+Nadu+605111" target="_blank" rel="noopener noreferrer" class="w-10 h-10 rounded-full bg-[#F5ECE0] hover:bg-[#EBDBC8] text-[#4A3B2C] hover:text-[#1E2530] flex items-center justify-center transition-all duration-200 no-underline shadow-sm" title="Directions on Google Maps">
                             <i class="fa-solid fa-map-location-dot text-sm"></i>
                         </a>
                     </div>
