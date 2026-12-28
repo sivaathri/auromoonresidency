@@ -317,16 +317,14 @@ if (isset($_POST['submit']) || isset($_POST['ajax'])) {
         
         <!-- Left Background Villa Terrace Photo (Desktop) -->
         <div class="absolute inset-y-0 left-0 w-full lg:w-[60%] xl:w-[57%] bg-cover bg-left bg-no-repeat pointer-events-none z-0" style="background-image: url('./assect/images/booking_terrace_bg.jpg');">
-            <!-- Desktop Soft Ivory Wash for Text Contrast -->
-            <div class="absolute inset-0 bg-gradient-to-r from-[#FAF6F1]/80 via-[#FAF6F1]/65 to-[#FAF6F1]/90 hidden lg:block"></div>
             <!-- Organic Right Fade into Ivory Background -->
-            <div class="absolute inset-y-0 right-0 w-44 lg:w-64 bg-gradient-to-r from-transparent via-[#FAF6F1]/80 to-[#FAF6F1] hidden lg:block"></div>
+            <div class="absolute inset-y-0 right-0 w-36 lg:w-56 bg-gradient-to-r from-transparent via-[#FAF6F1]/60 to-[#FAF6F1] hidden lg:block"></div>
             <!-- Top Fade -->
-            <div class="absolute inset-x-0 top-0 h-20 bg-gradient-to-b from-[#FAF6F1]/85 to-transparent hidden lg:block"></div>
+            <div class="absolute inset-x-0 top-0 h-14 bg-gradient-to-b from-[#FAF6F1]/60 to-transparent hidden lg:block"></div>
             <!-- Bottom Fade into bottom bar -->
-            <div class="absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-[#FAF6F1] to-transparent hidden lg:block"></div>
+            <div class="absolute inset-x-0 bottom-0 h-16 bg-gradient-to-t from-[#FAF6F1] to-transparent hidden lg:block"></div>
             <!-- Mobile Backdrop Overlay for legibility -->
-            <div class="absolute inset-0 bg-[#FAF6F1]/88 lg:hidden block"></div>
+            <div class="absolute inset-0 bg-[#FAF6F1]/80 lg:hidden block"></div>
         </div>
 
         <!-- Foreground Content Container -->
@@ -335,7 +333,7 @@ if (isset($_POST['submit']) || isset($_POST['ajax'])) {
             <div class="flex flex-col lg:flex-row items-center lg:items-start justify-between gap-10 lg:gap-10 xl:gap-14">
                 
                 <!-- ===================== LEFT SIDE: EDITORIAL HERO & TRUST BADGES ===================== -->
-                <div class="hero-editorial-column w-full lg:flex-initial lg:w-auto lg:max-w-xl xl:max-w-2xl mt-2 lg:mt-12 xl:mt-16 2xl:mt-20 p-5 sm:p-7 lg:p-9 rounded-3xl bg-[#FAF6F1]/88 backdrop-blur-sm border border-[#ECE6DC]/80 shadow-[0_12px_36px_rgba(20,35,50,0.05)]">
+                <div class="hero-editorial-column w-full lg:flex-initial lg:w-auto lg:max-w-xl xl:max-w-2xl mt-2 lg:mt-12 xl:mt-16 2xl:mt-20 p-5 sm:p-7 lg:p-9 rounded-3xl bg-[#FAF6F1]/92 backdrop-blur-sm border border-[#ECE6DC]/80 shadow-[0_12px_36px_rgba(20,35,50,0.06)]">
                     
                     <!-- Kicker: PLAN YOUR GETAWAY with gold bar -->
                     <div class="flex items-center gap-3 mb-3.5 sm:mb-4">

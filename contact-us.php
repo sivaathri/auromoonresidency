@@ -15,7 +15,7 @@
     <meta property="og:title" content="Contact Us | Auro Moon Residency Homestay Pondicherry" />
     <meta property="og:description" content="Reach out to Auro Moon Residency in Pondicherry by phone, email, WhatsApp, or contact form." />
     <meta property="og:url" content="https://www.auromoonresidency.com/contact-us.php" />
-    <meta property="og:image" content="https://www.auromoonresidency.com/assect/images/contact_villa_bg.jpg" />
+    <meta property="og:image" content="https://www.auromoonresidency.com/assect/images/contact_villa_bg.jpg?v=2" />
     <meta name="twitter:card" content="summary_large_image" />
     <script type="application/ld+json">
     {
@@ -73,7 +73,7 @@
     <main class="relative flex-1 w-full overflow-hidden bg-[#FAF7F2]">
         
         <!-- Right Background Villa Entrance Photo (Desktop) -->
-        <div class="absolute inset-y-0 right-0 w-full lg:w-[50%] xl:w-[48%] bg-cover bg-center bg-no-repeat pointer-events-none z-0 hidden lg:block" style="background-image: url('./assect/images/contact_villa_bg.jpg');">
+        <div class="absolute inset-y-0 right-0 w-full lg:w-[50%] xl:w-[48%] bg-cover bg-center bg-no-repeat pointer-events-none z-0 hidden lg:block" style="background-image: url('./assect/images/contact_villa_bg.jpg?v=2');">
             <!-- Subtle gradient scrim at left edge of image to ensure smooth blend with SVG curve -->
             <div class="absolute inset-y-0 left-0 w-24 bg-gradient-to-r from-[#FAF7F2] to-transparent"></div>
         </div>
@@ -118,7 +118,7 @@
         </div>
 
         <!-- Mobile Villa Entrance Banner (Visible on mobile/tablet screens < lg) -->
-        <div class="relative w-full h-64 sm:h-80 bg-cover bg-center lg:hidden block overflow-hidden" style="background-image: url('./assect/images/contact_villa_bg.jpg');">
+        <div class="relative w-full h-64 sm:h-80 bg-cover bg-center lg:hidden block overflow-hidden" style="background-image: url('./assect/images/contact_villa_bg.jpg?v=2');">
             <div class="absolute inset-0 bg-gradient-to-t from-[#FAF7F2] via-transparent to-black/25"></div>
         </div>
 
