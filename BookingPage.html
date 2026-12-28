@@ -341,9 +341,12 @@
                         <form name="booking" method="POST" data-netlify="true" autocomplete="on" class="needs-validation" novalidate enctype="multipart/form-data" id="bookingForm">
                             <input type="hidden" name="form-name" value="booking">
                             
-                            <!-- Hidden inputs for legacy DB schema compatibility -->
+                            <!-- Hidden inputs for legacy DB & EmailJS compatibility -->
                             <input type="hidden" name="aadhrno" id="aadhrno" value="ID Document Attached">
                             <input type="hidden" name="notes" id="notes" value="Rooms are Booked">
+                            <input type="hidden" name="to_email" value="auromoonresidency@gmail.com">
+                            <input type="hidden" name="reply_to" id="emailjsReplyTo" value="">
+                            <input type="hidden" name="document_name" id="emailjsDocName" value="">
 
                             <!-- Row 1: Full Name & Mobile Number -->
                             <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-4">
@@ -865,6 +868,12 @@
                     var EMAILJS_SERVICE_ID  = 'service_4jh8pta';
                     var EMAILJS_TEMPLATE_ID = 'template_zw4m0zb';
 
+                    var docNameVal = (fileEl && fileEl.files && fileEl.files[0]) ? fileEl.files[0].name : 'Attached';
+                    var replyToHidden = document.getElementById('emailjsReplyTo');
+                    var docNameHidden = document.getElementById('emailjsDocName');
+                    if (replyToHidden) replyToHidden.value = emailEl ? emailEl.value.trim() : '';
+                    if (docNameHidden) docNameHidden.value = docNameVal;
+
                     var templateParams = {
                         to_email: 'auromoonresidency@gmail.com',
                         name: nameEl ? nameEl.value.trim() : '',
@@ -874,7 +883,7 @@
                         guests: guestsEl ? guestsEl.value : 'Entire Property',
                         checkin: document.getElementById('check-in').value || '',
                         checkout: document.getElementById('check-out').value || '',
-                        document_name: (fileEl && fileEl.files && fileEl.files[0]) ? fileEl.files[0].name : 'Attached'
+                        document_name: docNameVal
                     };
 
                     var showBookingSuccess = function() {
@@ -911,12 +920,19 @@
                     }
 
                     emailjs.init({ publicKey: EMAILJS_PUBLIC_KEY });
-                    emailjs.send(EMAILJS_SERVICE_ID, EMAILJS_TEMPLATE_ID, templateParams)
+                    emailjs.sendForm(EMAILJS_SERVICE_ID, EMAILJS_TEMPLATE_ID, bookingForm)
                         .then(function() {
                             showBookingSuccess();
                         })
-                        .catch(function(err) {
-                            showBookingError((err && err.text) ? err.text : 'Failed to send booking request via EmailJS. Please try again.');
+                        .catch(function() {
+                            // Fallback to text params if EmailJS plan restricts file attachment size
+                            emailjs.send(EMAILJS_SERVICE_ID, EMAILJS_TEMPLATE_ID, templateParams)
+                                .then(function() {
+                                    showBookingSuccess();
+                                })
+                                .catch(function(err) {
+                                    showBookingError((err && err.text) ? err.text : 'Failed to send booking request via EmailJS. Please try again.');
+                                });
                         });
                 });
             }
