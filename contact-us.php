@@ -286,12 +286,28 @@
                             </div>
 
                             <!-- Submit Button -->
-                            <button type="submit" name="eqSubmit" class="w-full py-3.5 rounded-xl bg-gradient-to-r from-[#E59F1E] to-[#C88212] hover:from-[#d5962e] hover:to-[#be801a] text-white font-bold text-sm sm:text-base flex items-center justify-center gap-2 shadow-md hover:shadow-lg hover:-translate-y-0.5 transition-all duration-200 cursor-pointer border-0">
-                                <i class="fa-regular fa-paper-plane text-xs"></i>
-                                <span>Send Message</span>
+                            <button type="submit" id="contactSubmitBtn" name="eqSubmit" class="w-full py-3.5 rounded-xl bg-gradient-to-r from-[#E59F1E] to-[#C88212] hover:from-[#d5962e] hover:to-[#be801a] text-white font-bold text-sm sm:text-base flex items-center justify-center gap-2 shadow-md hover:shadow-lg hover:-translate-y-0.5 transition-all duration-200 cursor-pointer border-0">
+                                <i id="contactBtnIcon" class="fa-regular fa-paper-plane text-xs"></i>
+                                <span id="contactBtnText">Send Message</span>
                             </button>
 
                         </form>
+
+                        <!-- In-UI Success State -->
+                        <div id="contactSuccessCard" class="hidden py-6 px-4 sm:px-6 text-center rounded-2xl bg-[#F4F9F6] border border-[#CBE4D5]">
+                            <div class="w-14 h-14 rounded-full bg-[#084D28] text-white flex items-center justify-center text-2xl mx-auto mb-4 shadow-md">
+                                <i class="fa-solid fa-check"></i>
+                            </div>
+                            <h4 class="font-brand-serif text-2xl font-bold text-[#084D28] mb-2">
+                                Message Sent Successfully!
+                            </h4>
+                            <p class="text-xs sm:text-sm text-[#425161] leading-relaxed max-w-sm mx-auto mb-5">
+                                Thank you, <span id="contactSuccessName" class="font-bold text-[#084D28]">Guest</span>! Your message has been sent to our team at Auro Moon Residency. We will contact you shortly.
+                            </p>
+                            <button type="button" id="sendAnotherMsgBtn" class="px-6 py-2.5 rounded-xl bg-[#084D28] hover:bg-[#063A1E] text-white text-xs sm:text-sm font-semibold transition-all duration-200 cursor-pointer border-0 shadow-xs">
+                                Send Another Message
+                            </button>
+                        </div>
                     </div>
                 </div>
 
@@ -303,6 +319,72 @@
 
     <!-- Master Footer Component -->
     <?php include('Footer.php'); ?>
+
+    <script>
+        (function() {
+            const form = document.getElementById('contactUsForm');
+            const successCard = document.getElementById('contactSuccessCard');
+            const successName = document.getElementById('contactSuccessName');
+            const submitBtn = document.getElementById('contactSubmitBtn');
+            const btnText = document.getElementById('contactBtnText');
+            const btnIcon = document.getElementById('contactBtnIcon');
+            const anotherBtn = document.getElementById('sendAnotherMsgBtn');
+
+            if (new URLSearchParams(window.location.search).get('sent') === '1' && form && successCard) {
+                form.classList.add('hidden');
+                successCard.classList.remove('hidden');
+            }
+
+            if (form) {
+                form.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    if (submitBtn) submitBtn.disabled = true;
+                    if (btnText) btnText.textContent = 'Sending Message...';
+                    if (btnIcon) btnIcon.className = 'fa-solid fa-spinner fa-spin text-xs';
+
+                    const formData = new FormData(form);
+                    formData.append('eqSubmit', '1');
+                    formData.append('ajax', '1');
+
+                    fetch('contactBackend.php', {
+                        method: 'POST',
+                        body: formData
+                    })
+                    .then(res => res.json())
+                    .then(data => {
+                        if (data && data.status === 'success') {
+                            if (successName) successName.textContent = data.name || 'Guest';
+                            form.classList.add('hidden');
+                            if (successCard) {
+                                successCard.classList.remove('hidden');
+                                successCard.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                            }
+                        } else {
+                            if (submitBtn) submitBtn.disabled = false;
+                            if (btnText) btnText.textContent = 'Send Message';
+                            if (btnIcon) btnIcon.className = 'fa-regular fa-paper-plane text-xs';
+                        }
+                    })
+                    .catch(() => {
+                        if (submitBtn) submitBtn.disabled = false;
+                        if (btnText) btnText.textContent = 'Send Message';
+                        if (btnIcon) btnIcon.className = 'fa-regular fa-paper-plane text-xs';
+                    });
+                });
+            }
+
+            if (anotherBtn && form && successCard) {
+                anotherBtn.addEventListener('click', function() {
+                    form.reset();
+                    if (submitBtn) submitBtn.disabled = false;
+                    if (btnText) btnText.textContent = 'Send Message';
+                    if (btnIcon) btnIcon.className = 'fa-regular fa-paper-plane text-xs';
+                    successCard.classList.add('hidden');
+                    form.classList.remove('hidden');
+                });
+            }
+        })();
+    </script>
 
 </body>
 </html>
