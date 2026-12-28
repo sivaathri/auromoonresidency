@@ -499,12 +499,28 @@
                             </div>
 
                             <!-- Submit Button -->
-                            <button type="submit" name="submit" class="w-full py-3.5 sm:py-4 rounded-xl bg-[#084D28] hover:bg-[#123533] text-white font-bold text-sm sm:text-[15px] shadow-[0_8px_22px_rgba(25,70,67,0.3)] hover:shadow-[0_12px_28px_rgba(25,70,67,0.45)] hover:-translate-y-0.5 transition-all duration-200 cursor-pointer border-0 flex items-center justify-center gap-2.5">
-                                <span>Confirm Booking Request</span>
-                                <i class="fa-solid fa-arrow-right text-xs"></i>
+                            <button type="submit" id="confirmBookingBtn" name="submit" class="w-full py-3.5 sm:py-4 rounded-xl bg-[#084D28] hover:bg-[#123533] text-white font-bold text-sm sm:text-[15px] shadow-[0_8px_22px_rgba(25,70,67,0.3)] hover:shadow-[0_12px_28px_rgba(25,70,67,0.45)] hover:-translate-y-0.5 transition-all duration-200 cursor-pointer border-0 flex items-center justify-center gap-2.5">
+                                <span id="confirmBtnText">Confirm Booking Request</span>
+                                <i id="confirmBtnIcon" class="fa-solid fa-arrow-right text-xs"></i>
                             </button>
 
                         </form>
+
+                        <!-- In-UI Booking Confirmation Card -->
+                        <div id="bookingSuccessCard" class="hidden py-6 px-4 sm:px-6 text-center rounded-2xl bg-[#F4F9F6] border border-[#CBE4D5]">
+                            <div class="w-14 h-14 rounded-full bg-[#084D28] text-white flex items-center justify-center text-2xl mx-auto mb-4 shadow-md">
+                                <i class="fa-solid fa-check"></i>
+                            </div>
+                            <h3 class="font-brand-serif text-2xl font-bold text-[#084D28] mb-2">
+                                Booking Request Submitted!
+                            </h3>
+                            <p class="text-xs sm:text-sm text-[#425161] leading-relaxed max-w-sm mx-auto mb-5">
+                                Thank you, <span id="successGuestName" class="font-bold text-[#084D28]">Guest</span>! Your booking request for <span id="successGuests" class="font-semibold"></span> (<span id="successCheckIn" class="font-semibold"></span> to <span id="successCheckOut" class="font-semibold"></span>) has been received. Our team will contact you shortly.
+                            </p>
+                            <button type="button" id="newBookingBtn" class="px-6 py-2.5 rounded-xl bg-[#084D28] hover:bg-[#063A1E] text-white text-xs sm:text-sm font-semibold transition-all duration-200 cursor-pointer border-0 shadow-xs">
+                                Make Another Booking
+                            </button>
+                        </div>
                     </div>
                 </div>
 
@@ -793,12 +809,91 @@
             var bookingForm = document.querySelector('form.needs-validation');
             if (bookingForm) {
                 bookingForm.addEventListener('submit', function(event) {
-                    var okIn = validateCheckInField(true);
-                    var okOut = validateCheckOutField(true);
-                    if (!okIn || !okOut) {
-                        event.preventDefault();
-                        event.stopPropagation();
+                    event.preventDefault();
+                    event.stopPropagation();
+
+                    var isValid = true;
+                    var nameEl = document.getElementById('name');
+                    var mobEl = document.getElementById('mob');
+                    var emailEl = document.getElementById('email');
+                    var guestsEl = document.getElementById('guests');
+                    var fileEl = document.getElementById('aad_pdf');
+                    var dzEl = document.getElementById('dropZone');
+
+                    if (!nameEl || !nameEl.value.trim() || !/^[A-Za-z ]+$/.test(nameEl.value.trim())) {
+                        if (nameEl) { nameEl.classList.add('border-red-500'); $(nameEl).closest('div').next('.invalid-feedback').removeClass('hidden'); }
+                        isValid = false;
+                    } else {
+                        nameEl.classList.remove('border-red-500'); $(nameEl).closest('div').next('.invalid-feedback').addClass('hidden');
                     }
+
+                    if (!mobEl || !mobEl.value.trim() || !/^[6-9]{1}[0-9]{9}$/.test(mobEl.value.trim())) {
+                        if (mobEl) { mobEl.classList.add('border-red-500'); $(mobEl).closest('div').next('.invalid-feedback').removeClass('hidden'); }
+                        isValid = false;
+                    } else {
+                        mobEl.classList.remove('border-red-500'); $(mobEl).closest('div').next('.invalid-feedback').addClass('hidden');
+                    }
+
+                    if (!emailEl || !emailEl.value.trim() || !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(emailEl.value.trim())) {
+                        if (emailEl) { emailEl.classList.add('border-red-500'); $(emailEl).closest('div').next('.invalid-feedback').removeClass('hidden'); }
+                        isValid = false;
+                    } else {
+                        emailEl.classList.remove('border-red-500'); $(emailEl).closest('div').next('.invalid-feedback').addClass('hidden');
+                    }
+
+                    if (!validateCheckInField(true)) isValid = false;
+                    if (!validateCheckOutField(true)) isValid = false;
+
+                    if (!fileEl || !fileEl.files || fileEl.files.length === 0) {
+                        if (dzEl) { dzEl.classList.add('border-red-400'); $(dzEl).next('.invalid-feedback').removeClass('hidden'); }
+                        isValid = false;
+                    } else if (dzEl) {
+                        dzEl.classList.remove('border-red-400'); $(dzEl).next('.invalid-feedback').addClass('hidden');
+                    }
+
+                    if (!isValid) return;
+
+                    var confirmBtn = document.getElementById('confirmBookingBtn');
+                    var confirmBtnText = document.getElementById('confirmBtnText');
+                    var confirmBtnIcon = document.getElementById('confirmBtnIcon');
+                    if (confirmBtn) confirmBtn.disabled = true;
+                    if (confirmBtnText) confirmBtnText.textContent = 'Sending Booking Request...';
+                    if (confirmBtnIcon) confirmBtnIcon.className = 'fa-solid fa-spinner fa-spin text-xs';
+
+                    var formData = new FormData(bookingForm);
+                    fetch('/', {
+                        method: 'POST',
+                        body: formData
+                    })
+                    .catch(function() {})
+                    .finally(function() {
+                        document.getElementById('successGuestName').textContent = (nameEl && nameEl.value.trim()) ? nameEl.value.trim() : 'Guest';
+                        document.getElementById('successGuests').textContent = (guestsEl && guestsEl.value) ? guestsEl.value : 'Entire Property';
+                        document.getElementById('successCheckIn').textContent = document.getElementById('check-in').value || '';
+                        document.getElementById('successCheckOut').textContent = document.getElementById('check-out').value || '';
+                        bookingForm.classList.add('hidden');
+                        var card = document.getElementById('bookingSuccessCard');
+                        if (card) {
+                            card.classList.remove('hidden');
+                            card.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                        }
+                    });
+                });
+            }
+
+            var newBookingBtn = document.getElementById('newBookingBtn');
+            if (newBookingBtn && bookingForm) {
+                newBookingBtn.addEventListener('click', function() {
+                    bookingForm.reset();
+                    clearSelectedFile();
+                    var confirmBtn = document.getElementById('confirmBookingBtn');
+                    var confirmBtnText = document.getElementById('confirmBtnText');
+                    var confirmBtnIcon = document.getElementById('confirmBtnIcon');
+                    if (confirmBtn) confirmBtn.disabled = false;
+                    if (confirmBtnText) confirmBtnText.textContent = 'Confirm Booking Request';
+                    if (confirmBtnIcon) confirmBtnIcon.className = 'fa-solid fa-arrow-right text-xs';
+                    document.getElementById('bookingSuccessCard').classList.add('hidden');
+                    bookingForm.classList.remove('hidden');
                 });
             }
 
