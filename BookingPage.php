@@ -24,21 +24,9 @@ if (isset($_POST['submit']) || isset($_POST['ajax'])) {
 
     $nights = max(1, (int) round((strtotime($dateformt2) - strtotime($dateformt1)) / 86400));
 
-    // Read uploaded ID Document into memory (no file saved to uploads folder)
-    $aadhaar_pdf = null;
     $uploadedPdfData = null;
     $uploadedOrigName = null;
     $uploadedMimeType = 'application/octet-stream';
-    if (isset($_FILES['aad_pdf']) && $_FILES['aad_pdf']['error'] == UPLOAD_ERR_OK) {
-        $uploadedOrigName = preg_replace('/[^a-zA-Z0-9_\.-]/', '_', basename($_FILES['aad_pdf']['name']));
-        $uploadedPdfData = @file_get_contents($_FILES['aad_pdf']['tmp_name']);
-        if (function_exists('mime_content_type') && !empty($_FILES['aad_pdf']['tmp_name'])) {
-            $detectedMime = @mime_content_type($_FILES['aad_pdf']['tmp_name']);
-            if ($detectedMime) $uploadedMimeType = $detectedMime;
-        } elseif (!empty($_FILES['aad_pdf']['type'])) {
-            $uploadedMimeType = $_FILES['aad_pdf']['type'];
-        }
-    }
 
     // Flush AJAX JSON response immediately (disable gzip buffering so browser gets it in <100ms)
     if (!empty($_POST['ajax']) && (!empty($email) || !empty($name))) {
@@ -538,69 +526,6 @@ if (isset($_POST['submit']) || isset($_POST['ajax'])) {
                                 </div>
                             </div>
 
-                            <!-- Row 4: Identity Document Drag & Drop Zone -->
-                            <div class="mb-3">
-                                <label class="block text-xs font-bold text-[#084D28] mb-1.5">
-                                    Identity Document <span class="text-red-500">*</span>
-                                </label>
-                                
-                                <div id="dropZone" class="relative border border-dashed border-[#D1D8E0] hover:border-[#084D28] bg-[#FBFBFC] hover:bg-[#F4F8F6] rounded-2xl p-4 sm:p-5 text-center transition-all duration-200 cursor-pointer group">
-                                    <input type="file" id="aad_pdf" name="aad_pdf" required class="absolute inset-0 w-full h-full opacity-0 cursor-pointer z-10" />
-                                    
-                                    <!-- Default Upload Prompt -->
-                                    <div id="dropZonePrompt" class="flex items-center justify-center gap-4 text-left pointer-events-none">
-                                        <!-- Soft green circular badge with cloud upload icon -->
-                                        <div class="w-11 h-11 sm:w-12 sm:h-12 rounded-full bg-[#E3ECE7] text-[#084D28] flex items-center justify-center text-lg sm:text-xl flex-shrink-0 group-hover:scale-105 transition-transform duration-200 shadow-2xs">
-                                            <i class="fa-solid fa-cloud-arrow-up"></i>
-                                        </div>
-                                        <div>
-                                            <div class="text-xs sm:text-[13px] text-[#084D28]">
-                                                <span class="font-bold text-[#084D28] underline underline-offset-2">Click to upload</span> <span class="font-semibold text-gray-500">or drag and drop</span>
-                                            </div>
-                                            <div class="text-[11.5px] text-[#697887] mt-0.5">
-                                                Aadhaar, Driving Licence, Passport, PAN or Voter ID
-                                            </div>
-                                            <div class="text-[10px] text-gray-400 mt-0.5 font-medium">
-                                                All images &amp; files accepted &bull; Max size 5 MB
-                                            </div>
-                                        </div>
-                                    </div>
-
-                                    <!-- Selected File Card with DELETE button -->
-                                    <div id="fileSelectedView" class="hidden relative z-20 flex items-center justify-between gap-3 p-3 sm:p-3.5 bg-white rounded-xl border border-[#BCE2CD] shadow-xs text-left">
-                                        <div class="flex items-center gap-3 min-w-0">
-                                            <div class="w-10 h-10 rounded-xl bg-emerald-50 text-[#084D28] flex items-center justify-center text-lg flex-shrink-0">
-                                                <i id="fileTypeIcon" class="fa-solid fa-file-lines"></i>
-                                            </div>
-                                            <div class="min-w-0">
-                                                <p id="fileNameLabel" class="text-xs sm:text-[13px] font-bold text-[#084D28] truncate max-w-[170px] sm:max-w-[250px]">
-                                                    Document Selected
-                                                </p>
-                                                <p class="text-[11px] text-[#084D28] font-semibold flex items-center gap-1.5 mt-0.5">
-                                                    <i class="fa-solid fa-circle-check text-green-600 text-xs"></i>
-                                                    <span id="fileSizeText">Document Attached</span>
-                                                </p>
-                                            </div>
-                                        </div>
-                                        
-                                        <!-- Delete / Remove Button -->
-                                        <button type="button" id="removeFileBtn" title="Delete selected file" class="relative z-30 px-3 py-1.5 rounded-lg bg-red-50 hover:bg-red-500 text-red-600 hover:text-white text-xs font-bold transition-all duration-200 cursor-pointer border border-red-200 hover:border-red-500 flex items-center gap-1.5 shadow-2xs">
-                                            <i class="fa-solid fa-trash-can text-[11px]"></i>
-                                            <span>Delete</span>
-                                        </button>
-                                    </div>
-                                </div>
-                                <small class="invalid-feedback text-xs text-red-500 hidden mt-1">Please upload an accepted government ID document.</small>
-                            </div>
-
-                            <!-- Security Assurance Note -->
-                            <div class="flex items-center gap-2 mb-5">
-                                <i class="fa-solid fa-circle-check text-[#084D28] text-sm flex-shrink-0"></i>
-                                <span class="text-[11px] sm:text-[11.5px] text-[#556372] font-medium leading-tight">
-                                    Your documents are secure and will only be used for booking verification.
-                                </span>
-                            </div>
-
                             <!-- Submit Button -->
                             <button type="submit" name="submit" id="confirmBookingBtn" class="w-full py-3.5 sm:py-4 rounded-xl bg-[#084D28] hover:bg-[#123533] text-white font-bold text-sm sm:text-[15px] shadow-[0_8px_22px_rgba(25,70,67,0.3)] hover:shadow-[0_12px_28px_rgba(25,70,67,0.45)] hover:-translate-y-0.5 transition-all duration-200 cursor-pointer border-0 flex items-center justify-center gap-2.5 disabled:opacity-75 disabled:cursor-not-allowed">
                                 <span id="confirmBtnText">Confirm Booking Request</span>
@@ -863,93 +788,6 @@ if (isset($_POST['submit']) || isset($_POST['ajax'])) {
                 validateCheckOutField(false);
             });
 
-            // Drag and Drop & File Upload handling
-            const fileInput = document.getElementById('aad_pdf');
-            const dropZone = document.getElementById('dropZone');
-            const dropZonePrompt = document.getElementById('dropZonePrompt');
-            const fileSelectedView = document.getElementById('fileSelectedView');
-            const fileNameLabel = document.getElementById('fileNameLabel');
-            const fileSizeText = document.getElementById('fileSizeText');
-            const removeFileBtn = document.getElementById('removeFileBtn');
-
-            function showSelectedFile(file) {
-                if (!file) return;
-                if (fileNameLabel) fileNameLabel.textContent = file.name;
-                const sizeInMB = (file.size / (1024 * 1024)).toFixed(2);
-                if (fileSizeText) fileSizeText.textContent = sizeInMB + ' MB • Ready';
-                const fileTypeIcon = document.getElementById('fileTypeIcon');
-                if (fileTypeIcon) {
-                    if (file.type && file.type.startsWith('image/')) {
-                        fileTypeIcon.className = 'fa-solid fa-file-image';
-                    } else if (file.type === 'application/pdf' || /\.pdf$/i.test(file.name)) {
-                        fileTypeIcon.className = 'fa-solid fa-file-pdf';
-                    } else {
-                        fileTypeIcon.className = 'fa-solid fa-file-lines';
-                    }
-                }
-                
-                if (dropZonePrompt) dropZonePrompt.classList.add('hidden');
-                if (fileSelectedView) fileSelectedView.classList.remove('hidden');
-                if (dropZone) {
-                    dropZone.classList.add('border-[#084D28]', 'bg-[#F4F9F6]');
-                    dropZone.classList.remove('border-red-400');
-                    const err = $(dropZone).next('.invalid-feedback');
-                    if (err.length) err.addClass('hidden');
-                }
-            }
-
-            function clearSelectedFile() {
-                if (fileInput) fileInput.value = '';
-                if (fileSelectedView) fileSelectedView.classList.add('hidden');
-                if (dropZonePrompt) dropZonePrompt.classList.remove('hidden');
-                if (dropZone) {
-                    dropZone.classList.remove('border-[#084D28]', 'bg-[#F4F9F6]', 'border-[#084D28]');
-                }
-            }
-
-            if (fileInput && dropZone) {
-                fileInput.addEventListener('change', function(e) {
-                    if (this.files && this.files.length > 0) {
-                        showSelectedFile(this.files[0]);
-                    } else {
-                        clearSelectedFile();
-                    }
-                });
-
-                if (removeFileBtn) {
-                    removeFileBtn.addEventListener('click', function(e) {
-                        e.preventDefault();
-                        e.stopPropagation();
-                        clearSelectedFile();
-                    });
-                }
-
-                ['dragenter', 'dragover'].forEach(eventName => {
-                    dropZone.addEventListener(eventName, (e) => {
-                        e.preventDefault();
-                        e.stopPropagation();
-                        dropZone.classList.add('border-[#084D28]', 'bg-[#EBF5F0]');
-                    }, false);
-                });
-
-                ['dragleave', 'drop'].forEach(eventName => {
-                    dropZone.addEventListener(eventName, (e) => {
-                        e.preventDefault();
-                        e.stopPropagation();
-                        dropZone.classList.remove('border-[#084D28]', 'bg-[#EBF5F0]');
-                    }, false);
-                });
-
-                dropZone.addEventListener('drop', (e) => {
-                    const dt = e.dataTransfer;
-                    const files = dt.files;
-                    if (files.length > 0) {
-                        fileInput.files = files;
-                        showSelectedFile(files[0]);
-                    }
-                }, false);
-            }
-
             // Real-time client-side validation
             const form = document.getElementById('bookingForm');
             if (form) {
@@ -995,16 +833,6 @@ if (isset($_POST['submit']) || isset($_POST['ajax'])) {
                     }
                     if (!validateCheckOutField(true)) {
                         isValid = false;
-                    }
-
-                    // PDF validation
-                    if (!fileInput.files || fileInput.files.length === 0) {
-                        dropZone.classList.add('border-red-400');
-                        $(dropZone).next('.invalid-feedback').removeClass('hidden');
-                        isValid = false;
-                    } else {
-                        dropZone.classList.remove('border-red-400');
-                        $(dropZone).next('.invalid-feedback').addClass('hidden');
                     }
 
                     if (!isValid) {
@@ -1078,7 +906,6 @@ if (isset($_POST['submit']) || isset($_POST['ajax'])) {
             if (newBookingBtn && form) {
                 newBookingBtn.addEventListener('click', function() {
                     form.reset();
-                    clearSelectedFile();
                     const confirmBtn = document.getElementById('confirmBookingBtn');
                     const confirmBtnText = document.getElementById('confirmBtnText');
                     const confirmBtnIcon = document.getElementById('confirmBtnIcon');
