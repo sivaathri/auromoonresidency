@@ -49,11 +49,6 @@
         }
     </script>
 
-    <!-- jQuery DatePicker -->
-    <link rel="stylesheet" href="https://code.jquery.com/ui/1.13.2/themes/base/jquery-ui.css">
-    <script src="https://code.jquery.com/jquery-3.6.0.js"></script>
-    <script src="https://code.jquery.com/ui/1.13.2/jquery-ui.js"></script>
-
     <style>
         .font-brand-serif {
             font-family: 'Playfair Display', 'Cormorant Garamond', Georgia, serif;
@@ -356,35 +351,14 @@
                                 </div>
                             </div>
 
-                            <!-- Row 2: Phone and Stay Dates -->
-                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
-                                <div>
-                                    <label for="contactPhone" class="block text-xs font-bold text-[#0B3D22] mb-1.5">
-                                        Phone Number <span class="text-red-500">*</span>
-                                    </label>
-                                    <div class="relative">
-                                        <i class="fa-solid fa-phone absolute left-3.5 top-1/2 -translate-y-1/2 text-gray-400 text-xs pointer-events-none"></i>
-                                        <input type="tel" id="contactPhone" name="userPhnumber" required placeholder="Enter your phone number" class="w-full pl-9 pr-3.5 py-3 bg-[#FAF8F5] border border-stone-200/90 rounded-xl text-xs sm:text-sm text-[#0B3D22] placeholder-gray-400 outline-none focus:bg-white focus:border-[#DC961A] focus:ring-2 focus:ring-[#DC961A]/20 transition-all duration-200" />
-                                    </div>
-                                </div>
-                                <div>
-                                    <input type="hidden" id="contactStayDates" name="stayDates" value="" />
-                                    <div class="grid grid-cols-2 gap-2">
-                                        <div>
-                                            <label for="contactCheckIn" class="block text-xs font-bold text-[#0B3D22] mb-1.5">Check-In <span class="text-red-500">*</span></label>
-                                            <div class="relative">
-                                                <i class="fa-regular fa-calendar absolute left-2.5 top-1/2 -translate-y-1/2 text-gray-400 text-[11px] pointer-events-none"></i>
-                                                <input type="text" id="contactCheckIn" required placeholder="dd/mm/yyyy" autocomplete="off" title="Check-In Date (dd/mm/yyyy)" class="w-full pl-7 pr-2 py-3 bg-[#FAF8F5] border border-stone-200/90 rounded-xl text-xs text-[#0B3D22] placeholder-gray-400 outline-none focus:bg-white focus:border-[#DC961A] focus:ring-2 focus:ring-[#DC961A]/20 transition-all duration-200 cursor-pointer" />
-                                            </div>
-                                        </div>
-                                        <div>
-                                            <label for="contactCheckOut" class="block text-xs font-bold text-[#0B3D22] mb-1.5">Check-Out <span class="text-red-500">*</span></label>
-                                            <div class="relative">
-                                                <i class="fa-regular fa-calendar absolute left-2.5 top-1/2 -translate-y-1/2 text-gray-400 text-[11px] pointer-events-none"></i>
-                                                <input type="text" id="contactCheckOut" required placeholder="dd/mm/yyyy" autocomplete="off" title="Check-Out Date (dd/mm/yyyy)" class="w-full pl-7 pr-2 py-3 bg-[#FAF8F5] border border-stone-200/90 rounded-xl text-xs text-[#0B3D22] placeholder-gray-400 outline-none focus:bg-white focus:border-[#DC961A] focus:ring-2 focus:ring-[#DC961A]/20 transition-all duration-200 cursor-pointer" />
-                                            </div>
-                                        </div>
-                                    </div>
+                            <!-- Row 2: Phone Number -->
+                            <div>
+                                <label for="contactPhone" class="block text-xs font-bold text-[#0B3D22] mb-1.5">
+                                    Phone Number <span class="text-red-500">*</span>
+                                </label>
+                                <div class="relative">
+                                    <i class="fa-solid fa-phone absolute left-3.5 top-1/2 -translate-y-1/2 text-gray-400 text-xs pointer-events-none"></i>
+                                    <input type="tel" id="contactPhone" name="userPhnumber" required placeholder="Enter your phone number" class="w-full pl-9 pr-3.5 py-3 bg-[#FAF8F5] border border-stone-200/90 rounded-xl text-xs sm:text-sm text-[#0B3D22] placeholder-gray-400 outline-none focus:bg-white focus:border-[#DC961A] focus:ring-2 focus:ring-[#DC961A]/20 transition-all duration-200" />
                                 </div>
                             </div>
 
@@ -559,88 +533,6 @@
                 link.addEventListener('click', closeMenu);
             });
         })();
-    </script>
-    <script>
-        $(document).ready(function() {
-            const checkInEl = document.getElementById('contactCheckIn');
-            const checkOutEl = document.getElementById('contactCheckOut');
-            const stayDatesEl = document.getElementById('contactStayDates');
-            if (!checkInEl || !checkOutEl || !stayDatesEl) return;
-
-            function parseDMY(str) {
-                const m = /^(\d{2})\/(\d{2})\/(\d{4})$/.exec($.trim(str || ''));
-                if (!m) return null;
-                const d = parseInt(m[1], 10), mo = parseInt(m[2], 10), y = parseInt(m[3], 10);
-                const dt = new Date(y, mo - 1, d);
-                if (dt.getFullYear() !== y || dt.getMonth() !== mo - 1 || dt.getDate() !== d) return null;
-                dt.setHours(0, 0, 0, 0);
-                return dt;
-            }
-
-            function syncStayDates() {
-                const inVal = checkInEl.value.trim();
-                const outVal = checkOutEl.value.trim();
-                if (inVal && outVal) {
-                    stayDatesEl.value = inVal + ' to ' + outVal;
-                } else if (inVal) {
-                    stayDatesEl.value = 'Check-in: ' + inVal;
-                } else if (outVal) {
-                    stayDatesEl.value = 'Check-out: ' + outVal;
-                } else {
-                    stayDatesEl.value = '';
-                }
-            }
-
-            $('#contactCheckIn').datepicker({
-                dateFormat: 'dd/mm/yy',
-                minDate: 0,
-                onSelect: function() {
-                    const dt = parseDMY(this.value);
-                    if (dt) {
-                        const next = new Date(dt.getTime());
-                        next.setDate(next.getDate() + 1);
-                        $('#contactCheckOut').datepicker('option', 'minDate', next);
-                        const outDt = parseDMY(checkOutEl.value);
-                        if (outDt && outDt <= dt) checkOutEl.value = '';
-                    }
-                    syncStayDates();
-                }
-            });
-
-            $('#contactCheckOut').datepicker({
-                dateFormat: 'dd/mm/yy',
-                minDate: 1,
-                onSelect: function() {
-                    syncStayDates();
-                }
-            });
-
-            $(checkInEl).on('blur change', function() {
-                const dt = parseDMY(this.value);
-                const today = new Date(); today.setHours(0, 0, 0, 0);
-                if (this.value.trim() && (!dt || dt < today)) {
-                    this.value = '';
-                } else if (dt) {
-                    const next = new Date(dt.getTime());
-                    next.setDate(next.getDate() + 1);
-                    $('#contactCheckOut').datepicker('option', 'minDate', next);
-                    const outDt = parseDMY(checkOutEl.value);
-                    if (outDt && outDt <= dt) checkOutEl.value = '';
-                }
-                syncStayDates();
-            });
-
-            $(checkOutEl).on('blur change', function() {
-                const outDt = parseDMY(this.value);
-                const inDt = parseDMY(checkInEl.value);
-                const today = new Date(); today.setHours(0, 0, 0, 0);
-                const tomorrow = new Date(today.getTime()); tomorrow.setDate(tomorrow.getDate() + 1);
-                if (this.value.trim() && (!outDt || (inDt ? outDt <= inDt : outDt < tomorrow))) {
-                    this.value = '';
-                }
-                syncStayDates();
-            });
-        });
     </script>
 </body>
 </html>
