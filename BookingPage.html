@@ -681,7 +681,8 @@
     </div>
 </footer>
 
-    <!-- Scripts -->
+    <!-- EmailJS SDK & Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
     <script>
         $(document).ready(function() {
             function parseStrictDMYDate(str) {
@@ -860,24 +861,63 @@
                     if (confirmBtnText) confirmBtnText.textContent = 'Sending Booking Request...';
                     if (confirmBtnIcon) confirmBtnIcon.className = 'fa-solid fa-spinner fa-spin text-xs';
 
-                    var formData = new FormData(bookingForm);
-                    fetch('/', {
-                        method: 'POST',
-                        body: formData
-                    })
-                    .catch(function() {})
-                    .finally(function() {
-                        document.getElementById('successGuestName').textContent = (nameEl && nameEl.value.trim()) ? nameEl.value.trim() : 'Guest';
-                        document.getElementById('successGuests').textContent = (guestsEl && guestsEl.value) ? guestsEl.value : 'Entire Property';
-                        document.getElementById('successCheckIn').textContent = document.getElementById('check-in').value || '';
-                        document.getElementById('successCheckOut').textContent = document.getElementById('check-out').value || '';
+                    var EMAILJS_PUBLIC_KEY  = 'mo9kqIH2B_a84SH5s';
+                    var EMAILJS_SERVICE_ID  = 'service_4jh8pta';
+                    var EMAILJS_TEMPLATE_ID = 'template_zw4m0zb';
+
+                    var templateParams = {
+                        to_email: 'auromoonresidency@gmail.com',
+                        name: nameEl ? nameEl.value.trim() : '',
+                        mobnumber: mobEl ? mobEl.value.trim() : '',
+                        email: emailEl ? emailEl.value.trim() : '',
+                        reply_to: emailEl ? emailEl.value.trim() : '',
+                        guests: guestsEl ? guestsEl.value : 'Entire Property',
+                        checkin: document.getElementById('check-in').value || '',
+                        checkout: document.getElementById('check-out').value || '',
+                        document_name: (fileEl && fileEl.files && fileEl.files[0]) ? fileEl.files[0].name : 'Attached'
+                    };
+
+                    var showBookingSuccess = function() {
+                        document.getElementById('successGuestName').textContent = templateParams.name || 'Guest';
+                        document.getElementById('successGuests').textContent = templateParams.guests;
+                        document.getElementById('successCheckIn').textContent = templateParams.checkin;
+                        document.getElementById('successCheckOut').textContent = templateParams.checkout;
                         bookingForm.classList.add('hidden');
                         var card = document.getElementById('bookingSuccessCard');
                         if (card) {
                             card.classList.remove('hidden');
                             card.scrollIntoView({ behavior: 'smooth', block: 'center' });
                         }
-                    });
+                    };
+
+                    var showBookingError = function(msg) {
+                        if (confirmBtn) confirmBtn.disabled = false;
+                        if (confirmBtnText) confirmBtnText.textContent = 'Confirm Booking Request';
+                        if (confirmBtnIcon) confirmBtnIcon.className = 'fa-solid fa-arrow-right text-xs';
+                        var errBox = document.getElementById('bookingErrorBanner');
+                        if (!errBox) {
+                            errBox = document.createElement('div');
+                            errBox.id = 'bookingErrorBanner';
+                            errBox.className = 'mt-3 p-3 rounded-xl bg-red-50 border border-red-200 text-red-700 text-xs font-medium';
+                            confirmBtn.parentNode.insertBefore(errBox, confirmBtn.nextSibling);
+                        }
+                        errBox.textContent = msg;
+                        errBox.classList.remove('hidden');
+                    };
+
+                    if (typeof emailjs === 'undefined' || EMAILJS_PUBLIC_KEY.indexOf('YOUR_') === 0) {
+                        showBookingError('EmailJS is not configured yet. Please add your EmailJS Public Key, Service ID, and Template ID.');
+                        return;
+                    }
+
+                    emailjs.init({ publicKey: EMAILJS_PUBLIC_KEY });
+                    emailjs.send(EMAILJS_SERVICE_ID, EMAILJS_TEMPLATE_ID, templateParams)
+                        .then(function() {
+                            showBookingSuccess();
+                        })
+                        .catch(function(err) {
+                            showBookingError((err && err.text) ? err.text : 'Failed to send booking request via EmailJS. Please try again.');
+                        });
                 });
             }
 

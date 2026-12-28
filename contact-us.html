@@ -548,6 +548,7 @@
             });
         })();
     </script>
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
     <script>
         (function() {
             const form = document.getElementById('contactUsForm');
@@ -558,6 +559,27 @@
             const btnIcon = document.getElementById('contactBtnIcon');
             const anotherBtn = document.getElementById('sendAnotherMsgBtn');
 
+            const EMAILJS_PUBLIC_KEY  = 'mo9kqIH2B_a84SH5s';
+            const EMAILJS_SERVICE_ID  = 'service_u1xgq4t';
+            const EMAILJS_TEMPLATE_ID = 'template_zw4m0zb';
+
+            function showContactError(msg) {
+                if (submitBtn) submitBtn.disabled = false;
+                if (btnText) btnText.textContent = 'Send Message';
+                if (btnIcon) btnIcon.className = 'fa-regular fa-paper-plane text-xs';
+                let errBox = document.getElementById('contactErrorBanner');
+                if (!errBox && submitBtn) {
+                    errBox = document.createElement('div');
+                    errBox.id = 'contactErrorBanner';
+                    errBox.className = 'mt-3 p-3 rounded-xl bg-red-50 border border-red-200 text-red-700 text-xs font-medium';
+                    submitBtn.parentNode.insertBefore(errBox, submitBtn.nextSibling);
+                }
+                if (errBox) {
+                    errBox.textContent = msg;
+                    errBox.classList.remove('hidden');
+                }
+            }
+
             if (form) {
                 form.addEventListener('submit', function(e) {
                     e.preventDefault();
@@ -565,25 +587,37 @@
                     if (btnText) btnText.textContent = 'Sending Message...';
                     if (btnIcon) btnIcon.className = 'fa-solid fa-spinner fa-spin text-xs';
 
-                    const formData = new FormData(form);
-                    fetch('/', {
-                        method: 'POST',
-                        headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
-                        body: new URLSearchParams(formData).toString()
-                    })
+                    const nameEl = document.getElementById('contactName');
+                    const emailEl = document.getElementById('contactEmail');
+                    const phoneEl = document.getElementById('contactPhone');
+                    const msgEl = document.getElementById('contactMsg');
+
+                    if (typeof emailjs === 'undefined' || EMAILJS_PUBLIC_KEY.indexOf('YOUR_') === 0) {
+                        showContactError('EmailJS is not configured yet. Please add your EmailJS Public Key, Service ID, and Template ID.');
+                        return;
+                    }
+
+                    const templateParams = {
+                        to_email: 'auromoonresidency@gmail.com',
+                        userName: nameEl ? nameEl.value.trim() : '',
+                        userEmail: emailEl ? emailEl.value.trim() : '',
+                        reply_to: emailEl ? emailEl.value.trim() : '',
+                        userPhnumber: phoneEl ? phoneEl.value.trim() : '',
+                        userMsg: msgEl ? msgEl.value.trim() : ''
+                    };
+
+                    emailjs.init({ publicKey: EMAILJS_PUBLIC_KEY });
+                    emailjs.send(EMAILJS_SERVICE_ID, EMAILJS_TEMPLATE_ID, templateParams)
                     .then(() => {
-                        const nameInput = document.getElementById('contactName');
-                        if (successName) successName.textContent = (nameInput && nameInput.value.trim()) ? nameInput.value.trim() : 'Guest';
+                        if (successName) successName.textContent = templateParams.userName || 'Guest';
                         form.classList.add('hidden');
                         if (successCard) {
                             successCard.classList.remove('hidden');
                             successCard.scrollIntoView({ behavior: 'smooth', block: 'center' });
                         }
                     })
-                    .catch(() => {
-                        if (submitBtn) submitBtn.disabled = false;
-                        if (btnText) btnText.textContent = 'Send Message';
-                        if (btnIcon) btnIcon.className = 'fa-regular fa-paper-plane text-xs';
+                    .catch((err) => {
+                        showContactError((err && err.text) ? err.text : 'Failed to send message via EmailJS. Please try again.');
                     });
                 });
             }
