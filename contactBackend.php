@@ -18,31 +18,7 @@ if (isset($_POST["eqSubmit"])) {
     }
 
     // ------------------------------------------
-    // 2️⃣ CAPTCHA VALIDATION
-    // ------------------------------------------
-    if (!isset($_POST['g-recaptcha-response']) || empty($_POST['g-recaptcha-response'])) {
-        echo "<script>alert('Please verify the captcha'); window.history.back();</script>";
-        exit;
-    }
-
-    $captcha = $_POST['g-recaptcha-response'];
-
-    // Correct Secret Key
-    $secretKey = "6LdsiREsAAAAAIpGLCCluNvkFfxtXegLUA5_SGaC";
-    $ip = $_SERVER['REMOTE_ADDR'];
-
-    $verifyURL = "https://www.google.com/recaptcha/api/siteverify?secret=$secretKey&response=$captcha&remoteip=$ip";
-
-    $response = file_get_contents($verifyURL);
-    $responseKeys = json_decode($response, true);
-
-    if (!$responseKeys["success"]) {
-        echo "<script>alert('Captcha verification failed! Try again.'); window.history.back();</script>";
-        exit;
-    }
-
-    // ------------------------------------------
-    // 3️⃣ SAVE TO DATABASE
+    // 2️⃣ SAVE TO DATABASE
     // ------------------------------------------
     require_once 'dbconfig.php';
     
