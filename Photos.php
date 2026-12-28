@@ -100,17 +100,23 @@
             </p>
         </div>
 
-        <!-- Photos Coming Soon Placeholder -->
-        <div class="max-w-2xl mx-auto my-6 sm:my-10 p-8 sm:p-12 rounded-2xl bg-white border border-[#ECE5D8] text-center shadow-sm">
-            <div class="w-16 h-16 rounded-full bg-[#FAF3E7] border border-[#ECE5D8] text-[#B88028] flex items-center justify-center mx-auto mb-5">
-                <i class="fa-regular fa-images text-2xl"></i>
+        <!-- Rooms & Interior Photo Gallery Grid -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6 mb-12">
+            <?php
+            $galleryFiles = glob(__DIR__ . '/assect/Rooms/web/*.{jpg,jpeg,png,webp}', GLOB_BRACE);
+            sort($galleryFiles);
+            foreach ($galleryFiles as $idx => $filePath):
+                $relPath = './assect/Rooms/web/' . basename($filePath);
+            ?>
+            <div class="group relative overflow-hidden rounded-2xl bg-white border border-[#ECE5D8] shadow-xs hover:shadow-xl transition-all duration-300 cursor-pointer aspect-[4/3]">
+                <img src="<?= htmlspecialchars($relPath) ?>" alt="Auro Moon Residency Room &amp; Interior <?= $idx + 1 ?>" loading="lazy" class="gal_img w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-500 ease-out" />
+                <div class="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-colors duration-300 flex items-center justify-center pointer-events-none">
+                    <span class="w-11 h-11 rounded-full bg-white/90 text-[#084D28] flex items-center justify-center opacity-0 group-hover:opacity-100 scale-90 group-hover:scale-100 transition-all duration-300 shadow-md">
+                        <i class="fa-solid fa-expand text-sm"></i>
+                    </span>
+                </div>
             </div>
-            <h2 class="font-brand-serif text-2xl sm:text-3xl font-bold text-[#084D28] mb-2">
-                Photos Coming Soon
-            </h2>
-            <p class="text-sm sm:text-base text-[#556270] leading-relaxed max-w-md mx-auto">
-                We are updating our photo gallery with fresh images of our Ground Floor, First Floor, and Second Floor suites.
-            </p>
+            <?php endforeach; ?>
         </div>
 
         <!-- Book Your Stay CTA Button -->
