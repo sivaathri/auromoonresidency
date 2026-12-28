@@ -189,7 +189,7 @@
     </script>
 
     <link rel="shortcut icon" href="./assect/logo/favicon.png?v=2" type="image/png">
-    <link rel="preload" as="image" href="./assect/images/herobg3.jpg?v=2" imagesrcset="./assect/images/herobg3-sm.jpg?v=2 768w, ./assect/images/herobg3.jpg?v=2 1440w" imagesizes="100vw" fetchpriority="high">
+    <link rel="preload" as="image" href="./assect/images/herobg3.jpg?v=3" imagesrcset="./assect/images/herobg3-sm.jpg?v=3 768w, ./assect/images/herobg3.jpg?v=3 1440w" imagesizes="100vw" fetchpriority="high">
     
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -552,7 +552,7 @@
         <!-- Background Image Container -->
         <div id="heroBgContainer" class="absolute inset-0 overflow-hidden pointer-events-none">
             <div id="heroSlide0" class="hero-bg-slide" style="transform: translateX(0%) translateZ(0);">
-                <img src="./assect/images/herobg3.jpg?v=2" srcset="./assect/images/herobg3-sm.jpg?v=2 768w, ./assect/images/herobg3.jpg?v=2 1440w" sizes="100vw" alt="Auro Moon Residency Homestay in Pondicherry" width="1440" height="775" fetchpriority="high" decoding="sync" class="w-full h-full object-cover object-center" />
+                <img src="./assect/images/herobg3.jpg?v=3" srcset="./assect/images/herobg3-sm.jpg?v=3 768w, ./assect/images/herobg3.jpg?v=3 1440w" sizes="100vw" alt="Auro Moon Residency Homestay in Pondicherry" width="1440" height="775" fetchpriority="high" decoding="sync" class="w-full h-full object-cover object-center" />
             </div>
             <div id="heroSlide1" class="hero-bg-slide" style="background-image: url('./assect/images/auro_moon_hero_opt.jpg'); transform: translateX(100%) translateZ(0);"></div>
             <div id="heroSlide2" class="hero-bg-slide" style="background-image: url('./assect/images/herobg2.jpg'); transform: translateX(100%) translateZ(0);"></div>
