@@ -100,16 +100,6 @@ $isCalendar = ($currentPage === 'Calendar.php');
                     <?php endif; ?>
                 </div>
 
-                <!-- Pricing Link -->
-                <div class="relative py-2 flex flex-col items-center">
-                    <a href="./OurPrices.php" class="text-[15px] font-medium transition-colors no-underline <?php echo $isPrices ? 'text-[#084D28] font-semibold' : 'text-gray-700 hover:text-[#C88212]'; ?>">
-                        Tariff
-                    </a>
-                    <?php if ($isPrices): ?>
-                        <span class="block w-6 h-[3px] bg-[#E59F1E] rounded-full absolute bottom-0"></span>
-                    <?php endif; ?>
-                </div>
-
                 <!-- Contact Link -->
                 <div class="relative py-2 flex flex-col items-center">
                     <a href="./contact-us.php" class="text-[15px] font-medium transition-colors no-underline <?php echo $isContact ? 'text-[#084D28] font-semibold' : 'text-gray-700 hover:text-[#C88212]'; ?>">
@@ -172,12 +162,6 @@ $isCalendar = ($currentPage === 'Calendar.php');
                 <a href="./Photos.php" class="flex items-center justify-between text-base font-medium text-gray-800 hover:text-[#C88212] no-underline">
                     <span>Gallery</span>
                     <?php if ($isGallery): ?>
-                        <span class="w-2 h-2 rounded-full bg-[#E59F1E]"></span>
-                    <?php endif; ?>
-                </a>
-                <a href="./OurPrices.php" class="flex items-center justify-between text-base font-medium text-gray-800 hover:text-[#C88212] no-underline">
-                    <span>Tariff &amp; Plans</span>
-                    <?php if ($isPrices): ?>
                         <span class="w-2 h-2 rounded-full bg-[#E59F1E]"></span>
                     <?php endif; ?>
                 </a>
